@@ -3,10 +3,11 @@ import { readFile } from 'node:fs/promises'
 import snapshots from '../public/snapshots/index.json' with { type: 'json' }
 import firstManifest from '../reviews/batch-2026-10-30/manifest.json' with { type: 'json' }
 import extraManifest from '../reviews/batch-2026-10-30-extra/manifest.json' with { type: 'json' }
+import novemberManifest from '../reviews/batch-2026-11-01/manifest.json' with { type: 'json' }
 import { verdictLabel } from '../src/lib/verdict-label'
 import type { AnalysisReport, Verdict } from '../src/types'
 
-const manifest = [...firstManifest, ...extraManifest]
+const manifest = [...firstManifest, ...extraManifest, ...novemberManifest]
 
 // Exercise the IFrame API contract without depending on external video availability.
 async function mockVideo(page: Page) {

@@ -1,0 +1,717 @@
+{
+  "videoId": "KMlx9hK1EH4",
+  "participants": [
+    {
+      "id": "wilker",
+      "name": "Wilker Leão",
+      "aliases": [
+        "Wilker",
+        "Leão"
+      ],
+      "role": "guest",
+      "source": "self-introduction"
+    },
+    {
+      "id": "jones",
+      "name": "Jones Manoel",
+      "aliases": [
+        "Jones"
+      ],
+      "role": "guest",
+      "source": "self-introduction"
+    }
+  ],
+  "limitations": [
+    "Depoimentos sobre a UnB, notas, processos disciplinares e ameaças não foram confrontados com autos integrais ou entrevistas das pessoas envolvidas. Não há conclusão sobre responsabilidade individual nesses episódios."
+  ],
+  "coverageNotes": "As comparações orçamentárias distinguem gasto por aluno, despesa total e verba discricionária. Autonomia universitária e escolhas curriculares não comprovam, por si, doutrinação.",
+  "claims": [
+    {
+      "cueStart": 55,
+      "cueEnd": 66,
+      "speaker": "Wilker Leão",
+      "title": "Construtivismo seria hegemônico e impediria outras perspectivas na universidade",
+      "verdict": "Inconclusivo",
+      "explanation": "Não foi apresentada pesquisa representativa de currículos e práticas docentes. A experiência individual não estabelece a predominância nacional nem a exclusão de todas as outras perspectivas.",
+      "sources": []
+    },
+    {
+      "cueStart": 97,
+      "cueEnd": 121,
+      "speaker": "Jones Manoel",
+      "title": "Trajetória profissional de Jones e falta de professores",
+      "verdict": "Inconclusivo",
+      "explanation": "A apresentação reúne autobiografia e diagnóstico amplo do magistério. Não foram reunidos registros funcionais e uma estimativa de carência com disciplina, rede e ano compatíveis para certificar o conjunto.",
+      "sources": []
+    },
+    {
+      "cueStart": 130,
+      "cueEnd": 140,
+      "speaker": "Jones Manoel",
+      "title": "Vazamento de dados e ameaças ligados às gravações de Wilker",
+      "verdict": "Inconclusivo",
+      "explanation": "A acusação exige identificar as publicações, o conteúdo exposto e os procedimentos correspondentes. Um boletim de ocorrência ou um relato no debate, isoladamente, não comprova autoria ou nexo com ameaças.",
+      "sources": []
+    },
+    {
+      "cueStart": 180,
+      "cueEnd": 220,
+      "speaker": null,
+      "title": "Versões sobre conflito com seguranças na UnB",
+      "verdict": "Inconclusivo",
+      "explanation": "As versões sobre o episódio não foram confrontadas com gravação integral e documentação do procedimento. A legenda do debate registra as alegações, sem resolver quem iniciou a violência ou a regularidade da atuação.",
+      "sources": []
+    },
+    {
+      "cueStart": 264,
+      "cueEnd": 296,
+      "speaker": null,
+      "title": "O valor social das universidades dependeria de suas patentes",
+      "verdict": "opinion",
+      "explanation": "O critério proposto para avaliar investimento público é uma escolha política. Patentes, artigos, formação profissional e extensão medem atividades diferentes e não fornecem, sozinhos, uma medida única de valor social.",
+      "sources": []
+    },
+    {
+      "cueStart": 302,
+      "cueEnd": 310,
+      "speaker": "Wilker Leão",
+      "title": "Brasil gasta quatro vezes mais no ensino superior do que na educação básica",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "A comparação da OCDE é por estudante e por etapa, em dólares ajustados por poder de compra; não é a divisão de todo o orçamento entre os níveis. A razão varia conforme o ano, a etapa básica e a inclusão de pesquisa no ensino superior.",
+      "sources": [
+        "nov-eag2024"
+      ],
+      "alsoAt": [
+        {
+          "cueStart": 1430,
+          "cueEnd": 1434
+        }
+      ]
+    },
+    {
+      "cueStart": 312,
+      "cueEnd": 314,
+      "speaker": "Wilker Leão",
+      "title": "Noventa por cento do orçamento da UnB seria obrigatório ou destinado a pessoal",
+      "verdict": "Inconclusivo",
+      "explanation": "Obrigatoriedade e pessoal não são categorias equivalentes. Sem exercício, base de cálculo e demonstração orçamentária da UnB correspondentes, não foi reproduzido o percentual apresentado.",
+      "sources": []
+    },
+    {
+      "cueStart": 344,
+      "cueEnd": 349,
+      "speaker": "Wilker Leão",
+      "title": "Artigo 146 define o crime de constrangimento ilegal",
+      "verdict": "Majoritariamente verdadeiro",
+      "explanation": "O art. 146 pune constranger alguém, por violência, grave ameaça ou redução da resistência, a fazer o que a lei não manda ou deixar de fazer o que permite. A existência do tipo penal não estabelece que uma pessoa específica o praticou.",
+      "sources": [
+        "nov-cp"
+      ]
+    },
+    {
+      "cueStart": 362,
+      "cueEnd": 370,
+      "speaker": "Jones Manoel",
+      "title": "Oitenta por cento das patentes seriam de não residentes e isso decorreria da lei de FHC",
+      "verdict": "Inconclusivo",
+      "explanation": "É necessário distinguir pedidos, concessões, patentes vigentes e patentes de invenção de modelos de utilidade. O percentual não vem acompanhado de ano ou tabela; a causalidade atribuída à lei também não foi demonstrada. Não se usa um anuário publicado depois do debate para presumir o dado disponível ao locutor.",
+      "sources": []
+    },
+    {
+      "cueStart": 385,
+      "cueEnd": 399,
+      "speaker": "Wilker Leão",
+      "title": "Artigo 207 permite que a universidade faça qualquer coisa",
+      "verdict": "Falso",
+      "explanation": "O art. 207 concede autonomia didático-científica, administrativa e de gestão financeira e patrimonial. Ela permanece submetida à Constituição, à legalidade e às demais normas aplicáveis; não constitui autorização irrestrita.",
+      "sources": [
+        "nov-cf"
+      ],
+      "alsoAt": [
+        {
+          "cueStart": 741,
+          "cueEnd": 759
+        },
+        {
+          "cueStart": 1025,
+          "cueEnd": 1028
+        }
+      ]
+    },
+    {
+      "cueStart": 401,
+      "cueEnd": 411,
+      "speaker": "Jones Manoel",
+      "title": "Brasil produzia metade dos princípios ativos nos anos 1980 e hoje importa cerca de 90%",
+      "verdict": "Majoritariamente verdadeiro",
+      "explanation": "A reconstrução publicada pela Fiocruz registra produção doméstica próxima de metade nos anos 1980 e dependência de importação de aproximadamente 90%. Trata-se de estimativas sobre princípios ativos, não de 90% dos medicamentos acabados.",
+      "sources": [
+        "nov-ifa"
+      ]
+    },
+    {
+      "cueStart": 412,
+      "cueEnd": 419,
+      "speaker": "Jones Manoel",
+      "title": "Mudanças de patentes explicariam a indústria farmacêutica indiana",
+      "verdict": "Inconclusivo",
+      "explanation": "A história envolve legislação, capacidade produtiva, política industrial e comércio. Não foram identificados no trecho os atos, datas e indicadores necessários para atribuir o resultado a uma reforma isolada.",
+      "sources": []
+    },
+    {
+      "cueStart": 420,
+      "cueEnd": 426,
+      "speaker": "Jones Manoel",
+      "title": "Orçamento da ciência de R$ 18 bilhões e fundo chinês de R$ 3 trilhões em dez anos",
+      "verdict": "Inconclusivo",
+      "explanation": "Faltam órgão, ano, moeda original e distinção entre fundo anunciado, capital mobilizado e gasto executado. Não foi reproduzida uma comparação de bases equivalentes.",
+      "sources": []
+    },
+    {
+      "cueStart": 424,
+      "cueEnd": 426,
+      "speaker": "Jones Manoel",
+      "title": "Universidades públicas fazem 90% da inovação e privadas não pesquisam",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "A bibliometria confirma a liderança de instituições públicas na pesquisa brasileira. Publicações científicas não equivalem a toda a inovação, que inclui empresas e institutos; a contribuição menor de instituições privadas também não significa ausência de pesquisa.",
+      "sources": [
+        "nov-pesquisa"
+      ]
+    },
+    {
+      "cueStart": 428,
+      "cueEnd": 438,
+      "speaker": "Jones Manoel",
+      "title": "Dependência externa do complexo da saúde e déficit de US$ 20 bilhões",
+      "verdict": "Inconclusivo",
+      "explanation": "A dependência de insumos é documentada, mas importações brutas e déficit comercial são grandezas diferentes. O trecho não identifica o ano e a cesta de produtos que sustentariam o déficit citado; a fonte consultada traz outro período.",
+      "sources": [
+        "nov-ifa"
+      ]
+    },
+    {
+      "cueStart": 440,
+      "cueEnd": 451,
+      "speaker": "Jones Manoel",
+      "title": "Na formação de Jones só três de cerca de trinta professores eram marxistas",
+      "verdict": "Inconclusivo",
+      "explanation": "É uma recordação autobiográfica. Sem relação de disciplinas, docentes e critério de classificação, não é possível reconstruir a contagem nem extrapolá-la para as universidades.",
+      "sources": []
+    },
+    {
+      "cueStart": 467,
+      "cueEnd": 494,
+      "speaker": null,
+      "title": "Ementa de sociologia e classificação ideológica de seus autores",
+      "verdict": "Inconclusivo",
+      "explanation": "A seleção de autores e sua classificação exigem o plano de ensino completo e critérios explícitos. Referência a Marx, Foucault, Du Bois ou Sueli Carneiro não demonstra, por si, filiação marxista de todos os autores ou doutrinação em sala.",
+      "sources": []
+    },
+    {
+      "cueStart": 536,
+      "cueEnd": 543,
+      "speaker": "Wilker Leão",
+      "title": "IRA de 4,95, cancelamento de aulas e perseguição na UnB",
+      "verdict": "Inconclusivo",
+      "explanation": "Não foram obtidos histórico acadêmico, calendários e autos completos. A nota alegada, ainda que confirmada, não resolveria a motivação de cancelamentos ou procedimentos disciplinares.",
+      "sources": []
+    },
+    {
+      "cueStart": 575,
+      "cueEnd": 580,
+      "speaker": "Jones Manoel",
+      "title": "Todas as esferas seriam obrigadas a investir 18% na educação",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "O art. 212 estabelece mínimo de 18% para a União e 25% para estados, Distrito Federal e municípios, sobre receita de impostos, consideradas as transferências. Receita corrente líquida e receita de impostos não são a mesma base.",
+      "sources": [
+        "nov-cf"
+      ]
+    },
+    {
+      "cueStart": 581,
+      "cueEnd": 587,
+      "speaker": "Jones Manoel",
+      "title": "Governos estaduais e Haddad teriam atacado os pisos de educação",
+      "verdict": "Inconclusivo",
+      "explanation": "São citadas iniciativas e governos diferentes, sem identificação integral das propostas e efeitos. Avaliar uma alteração concreta exige seu texto e situação na data, além de distinguir piso de aplicação e dotação total.",
+      "sources": []
+    },
+    {
+      "cueStart": 596,
+      "cueEnd": 633,
+      "speaker": null,
+      "title": "Seleção de pós-graduação permitiria barrar candidatos por ideologia",
+      "verdict": "Inconclusivo",
+      "explanation": "Entrevistas e avaliação de projeto podem integrar seleções acadêmicas. Demonstrar discriminação de um candidato exige edital, critérios, notas e recurso; a existência de avaliação acadêmica não comprova o favorecimento alegado.",
+      "sources": []
+    },
+    {
+      "cueStart": 644,
+      "cueEnd": 651,
+      "speaker": "Jones Manoel",
+      "title": "Percentuais de escolas sem acessibilidade, água, laboratórios e internet",
+      "verdict": "Inconclusivo",
+      "explanation": "O trecho reúne indicadores distintos sem explicitar pesquisa, ano, rede e denominador de cada um. Não se valida a sequência inteira com uma tabela que mede apenas parte dessas condições.",
+      "sources": []
+    },
+    {
+      "cueStart": 658,
+      "cueEnd": 665,
+      "speaker": "Jones Manoel",
+      "title": "Pernambuco compra pescado de fora apesar de quarenta mil famílias pescadoras e atrasa kits",
+      "verdict": "Inconclusivo",
+      "explanation": "Não foram identificados contratos, exercício, quantitativo de famílias e entregas que permitam verificar o conjunto. A existência de produção local não comprova a capacidade de atender cada compra pública.",
+      "sources": []
+    },
+    {
+      "cueStart": 684,
+      "cueEnd": 690,
+      "speaker": "Wilker Leão",
+      "title": "Banca externa e provas objetivas para pós-graduação",
+      "verdict": "opinion",
+      "explanation": "É proposta de alteração da seleção acadêmica. Sua conveniência e os efeitos esperados não constituem fatos demonstrados pela fala.",
+      "sources": []
+    },
+    {
+      "cueStart": 706,
+      "cueEnd": 717,
+      "speaker": "Jones Manoel",
+      "title": "Ingresso na pós-graduação é diferente de concurso para cargo público",
+      "verdict": "Majoritariamente verdadeiro",
+      "explanation": "A seleção para formação acadêmica não é investidura em cargo ou emprego público do art. 37. A autonomia acadêmica admite critérios vinculados ao programa, respeitados edital, igualdade e controle de legalidade.",
+      "sources": [
+        "nov-cf"
+      ]
+    },
+    {
+      "cueStart": 719,
+      "cueEnd": 734,
+      "speaker": "Jones Manoel",
+      "title": "Há mais temporários que efetivos entre professores de todo o Brasil",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "Os dados de vínculo devem ser separados por rede estadual e municipal. Há predominância de temporários em muitas redes estaduais; isso não autoriza estender a mesma proporção a todos os docentes, incluindo municipais, federais e privados.",
+      "sources": [
+        "nov-censo-docentes2024"
+      ]
+    },
+    {
+      "cueStart": 763,
+      "cueEnd": 788,
+      "speaker": "Wilker Leão",
+      "title": "Banca da UFAL e temas de pesquisa tornariam impossível admitir alguém de direita",
+      "verdict": "Inconclusivo",
+      "explanation": "A composição de uma banca e os temas de docentes não provam exclusão universal de candidatos. O edital citado e o histórico de seleção não foram confrontados com resultados e recursos individuais.",
+      "sources": []
+    },
+    {
+      "cueStart": 817,
+      "cueEnd": 836,
+      "speaker": "Wilker Leão",
+      "title": "Duas suspensões, 120 dias e cinco disciplinas canceladas na UnB",
+      "verdict": "Inconclusivo",
+      "explanation": "Os números são apresentados pelo próprio interessado. Sem as decisões completas e seus fundamentos, não foi possível certificar a duração, o alcance e a motivação de todos os atos.",
+      "sources": [],
+      "alsoAt": [
+        {
+          "cueStart": 1881,
+          "cueEnd": 1930
+        }
+      ]
+    },
+    {
+      "cueStart": 848,
+      "cueEnd": 865,
+      "speaker": "Jones Manoel",
+      "title": "Só um em dez concluintes do ensino médio chega à universidade pública e há 2,6 milhões de professores",
+      "verdict": "Inconclusivo",
+      "explanation": "É preciso definir coorte, prazo de ingresso, rede e se a contagem inclui ensino superior ou apenas educação básica. Não foram reproduzidos os dois números com esses recortes.",
+      "sources": []
+    },
+    {
+      "cueStart": 867,
+      "cueEnd": 881,
+      "speaker": "Jones Manoel",
+      "title": "Quatorze estados têm mais temporários que efetivos, com percentuais de até 79%",
+      "verdict": "Inconclusivo",
+      "explanation": "O problema de contratação temporária é documentado pelo Censo, mas o ano da lista recitada não está definido. Não foram reproduzidos os oito percentuais e o total de quatorze usando uma mesma edição e rede.",
+      "sources": [
+        "nov-censo-docentes2024"
+      ]
+    },
+    {
+      "cueStart": 920,
+      "cueEnd": 928,
+      "speaker": "Jones Manoel",
+      "title": "Lei de Responsabilidade Fiscal limita pessoal, mas não terceirização",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "O art. 18, § 1º, manda contabilizar terceirização que substitui servidores e empregados públicos como outras despesas de pessoal. Outros contratos podem ter tratamento distinto; não há exclusão geral de toda terceirização.",
+      "sources": [
+        "nov-lrf"
+      ]
+    },
+    {
+      "cueStart": 929,
+      "cueEnd": 938,
+      "speaker": "Jones Manoel",
+      "title": "Professores ganham metade de profissionais com mesma formação e mais de mil municípios não pagam o piso",
+      "verdict": "Inconclusivo",
+      "explanation": "Comparação salarial requer jornada e população de referência; cumprimento do piso exige levantamento de vencimento básico por município e ano. O conjunto não foi reproduzido com essas definições.",
+      "sources": []
+    },
+    {
+      "cueStart": 943,
+      "cueEnd": 943,
+      "speaker": "Wilker Leão",
+      "title": "O piso nacional do professor seria cerca de R$ 4.557",
+      "verdict": "Falso",
+      "explanation": "Na data do debate, em maio de 2025, o piso nacional para quarenta horas semanais era R$ 4.867,77, com efeitos desde janeiro. Jornadas menores têm proporcionalidade; o número citado não é o piso daquele ano.",
+      "sources": [
+        "nov-piso2025"
+      ]
+    },
+    {
+      "cueStart": 955,
+      "cueEnd": 974,
+      "speaker": "Wilker Leão",
+      "title": "Parcerias público-privadas e concorrência aumentariam salários docentes",
+      "verdict": "opinion",
+      "explanation": "É uma proposta de política e uma previsão econômica. Não há demonstração de que a mudança produziria o aumento salarial sugerido.",
+      "sources": []
+    },
+    {
+      "cueStart": 976,
+      "cueEnd": 980,
+      "speaker": "Wilker Leão",
+      "title": "Construtivismo de Piaget seria uma lógica marxista",
+      "verdict": "Inconclusivo",
+      "explanation": "O trecho não cita obra ou passagem de Piaget que fundamente a equivalência. Teoria de desenvolvimento cognitivo, orientação pedagógica e filiação política são categorias diferentes; a resposta do adversário não substitui evidência bibliográfica.",
+      "sources": []
+    },
+    {
+      "cueStart": 989,
+      "cueEnd": 994,
+      "speaker": "Wilker Leão",
+      "title": "A formação das licenciaturas se resume a duas disciplinas e uma delas só ensina marxismo",
+      "verdict": "Inconclusivo",
+      "explanation": "A generalização exige matriz curricular, estágio, práticas e planos de ensino. O relato sobre duas disciplinas cursadas não comprova a totalidade da formação de todas as licenciaturas.",
+      "sources": []
+    },
+    {
+      "cueStart": 1003,
+      "cueEnd": 1004,
+      "speaker": "Jones Manoel",
+      "title": "Milton Friedman não desenvolveu corrente pedagógica própria",
+      "verdict": "Inconclusivo",
+      "explanation": "Friedman escreveu sobre financiamento e gestão da educação em 1955. Isso demonstra reflexão de política educacional, mas não equivale a uma teoria pedagógica ou de aprendizagem. A ausência de uma corrente própria não pode ser refutada apenas pela existência desse ensaio; a distinção feita na fala foi preservada.",
+      "sources": [
+        "nov-friedman"
+      ]
+    },
+    {
+      "cueStart": 1006,
+      "cueEnd": 1018,
+      "speaker": "Jones Manoel",
+      "title": "PPPs escolares só cuidam de manutenção e não podem alterar trabalho pedagógico sem PEC",
+      "verdict": "Inconclusivo",
+      "explanation": "Os modelos contratuais e leis locais precisam ser identificados. A descrição de concessões não pedagógicas não comprova uma proibição constitucional absoluta para todo arranjo nem o superlativo histórico sobre o número de PPPs.",
+      "sources": []
+    },
+    {
+      "cueStart": 1029,
+      "cueEnd": 1038,
+      "speaker": "Wilker Leão",
+      "title": "BNCC não determina conteúdos e a habilidade EM13LP45 exemplifica isso",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "A habilidade citada existe e trata de leitura literária e diálogo entre interpretações. A BNCC contém outras habilidades e objetos de conhecimento; uma habilidade isolada não demonstra inexistência de conteúdos em toda a educação básica.",
+      "sources": [
+        "nov-bncc"
+      ]
+    },
+    {
+      "cueStart": 1067,
+      "cueEnd": 1080,
+      "speaker": "Jones Manoel",
+      "title": "Minas teve vinte mil afastamentos e São Paulo entre vinte e vinte e cinco mil ou 112 por dia",
+      "verdict": "Inconclusivo",
+      "explanation": "Licenças, dias afastados e pessoas únicas não são medidas equivalentes. Sem bases administrativas e períodos definidos, não foi reproduzida a sequência de números.",
+      "sources": []
+    },
+    {
+      "cueStart": 1081,
+      "cueEnd": 1089,
+      "speaker": "Jones Manoel",
+      "title": "Dez a quinze alunos seria a recomendação universal, contra médias de 25 e turmas de 40 a 45",
+      "verdict": "Inconclusivo",
+      "explanation": "Não foi identificada recomendação universal com etapa, disciplina e órgão responsável. Razão aluno/professor e tamanho de turma também não são a mesma medida.",
+      "sources": []
+    },
+    {
+      "cueStart": 1085,
+      "cueEnd": 1088,
+      "speaker": "Jones Manoel",
+      "title": "Um terço da jornada docente deve ser reservado a atividades fora da interação com alunos",
+      "verdict": "Verdadeiro",
+      "explanation": "A Lei 11.738/2008 limita a dois terços da jornada o trabalho de interação com educandos. A garantia legal não comprova, sem levantamento próprio, o grau de descumprimento em cada rede.",
+      "sources": [
+        "nov-lei-piso"
+      ]
+    },
+    {
+      "cueStart": 1090,
+      "cueEnd": 1094,
+      "speaker": "Jones Manoel",
+      "title": "Faltam professores de exatas e o Pé-de-Meia Licenciaturas fracassou",
+      "verdict": "Inconclusivo",
+      "explanation": "A carência varia por disciplina, local e indicador. O programa era recente em maio de 2025; a avaliação de fracasso exige metas, inscrições elegíveis, ocupação e horizonte de acompanhamento.",
+      "sources": []
+    },
+    {
+      "cueStart": 1113,
+      "cueEnd": 1121,
+      "speaker": "Wilker Leão",
+      "title": "Disciplinas sobre LGBT não trazem retorno social",
+      "verdict": "opinion",
+      "explanation": "É julgamento sobre a utilidade de áreas de estudo. A fala não define uma medida de retorno, custo ou resultado que permita uma comparação factual.",
+      "sources": []
+    },
+    {
+      "cueStart": 1133,
+      "cueEnd": 1161,
+      "speaker": "Jones Manoel",
+      "title": "Modelo dos CIEPs de Brizola e Darcy Ribeiro teria serviços integrados",
+      "verdict": "Inconclusivo",
+      "explanation": "O relato histórico e a comparação com escolas atuais requerem projetos e dados de implementação. Não se infere a oferta real de todos os serviços em todas as unidades apenas do desenho do programa.",
+      "sources": []
+    },
+    {
+      "cueStart": 1170,
+      "cueEnd": 1197,
+      "speaker": "Wilker Leão",
+      "title": "Novo ensino médio e parcerias com o Sistema S reduziriam evasão",
+      "verdict": "opinion",
+      "explanation": "A defesa do modelo e a expectativa de redução da evasão são propostas. O trecho não apresenta avaliação com grupo de comparação que estabeleça esse efeito.",
+      "sources": []
+    },
+    {
+      "cueStart": 1235,
+      "cueEnd": 1235,
+      "speaker": null,
+      "title": "Educação pública movimenta orçamento superior a R$ 200 bilhões",
+      "verdict": "Inconclusivo",
+      "explanation": "Não se informa exercício, esfera de governo ou se o total é orçamento autorizado ou executado. O valor isolado não permite comparação reproduzível.",
+      "sources": []
+    },
+    {
+      "cueStart": 1278,
+      "cueEnd": 1300,
+      "speaker": "Wilker Leão",
+      "title": "Fundir cursos de biblioteconomia, museologia, arquivologia e antropologia",
+      "verdict": "opinion",
+      "explanation": "É proposta de reorganização de cursos. A conveniência de fundi-los não pode ser decidida apenas pela preferência declarada.",
+      "sources": []
+    },
+    {
+      "cueStart": 1284,
+      "cueEnd": 1300,
+      "speaker": "Wilker Leão",
+      "title": "Esses cursos não oferecem emprego ou retorno à sociedade",
+      "verdict": "Inconclusivo",
+      "explanation": "São afirmações amplas sobre profissões diferentes. Não foram apresentados dados de emprego de egressos, demanda e atividades culturais que sustentem a ausência de retorno.",
+      "sources": []
+    },
+    {
+      "cueStart": 1323,
+      "cueEnd": 1331,
+      "speaker": "Jones Manoel",
+      "title": "As 69 universidades federais têm orçamento de apenas R$ 10 bilhões",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "O número é compatível com a ordem de grandeza de custeio e investimento, mas não com todo o orçamento, que também inclui despesas obrigatórias. O TCU separa explicitamente as dotações discricionárias; omitir essa distinção reduz artificialmente o total.",
+      "sources": [
+        "nov-uni-orcamento"
+      ]
+    },
+    {
+      "cueStart": 1332,
+      "cueEnd": 1345,
+      "speaker": "Jones Manoel",
+      "title": "Brasil tem menos de cinco mil bibliotecas e mais de três mil municípios sem cinema, teatro e museu",
+      "verdict": "Inconclusivo",
+      "explanation": "Faltam ano, cadastro de bibliotecas e definição de ausência simultânea ou separada dos três equipamentos. Não foi reproduzido o conjunto nem a comparação per capita com países vizinhos.",
+      "sources": []
+    },
+    {
+      "cueStart": 1351,
+      "cueEnd": 1355,
+      "speaker": "Jones Manoel",
+      "title": "Incêndio do Museu Nacional decorreu de falta de manutenção e museus explicam turismo de Paris",
+      "verdict": "Inconclusivo",
+      "explanation": "A causa técnica do incêndio e a relação entre equipamentos culturais e turismo são questões distintas. Não foram consultados laudo e dados comparáveis que sustentem a combinação causal apresentada.",
+      "sources": []
+    },
+    {
+      "cueStart": 1408,
+      "cueEnd": 1416,
+      "speaker": "Jones Manoel",
+      "title": "Metade das vagas federais ficou vazia em 2024",
+      "verdict": "Inconclusivo",
+      "explanation": "Vagas novas, remanescentes, ocupação e evasão têm denominadores distintos. Em maio de 2025, não se deve presumir disponível o Censo Superior 2024 divulgado posteriormente. A cifra não foi reproduzida com fonte contemporânea.",
+      "sources": []
+    },
+    {
+      "cueStart": 1417,
+      "cueEnd": 1424,
+      "speaker": "Jones Manoel",
+      "title": "Somente 47,43% dos ingressantes no ensino superior público concluíram em 2023",
+      "verdict": "Inconclusivo",
+      "explanation": "Dividir concluintes de um ano por ingressantes do mesmo ano não é taxa de conclusão de uma coorte. A legenda não identifica a coorte e o prazo que originariam 47,43%; não foi validado esse indicador.",
+      "sources": [
+        "nov-censo-superior2023"
+      ]
+    },
+    {
+      "cueStart": 1480,
+      "cueEnd": 1490,
+      "speaker": "Jones Manoel",
+      "title": "Universidades pagam a mesma tarifa de energia que residências e energia é a maior despesa da UFRJ",
+      "verdict": "Inconclusivo",
+      "explanation": "Tarifas dependem de classe, tensão, demanda contratada e tributos. Não foram reunidos contratos e demonstrativo de despesas da UFRJ para certificar equivalência tarifária ou posição no orçamento.",
+      "sources": []
+    },
+    {
+      "cueStart": 1491,
+      "cueEnd": 1496,
+      "speaker": "Jones Manoel",
+      "title": "FHC proibiu contratar auxiliares e terceirizado custa cinco mínimos mas recebe um",
+      "verdict": "Inconclusivo",
+      "explanation": "A reorganização de cargos e o custo de contratos exigem normas, ano e planilha de um serviço. O valor cobrado inclui encargos e outros itens; não foi demonstrada uma razão universal de cinco para um.",
+      "sources": []
+    },
+    {
+      "cueStart": 1560,
+      "cueEnd": 1579,
+      "speaker": "Wilker Leão",
+      "title": "Festas quinzenais e danos ao patrimônio na UnB",
+      "verdict": "Inconclusivo",
+      "explanation": "Os eventos, datas, autorizações e danos não foram individualizados com documentação suficiente. A crítica ao uso do espaço não comprova ilicitude de todos os eventos.",
+      "sources": []
+    },
+    {
+      "cueStart": 1569,
+      "cueEnd": 1574,
+      "speaker": "Wilker Leão",
+      "title": "Pichação pode levar à prisão",
+      "verdict": "Majoritariamente verdadeiro",
+      "explanation": "A Lei de Crimes Ambientais tipifica pichar ou conspurcar edificação ou monumento urbano, com detenção e multa, e distingue grafite autorizado. Nem toda manifestação gráfica é automaticamente crime ou leva a encarceramento efetivo.",
+      "sources": [
+        "nov-lei9605"
+      ]
+    },
+    {
+      "cueStart": 1601,
+      "cueEnd": 1613,
+      "speaker": "Jones Manoel",
+      "title": "Universidade pode promover atividades culturais que não perturbem as aulas",
+      "verdict": "opinion",
+      "explanation": "É defesa de uma forma de convivência e uso do espaço universitário. A licitude concreta depende da atividade e das regras aplicáveis.",
+      "sources": []
+    },
+    {
+      "cueStart": 1621,
+      "cueEnd": 1632,
+      "speaker": "Jones Manoel",
+      "title": "Professores brasileiros trabalham mais, ganham 47% menos e gastos caíram 2,5%",
+      "verdict": "Inconclusivo",
+      "explanation": "A OCDE apresenta vários indicadores de salário, tempo de ensino e gasto. A sequência precisa de etapas, paridade de compra, período e unidade; não se confirmou que todos os números recitados compartilhem a mesma base.",
+      "sources": [
+        "nov-eag2024"
+      ]
+    },
+    {
+      "cueStart": 1635,
+      "cueEnd": 1642,
+      "speaker": "Jones Manoel",
+      "title": "Kits de robótica e R$ 50 milhões em emendas para cada parlamentar em quatro anos",
+      "verdict": "Inconclusivo",
+      "explanation": "O trecho mistura investigação de compras e regras de emendas variáveis no tempo. Não foram identificados os processos e a composição da cifra por parlamentar.",
+      "sources": []
+    },
+    {
+      "cueStart": 1667,
+      "cueEnd": 1693,
+      "speaker": "Jones Manoel",
+      "title": "Brasil perdeu cinquenta mil mestres e doutores e 70% dos acadêmicos dos EUA cogitam sair",
+      "verdict": "Inconclusivo",
+      "explanation": "Não se identificam pesquisa, amostra e janela temporal de cada número. A fala ainda varia o período da perda brasileira; intenção declarada em enquete não corresponde a migração efetiva.",
+      "sources": []
+    },
+    {
+      "cueStart": 1734,
+      "cueEnd": 1741,
+      "speaker": "Jones Manoel",
+      "title": "Bolsas de produtividade e dedicação explicam diferenças de remuneração",
+      "verdict": "Inconclusivo",
+      "explanation": "Há modalidades diferentes de bolsas e regimes de trabalho. A comparação individual exige contracheques, órgão concedente e regras da bolsa; não foi certificada a composição de rendimentos.",
+      "sources": []
+    },
+    {
+      "cueStart": 1771,
+      "cueEnd": 1870,
+      "speaker": null,
+      "title": "Debate sobre Thiago Braga, Losurdo e credibilidade de editoras",
+      "verdict": "Inconclusivo",
+      "explanation": "A aceitação ou rejeição de um livro depende das alegações e referências examinadas. Prestígio, publicação no exterior e posição ideológica não demonstram a correção de todos os argumentos; não foram auditados os livros e números citados.",
+      "sources": []
+    },
+    {
+      "cueStart": 1881,
+      "cueEnd": 1930,
+      "speaker": "Wilker Leão",
+      "title": "Publicidade garante direito irrestrito de gravar qualquer aula e pessoa",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "Publicidade administrativa não elimina direitos de imagem, privacidade e regras de funcionamento. A Constituição protege essas dimensões simultaneamente; não decorre do princípio uma autorização irrestrita para qualquer gravação e divulgação.",
+      "sources": [
+        "nov-cf"
+      ]
+    },
+    {
+      "cueStart": 1976,
+      "cueEnd": 1992,
+      "speaker": "Wilker Leão",
+      "title": "Mais de setenta vídeos envolveriam menos de trinta aulas",
+      "verdict": "Inconclusivo",
+      "explanation": "Não foi disponibilizada uma relação completa de vídeos e aulas com critério de contagem. Publicações editadas e aulas únicas são unidades diferentes.",
+      "sources": []
+    },
+    {
+      "cueStart": 2001,
+      "cueEnd": 2011,
+      "speaker": "Wilker Leão",
+      "title": "Retirar autonomia universitária e tornar currículos objetivos",
+      "verdict": "opinion",
+      "explanation": "É proposta constitucional e curricular. A preferência política não demonstra efeitos empíricos sobre qualidade ou pluralidade.",
+      "sources": []
+    },
+    {
+      "cueStart": 2017,
+      "cueEnd": 2017,
+      "speaker": null,
+      "title": "Sol Nascente está entre as maiores favelas da América Latina",
+      "verdict": "Inconclusivo",
+      "explanation": "O superlativo depende de limites territoriais e definição comparável de favela entre países. O trecho não apresenta esse levantamento regional.",
+      "sources": []
+    }
+  ],
+  "referenceDate": "2025-05-28",
+  "reviewedAt": "2026-11-01T04:50:57.489Z",
+  "reviewStatus": "reviewed",
+  "reviewMethod": "text-and-document-review",
+  "transcriptSha256": "79d5459d8494a6db923ea98f3fe2d8b599a397fbe52b8ea3d7d54c85e0aa1ebc",
+  "scannedThrough": 2074,
+  "video": {
+    "id": "KMlx9hK1EH4",
+    "url": "https://www.youtube.com/watch?v=KMlx9hK1EH4",
+    "title": "A universidade federal doutrina os alunos?",
+    "channel": "Podcast 3 irmãos",
+    "thumbnailUrl": "https://i.ytimg.com/vi/KMlx9hK1EH4/hqdefault.jpg"
+  }
+}

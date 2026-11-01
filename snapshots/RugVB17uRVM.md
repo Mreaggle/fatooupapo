@@ -8,7 +8,7 @@
     "channel": "Band Jornalismo",
     "thumbnailUrl": "https://i.ytimg.com/vi/RugVB17uRVM/hqdefault.jpg"
   },
-  "analyzedAt": "2026-10-29T00:00:00.000Z",
+  "analyzedAt": "2026-11-01T04:51:00.000Z",
   "status": "completed",
   "summary": "O debate discute economia, segurança, políticas sociais e serviços públicos. Cada afirmação tem sua conclusão e as fontes citadas, com as divergências e incertezas indicadas.",
   "participants": [
@@ -46,21 +46,26 @@
       "topic": "Segurança",
       "quote": "marginais com leis mais duras, com a lei antifacção que nós aprovamos, os líderes dessas organizações vão ficar até 80 anos presos. Você que mora nessas nessas",
       "speaker": "Flávio Bolsonaro",
-      "speakerOrigin": "fact-check-source",
       "timestampSeconds": 401,
       "cueStart": 147,
       "cueEnd": 150,
       "verdict": "Impreciso ou fora de contexto",
-      "explanation": "Classificação reaproveitada de Lupa. Esta importação não representa uma nova apuração independente. A Lei Antifacção (Lei nº 15.358/2026) foi apresentada pela Presidência da República, no governo Lula, via Projeto de Lei nº 5585/2025, e sancionada em março deste ano. O artigo 2º prevê reclusão de 20 a 40 anos para o crime de domínio social estruturado, com aumento de dois terços até o dobro para quem exerce comando ou liderança, mesmo sem executar pessoalmente os atos.",
+      "explanation": "A Lei Antifacção agravou penas e contém hipóteses de aumento, mas somar ou dobrar penas abstratas não equivale a oitenta anos efetivos de prisão. O art. 75 do Código Penal limita o tempo de cumprimento a quarenta anos, ressalvadas regras de unificação legalmente aplicáveis.",
       "evidence": [
         {
-          "title": "Checagem de Lupa",
-          "url": "https://www.agencialupa.org/checagem/2026/10/18/ao-vivo-checagem-do-debate-entre-lula-e-flavio-bolsonaro-na-band/",
-          "publisher": "Lupa",
+          "title": "Tramitação e sanção da Lei Antifacção em março de 2026",
+          "url": "https://www.congressonacional.leg.br/materias/materias-bicamerais/-/ver/pl-5582-2025",
+          "publisher": "Congresso Nacional",
+          "position": "context"
+        },
+        {
+          "title": "Código Penal brasileiro — texto compilado",
+          "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+          "publisher": "Presidência da República",
           "position": "context"
         }
       ],
-      "limitations": "Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.",
+      "limitations": "Pesquisa na web e revisão documental em 2026-11-01, com referência ao debate de 2026-10-18. Locutor atribuído pelo contexto textual, sem conferência acústica. A citação mantém a legenda fornecida. As classificações importadas permanecem como histórico e não determinam esta conclusão.",
       "importedChecks": [
         {
           "publisher": "Lupa",
@@ -76,27 +81,20 @@
       "topic": "Geral",
       "quote": "que coloca nas ruas marginais perigosos alegando que não tem vagas no sistema penitenciário. Eu vou construir mais de",
       "speaker": "Flávio Bolsonaro",
-      "speakerOrigin": "fact-check-source",
       "timestampSeconds": 444,
       "cueStart": 165,
       "cueEnd": 167,
-      "verdict": "Inconclusivo",
-      "explanation": "As fontes editoriais reunidas divergem na classificação. A divergência foi preservada; não foi escolhido um vencedor por maioria. Não há norma que preveja a soltura automática de condenados por crimes hediondos — ou por qualquer outro crime — em razão da falta de vagas no sistema prisional. Existem medidas que permitem revisar a situação dos presos e autorizar saídas antecipadas, mas sua aplicação depende de decisão judicial, que deve considerar o tempo de pena cumprido, o comportamento do condenado, a natureza do crime praticado e os demais requisitos previstos na legislação.",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "A Súmula Vinculante 56 proíbe regime mais gravoso por falta de estabelecimento adequado e exige alternativas avaliadas judicialmente. Ela não manda libertar indiscriminadamente todos os presos nem constitui política pessoal do presidente.",
       "evidence": [
         {
-          "title": "Checagem de Lupa",
-          "url": "https://www.agencialupa.org/checagem/2026/10/18/ao-vivo-checagem-do-debate-entre-lula-e-flavio-bolsonaro-na-band/",
-          "publisher": "Lupa",
-          "position": "context"
-        },
-        {
-          "title": "Checagem de Aos Fatos",
-          "url": "https://www.aosfatos.org/noticias/checamos-lula-flavio-bolsonaro-debate-band/#ae98f6ac-9518-41a1-ba91-5de7b9a7857c",
-          "publisher": "Aos Fatos",
+          "title": "Súmula Vinculante 56: regime prisional e falta de vagas",
+          "url": "https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp?base=26&sumula=3352",
+          "publisher": "Supremo Tribunal Federal",
           "position": "context"
         }
       ],
-      "limitations": "Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.",
+      "limitations": "Pesquisa na web e revisão documental em 2026-11-01, com referência ao debate de 2026-10-18. Locutor atribuído pelo contexto textual, sem conferência acústica. A citação mantém a legenda fornecida. As classificações importadas permanecem como histórico e não determinam esta conclusão.",
       "importedChecks": [
         {
           "publisher": "Lupa",
@@ -118,21 +116,20 @@
       "topic": "Geral",
       "quote": "Todo mundo sabe que a Constituição de 88 garantiu que a segurança pública era uma das responsabilidades dos estados.",
       "speaker": "Lula",
-      "speakerOrigin": "fact-check-source",
       "timestampSeconds": 487,
       "cueStart": 185,
       "cueEnd": 188,
-      "verdict": "Impreciso ou fora de contexto",
-      "explanation": "Classificação reaproveitada de Aos Fatos. Esta importação não representa uma nova apuração independente. O artigo 144 da Constituição determina que a segurança pública “é dever do Estado, direito e responsabilidade de todos” e diz que ela deve ser preservada por seis polícias: a federal, a rodoviária federal, a ferroviária federal, a civil, a militar e a penal federal. Por mais que a maior parte dos crimes seja do âmbito das instituições estaduais — polícias civil e militar —, o texto constitucional também detalha quais tipos de infrações são investigadas pela esfera federal. A PF, por exemplo, apura infrações penais de ordem política, infrações com repercussão interestadual ou internacional e também tem o trabalho de combater o tráfico de…",
+      "verdict": "Verdadeiro",
+      "explanation": "O art. 144 atribui aos estados polícias civis e militares; a segurança também envolve União e municípios. A fala diz “uma das responsabilidades” dos estados, sem excluir essas competências complementares.",
       "evidence": [
         {
-          "title": "Checagem de Aos Fatos",
-          "url": "https://www.aosfatos.org/noticias/checamos-lula-flavio-bolsonaro-debate-band/#561a4a04-d71a-46b4-b07b-afb8c3da06b8",
-          "publisher": "Aos Fatos",
+          "title": "Constituição Federal — arts. 22, 37, 144, 207 e 212",
+          "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+          "publisher": "Presidência da República",
           "position": "context"
         }
       ],
-      "limitations": "Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.",
+      "limitations": "Pesquisa na web e revisão documental em 2026-11-01, com referência ao debate de 2026-10-18. Locutor atribuído pelo contexto textual, sem conferência acústica. A citação mantém a legenda fornecida. As classificações importadas permanecem como histórico e não determinam esta conclusão.",
       "importedChecks": [
         {
           "publisher": "Aos Fatos",
@@ -148,33 +145,20 @@
       "topic": "Segurança",
       "quote": "Eu já fiz a lei antifacção, ela foi aprovada, já aumentamos o tempo de cadeia para aqueles que participam da da da das facções. Nós já estamos",
       "speaker": "Lula",
-      "speakerOrigin": "fact-check-source",
       "timestampSeconds": 510,
       "cueStart": 196,
       "cueEnd": 199,
-      "verdict": "Inconclusivo",
-      "explanation": "As fontes editoriais reunidas divergem na classificação. A divergência foi preservada; não foi escolhido um vencedor por maioria. A Lei Antifacção (Lei nº 15.358/2026) é oriunda de um Projeto de Lei (PL) apresentado em novembro de 2025 pelo poder Executivo — chefiado pelo presidente Lula. O PL 5582, enviado à Câmara em 1ª de novembro de 2025, previa o Marco Legal de Combate ao Crime Organizado no Brasil.",
+      "verdict": "Verdadeiro",
+      "explanation": "O PL 5.582/2025 resultou na Lei 15.358, sancionada em março de 2026, com agravamento de penas para atuação em organizações criminosas. A aprovação é anterior ao debate; sua existência não demonstra, por si, redução já causada na criminalidade.",
       "evidence": [
         {
-          "title": "Checagem de Lupa",
-          "url": "https://www.agencialupa.org/checagem/2026/10/18/ao-vivo-checagem-do-debate-entre-lula-e-flavio-bolsonaro-na-band/",
-          "publisher": "Lupa",
-          "position": "context"
-        },
-        {
-          "title": "Checagem de Aos Fatos",
-          "url": "https://www.aosfatos.org/noticias/checamos-lula-flavio-bolsonaro-debate-band/#38fe2b22-17be-4460-b176-4cde13dbb44b",
-          "publisher": "Aos Fatos",
-          "position": "context"
-        },
-        {
-          "title": "Checagem de g1 · Fato ou Fake",
-          "url": "https://g1.globo.com/fato-ou-fake/eleicoes/noticia/2026/10/19/veja-o-que-e-fato-ou-fake-nas-falas-de-flavio-bolsonaro-e-lula-no-debate-da-band-no-2o-turno-das-eleicoes-2026.ghtml#chunk-6uukm",
-          "publisher": "g1 · Fato ou Fake",
+          "title": "Tramitação e sanção da Lei Antifacção em março de 2026",
+          "url": "https://www.congressonacional.leg.br/materias/materias-bicamerais/-/ver/pl-5582-2025",
+          "publisher": "Congresso Nacional",
           "position": "context"
         }
       ],
-      "limitations": "Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.",
+      "limitations": "Pesquisa na web e revisão documental em 2026-11-01, com referência ao debate de 2026-10-18. Locutor atribuído pelo contexto textual, sem conferência acústica. A citação mantém a legenda fornecida. As classificações importadas permanecem como histórico e não determinam esta conclusão.",
       "importedChecks": [
         {
           "publisher": "Lupa",
@@ -202,27 +186,20 @@
       "topic": "Geral",
       "quote": "E tenho o orgulho de ter sido o primeiro presidente da República a conseguir dois graus de investimento nesse país. No meu, de 2007 a 2010. Depois nós perdemos. E tenho o orgulho de ter o",
       "speaker": "Lula",
-      "speakerOrigin": "fact-check-source",
       "timestampSeconds": 643,
       "cueStart": 255,
       "cueEnd": 259,
-      "verdict": "Inconclusivo",
-      "explanation": "As fontes editoriais reunidas divergem na classificação. A divergência foi preservada; não foi escolhido um vencedor por maioria. Lula era presidente quando o Brasil recebeu, pela primeira vez, dois graus de investimento — avaliação conferida por agências internacionais de risco a países considerados bons pagadores e seguros para investir. Em 2008, sob gestão de Lula, o Brasil recebeu grau concedido pela S&P (Standard & Poor’s) e pela Fitch Ratings. No ano seguinte, o país conquistou reconhecimento da Moody’s. O Brasil perdeu os graus de investimento em 2015, no governo Dilma Rousseff (PT).",
+      "verdict": "Majoritariamente verdadeiro",
+      "explanation": "S&P e Fitch concederam grau de investimento em 2008; Moody’s, em 2009, durante o segundo governo Lula. O marco ocorreu no intervalo indicado. São avaliações de agências distintas, e não dois degraus necessariamente obtidos numa única escala.",
       "evidence": [
         {
-          "title": "Checagem de Aos Fatos",
-          "url": "https://www.aosfatos.org/noticias/checamos-lula-flavio-bolsonaro-debate-band/#c6a0757d-0d16-4c1e-938b-e6bf79adfe23",
-          "publisher": "Aos Fatos",
-          "position": "context"
-        },
-        {
-          "title": "Checagem de g1 · Fato ou Fake",
-          "url": "https://g1.globo.com/fato-ou-fake/eleicoes/noticia/2026/10/19/veja-o-que-e-fato-ou-fake-nas-falas-de-flavio-bolsonaro-e-lula-no-debate-da-band-no-2o-turno-das-eleicoes-2026.ghtml#chunk-hs7a",
-          "publisher": "g1 · Fato ou Fake",
+          "title": "Histórico das classificações soberanas até 2009",
+          "url": "https://www.gov.br/fazenda/pt-br/acesso-a-informacao/auditorias/secretaria-do-tesouro-nacional-stn/relatorio-de-auditoria-2010.pdf",
+          "publisher": "Ministério da Fazenda — Tesouro Nacional",
           "position": "context"
         }
       ],
-      "limitations": "Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.",
+      "limitations": "Pesquisa na web e revisão documental em 2026-11-01, com referência ao debate de 2026-10-18. Locutor atribuído pelo contexto textual, sem conferência acústica. A citação mantém a legenda fornecida. As classificações importadas permanecem como histórico e não determinam esta conclusão.",
       "importedChecks": [
         {
           "publisher": "Aos Fatos",
@@ -244,33 +221,20 @@
       "topic": "Geral",
       "quote": "investimento. É importante lembrar que esse país cresceu 10% e 1/2% em 2010 e depois que eu deixei a presidente ele só voltou a crescer acima de 3% depois que eu votei na presidenta da República por",
       "speaker": "Lula",
-      "speakerOrigin": "fact-check-source",
       "timestampSeconds": 661,
       "cueStart": 262,
       "cueEnd": 266,
       "verdict": "Inconclusivo",
-      "explanation": "Há divergência relevante entre a citação publicada e a legenda automática. A conclusão depende de conferência do áudio. Segundo dados da série histórica do Instituto Brasileiro de Geografia e Estatística (IBGE), que trata do crescimento ou retração da economia brasileira, o Brasil encerrou o ano de 2010 — o último do segundo mandato de Lula — com um crescimento de 7,5%.",
+      "explanation": "A série oficial registra PIB de 7,5% em 2010, mas o SRT diz “10% e 1/2%”. A discrepância impede atribuir um número literal com segurança sem ouvir o áudio. O dado histórico está verificado; a legenda não foi silenciosamente corrigida.",
       "evidence": [
         {
-          "title": "Checagem de Lupa",
-          "url": "https://www.agencialupa.org/checagem/2026/10/18/ao-vivo-checagem-do-debate-entre-lula-e-flavio-bolsonaro-na-band/",
-          "publisher": "Lupa",
-          "position": "context"
-        },
-        {
-          "title": "Checagem de Aos Fatos",
-          "url": "https://www.aosfatos.org/noticias/checamos-lula-flavio-bolsonaro-debate-band/#c0da81c1-9546-4e11-85f5-3d3cb9b7f4f4",
-          "publisher": "Aos Fatos",
-          "position": "context"
-        },
-        {
-          "title": "Checagem de Aos Fatos",
-          "url": "https://www.aosfatos.org/noticias/checamos-lula-flavio-bolsonaro-debate-band/#7e318c11-def9-4d49-8f13-525016d9ae2a",
-          "publisher": "Aos Fatos",
+          "title": "Panorama macroeconômico — série histórica do PIB",
+          "url": "https://www.gov.br/fazenda/pt-br/central-de-conteudo/publicacoes/conjuntura-economica/panorama-macroeconomico/2025/panmacro_slides_julho25.pdf",
+          "publisher": "Ministério da Fazenda",
           "position": "context"
         }
       ],
-      "limitations": "O trecho contém divergência relevante de número/expressão entre SRT e checagem publicada. Não concluir sem conferir o áudio. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. 2 registros sobre a mesma afirmação foram reunidos em um único item, sem multiplicar fontes nos gráficos. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.",
+      "limitations": "Pesquisa na web e revisão documental em 2026-11-01, com referência ao debate de 2026-10-18. Locutor atribuído pelo contexto textual, sem conferência acústica. A citação mantém a legenda fornecida. As classificações importadas permanecem como histórico e não determinam esta conclusão.",
       "importedChecks": [
         {
           "publisher": "Lupa",
@@ -298,27 +262,20 @@
       "topic": "Geral",
       "quote": "depois que eu deixei a presidente ele só voltou a crescer acima de 3% depois que eu votei na presidenta da República por",
       "speaker": "Lula",
-      "speakerOrigin": "fact-check-source",
       "timestampSeconds": 668,
       "cueStart": 264,
       "cueEnd": 266,
       "verdict": "Falso",
-      "explanation": "Classificação reaproveitada de Lupa, Aos Fatos. Esta importação não representa uma nova apuração independente. A economia do Brasil cresceu 3% ou mais em outros governos e não apenas nas gestões de Lula. Em 2011, por exemplo, primeiro ano do governo de Dilma Rousseff (PT), o Produto Interno Bruto (PIB) brasileiro cresceu 3,9%. Em 2013, cresceu 3,0%.",
+      "explanation": "O PIB cresceu acima de 3% em anos entre a saída de Lula em 2010 e o retorno em 2023, incluindo 2011 e 2021. A afirmação de exclusividade é refutada pela série histórica, independentemente de revisões pontuais de valores.",
       "evidence": [
         {
-          "title": "Checagem de Lupa",
-          "url": "https://www.agencialupa.org/checagem/2026/10/18/ao-vivo-checagem-do-debate-entre-lula-e-flavio-bolsonaro-na-band/",
-          "publisher": "Lupa",
-          "position": "context"
-        },
-        {
-          "title": "Checagem de Aos Fatos",
-          "url": "https://www.aosfatos.org/noticias/checamos-lula-flavio-bolsonaro-debate-band/#f9acd0fa-842c-4c29-b06d-daae96a2e6d4",
-          "publisher": "Aos Fatos",
+          "title": "Panorama macroeconômico — série histórica do PIB",
+          "url": "https://www.gov.br/fazenda/pt-br/central-de-conteudo/publicacoes/conjuntura-economica/panorama-macroeconomico/2025/panmacro_slides_julho25.pdf",
+          "publisher": "Ministério da Fazenda",
           "position": "context"
         }
       ],
-      "limitations": "Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.",
+      "limitations": "Pesquisa na web e revisão documental em 2026-11-01, com referência ao debate de 2026-10-18. Locutor atribuído pelo contexto textual, sem conferência acústica. A citação mantém a legenda fornecida. As classificações importadas permanecem como histórico e não determinam esta conclusão.",
       "importedChecks": [
         {
           "publisher": "Lupa",
@@ -340,21 +297,20 @@
       "topic": "Geral",
       "quote": "criamos o MEI. E por conta do MEI nós temos 17 milhões e e 500 mil MEIs hoje.",
       "speaker": "Lula",
-      "speakerOrigin": "fact-check-source",
       "timestampSeconds": 698,
       "cueStart": 278,
       "cueEnd": 279,
-      "verdict": "Verdadeiro",
-      "explanation": "Classificação reaproveitada de Aos Fatos. Esta importação não representa uma nova apuração independente. O Brasil possui 17.690.947 MEIs (Microempreendedores Individuais) segundo a Receita Federal. O dado é do último sábado (17).",
+      "verdict": "Majoritariamente verdadeiro",
+      "explanation": "O Ministério do Empreendedorismo informou em julho de 2026 que medidas alcançam mais de dezessete milhões de MEIs. Isso sustenta a ordem de grandeza, mas não reproduz uma extração cadastral na data exata que certifique 17,5 milhões de registros ativos.",
       "evidence": [
         {
-          "title": "Checagem de Aos Fatos",
-          "url": "https://www.aosfatos.org/noticias/checamos-lula-flavio-bolsonaro-debate-band/#0501fade-389a-4bb8-ae85-a133aaa709d9",
-          "publisher": "Aos Fatos",
+          "title": "Medidas de julho de 2026 para mais de dezessete milhões de MEIs",
+          "url": "https://www.gov.br/memp/pt-br/assuntos/noticias/governo-do-brasil-lanca-medidas-para-mais-de-17-milhoes-de-meis",
+          "publisher": "Ministério do Empreendedorismo",
           "position": "context"
         }
       ],
-      "limitations": "Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.",
+      "limitations": "Pesquisa na web e revisão documental em 2026-11-01, com referência ao debate de 2026-10-18. Locutor atribuído pelo contexto textual, sem conferência acústica. A citação mantém a legenda fornecida. As classificações importadas permanecem como histórico e não determinam esta conclusão.",
       "importedChecks": [
         {
           "publisher": "Aos Fatos",
@@ -370,21 +326,20 @@
       "topic": "Economia",
       "quote": "que o país, e é importante lembrar que quando eu cheguei na presidência esse país devia 30 bilhões pro FMI, esse",
       "speaker": "Lula",
-      "speakerOrigin": "fact-check-source",
       "timestampSeconds": 716,
       "cueStart": 286,
       "cueEnd": 288,
-      "verdict": "Verdadeiro",
-      "explanation": "Classificação reaproveitada de g1 · Fato ou Fake. Esta importação não representa uma nova apuração independente. Antes das eleições presidenciais de 2002, ano em que Lula foi eleito presidente pela primeira vez, a gestão de Fernando Henrique Cardoso recorreu ao Fundo Monetário Internacional (FMI) para enfrentar a turbulência financeira em um cenário de crise cambial.",
+      "verdict": "Inconclusivo",
+      "explanation": "O Banco Central documenta passivos e pagamentos ao FMI, inclusive quitação antecipada em 2005. Para conferir US$ 30 bilhões na posse é preciso saldo, moeda de conversão e data de referência; pagamentos de um ano não confirmam automaticamente o estoque alegado.",
       "evidence": [
         {
-          "title": "Checagem de g1 · Fato ou Fake",
-          "url": "https://g1.globo.com/fato-ou-fake/eleicoes/noticia/2026/10/19/veja-o-que-e-fato-ou-fake-nas-falas-de-flavio-bolsonaro-e-lula-no-debate-da-band-no-2o-turno-das-eleicoes-2026.ghtml#chunk-9ss19",
-          "publisher": "g1 · Fato ou Fake",
+          "title": "Relatório administrativo do Banco Central de 2005",
+          "url": "https://www.bcb.gov.br/htms/reladmbc2005/RelatorioAdmBC2005.pdf",
+          "publisher": "Banco Central do Brasil",
           "position": "context"
         }
       ],
-      "limitations": "Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.",
+      "limitations": "Pesquisa na web e revisão documental em 2026-11-01, com referência ao debate de 2026-10-18. Locutor atribuído pelo contexto textual, sem conferência acústica. A citação mantém a legenda fornecida. As classificações importadas permanecem como histórico e não determinam esta conclusão.",
       "importedChecks": [
         {
           "publisher": "g1 · Fato ou Fake",
@@ -400,27 +355,26 @@
       "topic": "Geral",
       "quote": "tinha reserva. Nós pagamos o FMI, nós fizemos 270 bilhões de reserva que até",
       "speaker": "Lula",
-      "speakerOrigin": "fact-check-source",
       "timestampSeconds": 726,
       "cueStart": 291,
       "cueEnd": 292,
-      "verdict": "Inconclusivo",
-      "explanation": "As fontes editoriais reunidas divergem na classificação. A divergência foi preservada; não foi escolhido um vencedor por maioria. As reservas internacionais do Brasil, em 31 de dezembro de 2010, último dia de gestão do segundo governo Lula, chegaram a US$ 288,575 bilhões. O valor é 20,7% superior aos US$ 239,054 bilhões registrados no final de dezembro de 2009. Em relação ao início do governo Lula, em 2003, o aumento foi de 665%, uma vez que as reservas estavam em US$ 37,7 bilhões.",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "O pagamento antecipado ao FMI ocorreu em 2005; as reservas fecharam 2010 em US$ 288,6 bilhões, segundo o Banco Central. US$ 270 bilhões não é o saldo de encerramento nem todo o acréscimo no mandato: trata-se de grandezas e datas diferentes.",
       "evidence": [
         {
-          "title": "Checagem de Lupa",
-          "url": "https://www.agencialupa.org/checagem/2026/10/18/ao-vivo-checagem-do-debate-entre-lula-e-flavio-bolsonaro-na-band/",
-          "publisher": "Lupa",
+          "title": "Relatório administrativo do Banco Central de 2005",
+          "url": "https://www.bcb.gov.br/htms/reladmbc2005/RelatorioAdmBC2005.pdf",
+          "publisher": "Banco Central do Brasil",
           "position": "context"
         },
         {
-          "title": "Checagem de Aos Fatos",
-          "url": "https://www.aosfatos.org/noticias/checamos-lula-flavio-bolsonaro-debate-band/#ccdea9df-d906-4fe3-8556-354dac739e2f",
-          "publisher": "Aos Fatos",
+          "title": "Reservas internacionais no fechamento de 2010",
+          "url": "https://www.bcb.gov.br/publicacoes/atascopom/19012011",
+          "publisher": "Banco Central do Brasil",
           "position": "context"
         }
       ],
-      "limitations": "Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.",
+      "limitations": "Pesquisa na web e revisão documental em 2026-11-01, com referência ao debate de 2026-10-18. Locutor atribuído pelo contexto textual, sem conferência acústica. A citação mantém a legenda fornecida. As classificações importadas permanecem como histórico e não determinam esta conclusão.",
       "importedChecks": [
         {
           "publisher": "Lupa",
@@ -472,21 +426,26 @@
       "topic": "Economia",
       "quote": "brasileiras que escolheram a mudança. O simples fato de Flávio Bolsonaro virar do primeiro pro o segundo turno. Na frente, a taxa de juro futuro já caiu 2%. Com essa dívida que o atual governo",
       "speaker": "Flávio Bolsonaro",
-      "speakerOrigin": "fact-check-source",
       "timestampSeconds": 801,
       "cueStart": 325,
       "cueEnd": 329,
-      "verdict": "Impreciso ou fora de contexto",
-      "explanation": "Classificação reaproveitada de Aos Fatos. Esta importação não representa uma nova apuração independente. De fato, as taxas de juros futuros registraram forte queda após Flávio terminar o primeiro turno à frente de Lula — a maior queda desde março de 2020, mês de início da pandemia de Covid-19. Apesar disso, o candidato generaliza um movimento que varia conforme o vencimento dos contratos e confunde a queda em pontos percentuais com o percentual de queda, que são valores diferentes. A queda está relacionada, entre outros fatores, à expectativa do mercado de que um eventual governo Flávio promova um ajuste nas contas públicas. O candidato prometeu cortar R$ 200 bilhões em gastos federais já no primeiro ano de mandato, promessa que reduz a…",
+      "verdict": "Inconclusivo",
+      "explanation": "Uma queda nos contratos futuros precisa de vencimento, cotação inicial e final e distinguir porcentagem de ponto percentual. A pesquisa não encontrou série identificada que reproduza os 2% e isole a eleição como causa. Juros futuros não são a própria Selic.",
       "evidence": [
         {
-          "title": "Checagem de Aos Fatos",
-          "url": "https://www.aosfatos.org/noticias/checamos-lula-flavio-bolsonaro-debate-band/#a14369fc-4eaf-49a6-8982-8f85249cbc19",
-          "publisher": "Aos Fatos",
+          "title": "Comunicado do Copom de 16 de setembro de 2026",
+          "url": "https://www.bcb.gov.br/controleinflacao/comunicadoscopom/21261",
+          "publisher": "Banco Central do Brasil",
+          "position": "context"
+        },
+        {
+          "title": "Focus de 2 de outubro de 2026 — projeções dos participantes",
+          "url": "https://www.bcb.gov.br/publicacoes/focus/02102026",
+          "publisher": "Banco Central do Brasil",
           "position": "context"
         }
       ],
-      "limitations": "Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.",
+      "limitations": "Pesquisa na web e revisão documental em 2026-11-01, com referência ao debate de 2026-10-18. Locutor atribuído pelo contexto textual, sem conferência acústica. A citação mantém a legenda fornecida. As classificações importadas permanecem como histórico e não determinam esta conclusão.",
       "importedChecks": [
         {
           "publisher": "Aos Fatos",
@@ -700,27 +659,26 @@
       "topic": "Segurança",
       "quote": "investigado, mas a Polícia Federal até agora não foi atrás do seu filho. Por",
       "speaker": "Flávio Bolsonaro",
-      "speakerOrigin": "fact-check-source",
       "timestampSeconds": 1108,
       "cueStart": 481,
       "cueEnd": 482,
       "verdict": "Falso",
-      "explanation": "Classificação reaproveitada de Aos Fatos, g1 · Fato ou Fake. Esta importação não representa uma nova apuração independente. A Polícia Federal já investiga Fábio Luís Lula da Silva, conhecido como Lulinha, em três inquéritos abertos entre julho e agosto de 2026 com autorização do STF (Supremo Tribunal Federal). As apurações investigam suspeitas de tráfico de influência e favorecimento de empresas em negociações com órgãos federais, incluindo possíveis vínculos com Antônio Carlos Camilo Antunes, o “Careca do INSS”. A PF também obteve autorização judicial para quebrar os sigilos bancário, fiscal e telemático de Lulinha, que vive na Espanha desde 2023 e nega irregularidades.",
+      "explanation": "Em fevereiro de 2026, a PF pediu quebra de sigilos de Lulinha; em agosto houve nova investigação autorizada pelo STF. Portanto, não é correto afirmar que a PF jamais foi atrás dele. Investigar não significa comprovar culpa.",
       "evidence": [
         {
-          "title": "Checagem de Aos Fatos",
-          "url": "https://www.aosfatos.org/noticias/checamos-lula-flavio-bolsonaro-debate-band/#0b58bb62-4782-403b-9785-f3987338fdff",
-          "publisher": "Aos Fatos",
+          "title": "Pedido da PF de quebra de sigilo de Lulinha em fevereiro de 2026",
+          "url": "https://www1.folha.uol.com.br/mercado/2026/02/andre-mendonca-quebra-sigilos-de-lulinha-a-pedido-da-policia-federal.shtml",
+          "publisher": "Folha de S.Paulo",
           "position": "context"
         },
         {
-          "title": "Checagem de g1 · Fato ou Fake",
-          "url": "https://g1.globo.com/fato-ou-fake/eleicoes/noticia/2026/10/19/veja-o-que-e-fato-ou-fake-nas-falas-de-flavio-bolsonaro-e-lula-no-debate-da-band-no-2o-turno-das-eleicoes-2026.ghtml#chunk-3afp4",
-          "publisher": "g1 · Fato ou Fake",
+          "title": "Investigação de Lulinha autorizada em agosto de 2026",
+          "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-08/flavio-dino-autoriza-novo-inquerito-da-pf-para-investigar-lulinha",
+          "publisher": "Agência Brasil",
           "position": "context"
         }
       ],
-      "limitations": "Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.",
+      "limitations": "Pesquisa na web e revisão documental em 2026-11-01, com referência ao debate de 2026-10-18. Locutor atribuído pelo contexto textual, sem conferência acústica. A citação mantém a legenda fornecida. As classificações importadas permanecem como histórico e não determinam esta conclusão.",
       "importedChecks": [
         {
           "publisher": "Aos Fatos",
@@ -742,21 +700,20 @@
       "topic": "Geral",
       "quote": "anos de trabalho, nós conseguimos debelar essa quadrilha e prendemos muita gente e já arrecadamos 100 bilhões da quadrilha e já pagamos",
       "speaker": "Lula",
-      "speakerOrigin": "fact-check-source",
       "timestampSeconds": 1201,
       "cueStart": 533,
       "cueEnd": 536,
-      "verdict": "Impreciso ou fora de contexto",
-      "explanation": "Classificação reaproveitada de Aos Fatos. Esta importação não representa uma nova apuração independente. A Polícia Federal e a CGU (Controladoria-Geral da União) de fato desarticularam um esquema de descontos indevidos em aposentadorias e pensões do INSS, com prisões e indiciamentos de investigados, mas Lula confunde o bloqueio judicial de bens com a recuperação efetiva de dinheiro. Segundo o então presidente do INSS, Gilberto Waller, a AGU (Advocacia-Geral da União) conseguiu bloquear cerca de R$ 6,1 bilhões em bens e recursos financeiros ligados aos investigados, mas os ressarcimentos foram financiados com recursos públicos. A recuperação dos valores desviados ainda depende dos processos judiciais.",
+      "verdict": "Inconclusivo",
+      "explanation": "A legenda diz R$ 100 bilhões, enquanto o título herdado dizia R$ 6 bilhões. A AGU documenta pedido de bloqueio de R$ 3,79 bilhões, que também não é dinheiro recuperado. Sem áudio e discriminação dos valores, não se confirma a arrecadação alegada.",
       "evidence": [
         {
-          "title": "Checagem de Aos Fatos",
-          "url": "https://www.aosfatos.org/noticias/checamos-lula-flavio-bolsonaro-debate-band/#467ef1fa-9070-436d-8ee1-9e6c2e39e34b",
-          "publisher": "Aos Fatos",
+          "title": "Pedido de bloqueio de R$ 3,79 bilhões na apuração do INSS",
+          "url": "https://www.gov.br/agu/pt-br/comunicacao/noticias/agu-pede-bloqueio-de-r-3-79-bilhoes-de-11-associacoes-suspeitas-de-fraudes-contra-aposentados",
+          "publisher": "Advocacia-Geral da União",
           "position": "context"
         }
       ],
-      "limitations": "Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.",
+      "limitations": "Pesquisa na web e revisão documental em 2026-11-01, com referência ao debate de 2026-10-18. Locutor atribuído pelo contexto textual, sem conferência acústica. A citação mantém a legenda fornecida. As classificações importadas permanecem como histórico e não determinam esta conclusão.",
       "importedChecks": [
         {
           "publisher": "Aos Fatos",
@@ -772,21 +729,20 @@
       "topic": "Geral",
       "quote": "quadrilha e já pagamos três bilhões e meio aos aposentados.",
       "speaker": "Lula",
-      "speakerOrigin": "fact-check-source",
       "timestampSeconds": 1208,
       "cueStart": 536,
       "cueEnd": 537,
-      "verdict": "Verdadeiro",
-      "explanation": "Classificação reaproveitada de Aos Fatos. Esta importação não representa uma nova apuração independente. Lula acerta ao afirmar que o governo federal já devolveu mais de R$ 3,5 bilhões a aposentados e pensionistas que sofreram descontos indevidos em seus benefícios do INSS (Instituto Nacional do Seguro Social). Em entrevista ao \"Poder360\" na última quinta-feira (15), o ministro da Previdência Social, Wolney Queiroz, disse que já foram pagos R$ 3,52 bilhões a mais de cinco milhões de beneficiários e que não havia pagamentos pendentes entre aqueles que solicitaram a devolução e cumpriram os requisitos.",
+      "verdict": "Inconclusivo",
+      "explanation": "A Previdência informou R$ 3,2 bilhões ressarcidos até junho de 2026. O dado comprova devoluções, mas não permite confirmar exatamente R$ 3,5 bilhões na data do debate sem balanço posterior comparável. Pedido de ressarcimento e valor pago são diferentes.",
       "evidence": [
         {
-          "title": "Checagem de Aos Fatos",
-          "url": "https://www.aosfatos.org/noticias/checamos-lula-flavio-bolsonaro-debate-band/#bc4c8ae0-1e01-4650-ad5c-c72eff8ca0b6",
-          "publisher": "Aos Fatos",
+          "title": "Ressarcimentos por descontos indevidos até junho de 2026",
+          "url": "https://www.gov.br/previdencia/pt-br/noticias/2026/junho/beneficiarios-podem-contestar-descontos-indevidos-ate-este-sabado-20-de-junho",
+          "publisher": "Ministério da Previdência Social",
           "position": "context"
         }
       ],
-      "limitations": "Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.",
+      "limitations": "Pesquisa na web e revisão documental em 2026-11-01, com referência ao debate de 2026-10-18. Locutor atribuído pelo contexto textual, sem conferência acústica. A citação mantém a legenda fornecida. As classificações importadas permanecem como histórico e não determinam esta conclusão.",
       "importedChecks": [
         {
           "publisher": "Aos Fatos",
@@ -892,27 +848,20 @@
       "topic": "Geral",
       "quote": "igual o teu não, que você, o áudio do Vocal falou que é teu dinheirinho por fora. 30 milhões pro o Lula por fora, dinheiro ilegal.",
       "speaker": "Flávio Bolsonaro",
-      "speakerOrigin": "fact-check-source",
       "timestampSeconds": 1493,
       "cueStart": 684,
       "cueEnd": 688,
       "verdict": "Inconclusivo",
-      "explanation": "As fontes editoriais reunidas divergem na classificação. A divergência foi preservada; não foi escolhido um vencedor por maioria. A revista Veja publicou em 9 de outubro deste ano uma reportagem com supostos relatos de Daniel Vorcaro, dono do banco Master, afirmando que liberou dinheiro para um documentário sobre o presidente Luiz Inácio Lula da Silva (PT) em troca de negócios no governo. De acordo com o texto, o ex-banqueiro revelou ter negociado com o ex-tesoureiro do PT, João Vaccari Neto, o pagamento para conseguir acessar os cofres dos fundos de pensão de servidores federais. Essas conversas teriam ocorrido entre final de 2023 e começo de 2024 — o documentário Lula, de Oliver Stone, foi lançado em 19 de maio de 2024 em Cannes.",
+      "explanation": "A reportagem confirma circulação de gravação atribuída a Vorcaro, contestada quanto à origem e integridade. Isso documenta a acusação; não comprova pagamento ilícito de R$ 30 milhões nem recebimento por Lula ou seu instituto.",
       "evidence": [
         {
-          "title": "Checagem de Lupa",
-          "url": "https://www.agencialupa.org/checagem/2026/10/18/ao-vivo-checagem-do-debate-entre-lula-e-flavio-bolsonaro-na-band/",
-          "publisher": "Lupa",
-          "position": "context"
-        },
-        {
-          "title": "Checagem de g1 · Fato ou Fake",
-          "url": "https://g1.globo.com/fato-ou-fake/eleicoes/noticia/2026/10/19/veja-o-que-e-fato-ou-fake-nas-falas-de-flavio-bolsonaro-e-lula-no-debate-da-band-no-2o-turno-das-eleicoes-2026.ghtml#chunk-5764n",
-          "publisher": "g1 · Fato ou Fake",
+          "title": "Gravação atribuída a Vorcaro e controvérsia sobre o documentário",
+          "url": "https://www.cnnbrasil.com.br/politica/entenda-caso-envolvendo-audio-de-vorcaro-sobre-filme-de-lula/",
+          "publisher": "CNN Brasil",
           "position": "context"
         }
       ],
-      "limitations": "Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.",
+      "limitations": "Pesquisa na web e revisão documental em 2026-11-01, com referência ao debate de 2026-10-18. Locutor atribuído pelo contexto textual, sem conferência acústica. A citação mantém a legenda fornecida. As classificações importadas permanecem como histórico e não determinam esta conclusão.",
       "importedChecks": [
         {
           "publisher": "Lupa",
@@ -1036,27 +985,20 @@
       "topic": "Geral",
       "quote": "comprou uma casa de 10 milhões e pagou à vista uma parte dela com dinheiro do BRB, >> [limpando a garganta] >> que está metido no caso do Banco do",
       "speaker": "Lula",
-      "speakerOrigin": "fact-check-source",
       "timestampSeconds": 1810,
       "cueStart": 863,
       "cueEnd": 867,
       "verdict": "Impreciso ou fora de contexto",
-      "explanation": "Classificação reaproveitada de Aos Fatos, g1 · Fato ou Fake. Esta importação não representa uma nova apuração independente. Lula se refere a um empréstimo que o senador pegou com o BRB (Banco de Brasília) para comprar uma casa de R$ 6 milhões em Brasília — e não de R$ 10 milhões, como citou. Do total do valor do imóvel, R$ 3,1 milhões foram financiados pelo BRB. A instituição de fato é investigada por fraudes na aquisição de carteiras de crédito do Banco Master, investigação que continua em andamento. O próprio presidente do BRB afirmou que foram abertos ao menos 20 processos para apurar o envolvimento de funcionários no esquema.",
+      "explanation": "A compra de 2021 foi registrada por cerca de R$ 6 milhões, com financiamento de R$ 3,1 milhões pelo BRB. Esse empréstimo não é pagamento inteiramente à vista, e R$ 10 milhões não é o preço da escritura. Vínculo entre bancos não prova crime na operação particular.",
       "evidence": [
         {
-          "title": "Checagem de Aos Fatos",
-          "url": "https://www.aosfatos.org/noticias/checamos-lula-flavio-bolsonaro-debate-band/#0195c0c7-06f2-4a46-a635-9961aaad4d62",
-          "publisher": "Aos Fatos",
-          "position": "context"
-        },
-        {
-          "title": "Checagem de g1 · Fato ou Fake",
-          "url": "https://g1.globo.com/fato-ou-fake/eleicoes/noticia/2026/10/19/veja-o-que-e-fato-ou-fake-nas-falas-de-flavio-bolsonaro-e-lula-no-debate-da-band-no-2o-turno-das-eleicoes-2026.ghtml#chunk-6blt1",
-          "publisher": "g1 · Fato ou Fake",
+          "title": "Escritura, valor de compra e financiamento da casa em 2021",
+          "url": "https://www1.folha.uol.com.br/poder/2021/03/entenda-compra-da-mansao-de-r-6-mi-por-flavio-bolsonaro.shtml",
+          "publisher": "Folha de S.Paulo",
           "position": "context"
         }
       ],
-      "limitations": "Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.",
+      "limitations": "Pesquisa na web e revisão documental em 2026-11-01, com referência ao debate de 2026-10-18. Locutor atribuído pelo contexto textual, sem conferência acústica. A citação mantém a legenda fornecida. As classificações importadas permanecem como histórico e não determinam esta conclusão.",
       "importedChecks": [
         {
           "publisher": "Aos Fatos",
@@ -1078,21 +1020,26 @@
       "topic": "Economia",
       "quote": "Da mesma forma que eu paguei, anistiei 12 bilhões e 70 de dívida dos MEI.",
       "speaker": "Lula",
-      "speakerOrigin": "fact-check-source",
       "timestampSeconds": 1929,
       "cueStart": 929,
       "cueEnd": 930,
-      "verdict": "Verdadeiro",
-      "explanation": "Classificação reaproveitada de Lupa. Esta importação não representa uma nova apuração independente. O Congresso aprovou em 16 de outubro um Projeto de Lei Complementar (PLC nº 186/2026), apresentado pelo Poder Executivo, que, entre outros pontos, atualiza o limite de faturamento do Microempreendedor Individual (MEI) e perdoa dívidas fiscais acumuladas com o governo federal.",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "O pacote aprovado remite débitos federais de MEIs conforme critérios, com valores divulgados que variam segundo estágio e cesta de dívidas. A redação do SRT não preserva a cifra com clareza; não se trata de perdão irrestrito de todas as obrigações de todo MEI.",
       "evidence": [
         {
-          "title": "Checagem de Lupa",
-          "url": "https://www.agencialupa.org/checagem/2026/10/18/ao-vivo-checagem-do-debate-entre-lula-e-flavio-bolsonaro-na-band/",
-          "publisher": "Lupa",
+          "title": "Texto aprovado do pacote do MEI: teto, empregados e dívidas",
+          "url": "https://www.gov.br/memp/pt-br/assuntos/noticias/congresso-aprova-pacote-do-mei-com-teto-de-ate-r-140-mil-dois-empregados-e-perdao-de-dividas-federais",
+          "publisher": "Ministério do Empreendedorismo",
+          "position": "context"
+        },
+        {
+          "title": "Pacote do MEI e proposta constitucional de tarifa zero",
+          "url": "https://www.gov.br/memp/pt-br/assuntos/noticias/lula-sanciona-lei-que-amplia-beneficios-para-meis-e-envia-ao-congresso-pec-sobre-tarifa-zero-no-transporte-coletivo",
+          "publisher": "Ministério do Empreendedorismo",
           "position": "context"
         }
       ],
-      "limitations": "Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.",
+      "limitations": "Pesquisa na web e revisão documental em 2026-11-01, com referência ao debate de 2026-10-18. Locutor atribuído pelo contexto textual, sem conferência acústica. A citação mantém a legenda fornecida. As classificações importadas permanecem como histórico e não determinam esta conclusão.",
       "importedChecks": [
         {
           "publisher": "Lupa",
@@ -1108,27 +1055,20 @@
       "topic": "Geral",
       "quote": "Bolsa Família, você sabe, né? O foi o presidente Bolsonaro que passou para no mínimo 600 reais o Bolsa Família. Você",
       "speaker": "Flávio Bolsonaro",
-      "speakerOrigin": "fact-check-source",
       "timestampSeconds": 1961,
       "cueStart": 947,
       "cueEnd": 949,
-      "verdict": "Impreciso ou fora de contexto",
-      "explanation": "Classificação reaproveitada de Lupa, g1 · Fato ou Fake. Esta importação não representa uma nova apuração independente. Em agosto de 2021, o ex-presidente Jair Bolsonaro (PL) enviou uma Medida Provisória ao Congresso que criava o Auxílio Brasil, em substituição ao Bolsa Família. O valor mínimo proposto na época, entretanto, foi de R$ 400. O governo só decidiu aumentar o valor do auxílio para R$ 600 em junho de 2022, o que foi considerada uma estratégia para atrair os eleitores mais pobres, tendo em vista a disputa presidencial.",
+      "verdict": "Majoritariamente verdadeiro",
+      "explanation": "No governo Bolsonaro, o Auxílio Brasil chegou a R$ 600 em agosto de 2022. O adicional estava previsto até dezembro daquele ano; não era ainda uma garantia permanente no formato posterior do Bolsa Família.",
       "evidence": [
         {
-          "title": "Checagem de Lupa",
-          "url": "https://www.agencialupa.org/checagem/2026/10/18/ao-vivo-checagem-do-debate-entre-lula-e-flavio-bolsonaro-na-band/",
-          "publisher": "Lupa",
-          "position": "context"
-        },
-        {
-          "title": "Checagem de g1 · Fato ou Fake",
-          "url": "https://g1.globo.com/fato-ou-fake/eleicoes/noticia/2026/10/19/veja-o-que-e-fato-ou-fake-nas-falas-de-flavio-bolsonaro-e-lula-no-debate-da-band-no-2o-turno-das-eleicoes-2026.ghtml#chunk-bjg6c",
-          "publisher": "g1 · Fato ou Fake",
+          "title": "Elevação temporária do Auxílio Brasil para R$ 600 em agosto de 2022",
+          "url": "https://caixanoticias.caixa.gov.br/Paginas/Not%C3%ADcias/2022/08-AGOSTO/caixa-antecipa-pagamento-do-auxilio-brasil-e-auxilio-gas.aspx",
+          "publisher": "Caixa Econômica Federal",
           "position": "context"
         }
       ],
-      "limitations": "Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.",
+      "limitations": "Pesquisa na web e revisão documental em 2026-11-01, com referência ao debate de 2026-10-18. Locutor atribuído pelo contexto textual, sem conferência acústica. A citação mantém a legenda fornecida. As classificações importadas permanecem como histórico e não determinam esta conclusão.",
       "importedChecks": [
         {
           "publisher": "Lupa",
@@ -1150,21 +1090,20 @@
       "topic": "Geral",
       "quote": "100 para outro, era em média 190. O presidente Bolsonaro triplicou esse valor. Então Lula, eu lamento muito que",
       "speaker": "Flávio Bolsonaro",
-      "speakerOrigin": "fact-check-source",
       "timestampSeconds": 1976,
       "cueStart": 954,
       "cueEnd": 956,
       "verdict": "Impreciso ou fora de contexto",
-      "explanation": "Classificação reaproveitada de Lupa. Esta importação não representa uma nova apuração independente. Embora o valor médio do Bolsa Família fosse de R$ 187,91 em janeiro de 2019, primeiro mês do governo Jair Bolsonaro, o salto para o patamar de R$ 600 ocorreu devido ao Auxílio Emergencial durante a pandemia e à reestruturação promovida pelo Auxílio Brasil às vésperas do período eleitoral em 2022. Além disso, a proposta orçamentária enviada pelo governo Bolsonaro para o exercício de 2023 previa a fixação do benefício em R$ 400.",
+      "explanation": "R$ 190 era média do Bolsa Família em determinado período, não valor universal. O Auxílio Brasil passou por etapa de R$ 400 antes dos R$ 600 de agosto de 2022. Comparar extremos oculta essa sequência e a natureza temporária do adicional original.",
       "evidence": [
         {
-          "title": "Checagem de Lupa",
-          "url": "https://www.agencialupa.org/checagem/2026/10/18/ao-vivo-checagem-do-debate-entre-lula-e-flavio-bolsonaro-na-band/",
-          "publisher": "Lupa",
+          "title": "Elevação temporária do Auxílio Brasil para R$ 600 em agosto de 2022",
+          "url": "https://caixanoticias.caixa.gov.br/Paginas/Not%C3%ADcias/2022/08-AGOSTO/caixa-antecipa-pagamento-do-auxilio-brasil-e-auxilio-gas.aspx",
+          "publisher": "Caixa Econômica Federal",
           "position": "context"
         }
       ],
-      "limitations": "Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.",
+      "limitations": "Pesquisa na web e revisão documental em 2026-11-01, com referência ao debate de 2026-10-18. Locutor atribuído pelo contexto textual, sem conferência acústica. A citação mantém a legenda fornecida. As classificações importadas permanecem como histórico e não determinam esta conclusão.",
       "importedChecks": [
         {
           "publisher": "Lupa",
@@ -1180,27 +1119,20 @@
       "topic": "Geral",
       "quote": "senador da República e foi interferir para que um policial que matou uma criança de 5 anos com uma bala de fuzil não fosse preso. Me explica por que que",
       "speaker": "Lula",
-      "speakerOrigin": "fact-check-source",
       "timestampSeconds": 2053,
       "cueStart": 1000,
       "cueEnd": 1003,
-      "verdict": "Verdadeiro",
-      "explanation": "Classificação reaproveitada de Aos Fatos, g1 · Fato ou Fake. Esta importação não representa uma nova apuração independente. Flávio Bolsonaro defendeu, como advogado, o policial militar Bruno Dias Delaroli, acusado de assassinar Ana Clara Machado, de 5 anos, com dois tiros de fuzil em uma favela em Niterói (RJ). O crime aconteceu em 2021 e, à época, Delaroli teve a prisão preventiva decretada. Flávio Bolsonaro passou a integrar a defesa do policial em 2024, e assinou um recurso apresentado ao STJ (Superior Tribunal de Justiça) para reverter a decisão do TJ-RJ (Tribunal de Justiça do Estado do Rio de Janeiro) de enviar o caso a júri popular. O recurso foi negado e o caso ainda aguarda julgamento. O policial já havia sido condenado por homicídio doloso em 2014 pela…",
+      "verdict": "Majoritariamente verdadeiro",
+      "explanation": "A atuação de Flávio na defesa do policial é identificada em acórdão do STJ e foi reconhecida pela defesa. O cliente era acusado da morte de Ana Clara. Atuar em recurso não equivale a decisão de soltura do senador nem substitui julgamento da culpa.",
       "evidence": [
         {
-          "title": "Checagem de Aos Fatos",
-          "url": "https://www.aosfatos.org/noticias/checamos-lula-flavio-bolsonaro-debate-band/#7fc7e320-dece-42c6-b232-047c6d33a04c",
-          "publisher": "Aos Fatos",
-          "position": "context"
-        },
-        {
-          "title": "Checagem de g1 · Fato ou Fake",
-          "url": "https://g1.globo.com/fato-ou-fake/eleicoes/noticia/2026/10/19/veja-o-que-e-fato-ou-fake-nas-falas-de-flavio-bolsonaro-e-lula-no-debate-da-band-no-2o-turno-das-eleicoes-2026.ghtml#chunk-96gik",
-          "publisher": "g1 · Fato ou Fake",
+          "title": "Registro da atuação de Flávio na defesa do policial no STJ",
+          "url": "https://www1.folha.uol.com.br/cotidiano/2026/10/flavio-bolsonaro-advogou-para-pm-acusado-de-matar-menina-de-5-anos-no-rio.shtml",
+          "publisher": "Folha de S.Paulo",
           "position": "context"
         }
       ],
-      "limitations": "Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.",
+      "limitations": "Pesquisa na web e revisão documental em 2026-11-01, com referência ao debate de 2026-10-18. Locutor atribuído pelo contexto textual, sem conferência acústica. A citação mantém a legenda fornecida. As classificações importadas permanecem como histórico e não determinam esta conclusão.",
       "importedChecks": [
         {
           "publisher": "Aos Fatos",
@@ -1222,39 +1154,20 @@
       "topic": "Segurança",
       "quote": ">> Ô Lula, com você a criminalidade explodiu no Brasil.",
       "speaker": "Flávio Bolsonaro",
-      "speakerOrigin": "fact-check-source",
       "timestampSeconds": 2065,
       "cueStart": 1005,
       "cueEnd": 1007,
-      "verdict": "Falso",
-      "explanation": "Classificação reaproveitada de Lupa, Aos Fatos, g1 · Fato ou Fake, Aos Fatos. Esta importação não representa uma nova apuração independente. Os dados do Anuário Brasileiro de Segurança Pública de 2026, publicado pelo Fórum Brasileiro de Segurança Pública, não sustentam a afirmação de que a criminalidade “explodiu” no país.",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "O Anuário 2026 não sustenta aumento uniforme de toda criminalidade: homicídios, roubos, furtos e violência contra mulheres têm trajetórias diferentes. A generalização “explodiu” exige indicar crime, taxa, período e base; não se atribui toda variação ao presidente.",
       "evidence": [
         {
-          "title": "Checagem de Lupa",
-          "url": "https://www.agencialupa.org/checagem/2026/10/18/ao-vivo-checagem-do-debate-entre-lula-e-flavio-bolsonaro-na-band/",
-          "publisher": "Lupa",
-          "position": "context"
-        },
-        {
-          "title": "Checagem de Aos Fatos",
-          "url": "https://www.aosfatos.org/noticias/checamos-lula-flavio-bolsonaro-debate-band/#8d14e036-8f94-4a96-9e00-ef39e9cd6056",
-          "publisher": "Aos Fatos",
-          "position": "context"
-        },
-        {
-          "title": "Checagem de g1 · Fato ou Fake",
-          "url": "https://g1.globo.com/fato-ou-fake/eleicoes/noticia/2026/10/19/veja-o-que-e-fato-ou-fake-nas-falas-de-flavio-bolsonaro-e-lula-no-debate-da-band-no-2o-turno-das-eleicoes-2026.ghtml#chunk-2m690",
-          "publisher": "g1 · Fato ou Fake",
-          "position": "context"
-        },
-        {
-          "title": "Checagem de Aos Fatos",
-          "url": "https://www.aosfatos.org/noticias/checamos-lula-flavio-bolsonaro-debate-band/#dfcd83e3-8bdf-40ff-989c-b8927a3ae579",
-          "publisher": "Aos Fatos",
+          "title": "Anuário Brasileiro de Segurança Pública 2026",
+          "url": "https://forumseguranca.org.br/wp-content/uploads/2026/07/anuario-2026.pdf",
+          "publisher": "Fórum Brasileiro de Segurança Pública",
           "position": "context"
         }
       ],
-      "limitations": "Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. 2 registros sobre a mesma afirmação foram reunidos em um único item, sem multiplicar fontes nos gráficos. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.",
+      "limitations": "Pesquisa na web e revisão documental em 2026-11-01, com referência ao debate de 2026-10-18. Locutor atribuído pelo contexto textual, sem conferência acústica. A citação mantém a legenda fornecida. As classificações importadas permanecem como histórico e não determinam esta conclusão.",
       "importedChecks": [
         {
           "publisher": "Lupa",
@@ -1288,39 +1201,26 @@
       "topic": "Geral",
       "quote": "Inclusive, você pode explicar por que que 73% dos presidiários votaram em você?",
       "speaker": "Flávio Bolsonaro",
-      "speakerOrigin": "fact-check-source",
       "timestampSeconds": 2069,
       "cueStart": 1008,
       "cueEnd": 1010,
       "verdict": "Impreciso ou fora de contexto",
-      "explanation": "Classificação reaproveitada de Lupa, Aos Fatos, g1 · Fato ou Fake, Aos Fatos. Esta importação não representa uma nova apuração independente. O dado citado pelo senador e candidato à presidência engana ao afirmar que 73% dos presidiários votaram em Lula. A legislação brasileira garante o voto ao preso provisório, que ainda não foi condenado em definitivo, e ao adolescente com 16 anos ou mais. Os encarcerados que já tiveram a condenação criminal transitada em julgado perdem seus direitos políticos, inclusive ao voto.",
+      "explanation": "O percentual deriva de votos válidos em seções de unidades prisionais e socioeducativas, que também podem receber servidores. Não representa toda população presa; condenados definitivamente têm direitos políticos suspensos. O arredondamento não resolve a troca do universo medido.",
       "evidence": [
         {
-          "title": "Checagem de Lupa",
-          "url": "https://www.agencialupa.org/checagem/2026/10/18/ao-vivo-checagem-do-debate-entre-lula-e-flavio-bolsonaro-na-band/",
-          "publisher": "Lupa",
+          "title": "Votos nas seções prisionais e limites do universo medido",
+          "url": "https://www1.folha.uol.com.br/poder/2026/10/preso-pode-votar-saiba-o-que-diz-a-lei-e-quais-sao-as-excecoes.shtml",
+          "publisher": "Folha de S.Paulo",
           "position": "context"
         },
         {
-          "title": "Checagem de Aos Fatos",
-          "url": "https://www.aosfatos.org/noticias/checamos-lula-flavio-bolsonaro-debate-band/#a2818be4-1a62-4905-9ac7-f87c6236bf0e",
-          "publisher": "Aos Fatos",
-          "position": "context"
-        },
-        {
-          "title": "Checagem de g1 · Fato ou Fake",
-          "url": "https://g1.globo.com/fato-ou-fake/eleicoes/noticia/2026/10/19/veja-o-que-e-fato-ou-fake-nas-falas-de-flavio-bolsonaro-e-lula-no-debate-da-band-no-2o-turno-das-eleicoes-2026.ghtml#chunk-1h2rk",
-          "publisher": "g1 · Fato ou Fake",
-          "position": "context"
-        },
-        {
-          "title": "Checagem de Aos Fatos",
-          "url": "https://www.aosfatos.org/noticias/checamos-lula-flavio-bolsonaro-debate-band/#fc445639-14cf-4065-90e5-2f8fb1e99e25",
-          "publisher": "Aos Fatos",
+          "title": "Constituição Federal — arts. 22, 37, 144, 207 e 212",
+          "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+          "publisher": "Presidência da República",
           "position": "context"
         }
       ],
-      "limitations": "Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. 2 registros sobre a mesma afirmação foram reunidos em um único item, sem multiplicar fontes nos gráficos. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.",
+      "limitations": "Pesquisa na web e revisão documental em 2026-11-01, com referência ao debate de 2026-10-18. Locutor atribuído pelo contexto textual, sem conferência acústica. A citação mantém a legenda fornecida. As classificações importadas permanecem como histórico e não determinam esta conclusão.",
       "importedChecks": [
         {
           "publisher": "Lupa",
@@ -1354,21 +1254,20 @@
       "topic": "Geral",
       "quote": "foi condenado em segunda instância, você foi condenado no STJ, você foi condenado no STF, você foi condenado em todas as instâncias, Lula, e foi descondenado pelos seus amigos. Você quer falar de",
       "speaker": "Flávio Bolsonaro",
-      "speakerOrigin": "fact-check-source",
       "timestampSeconds": 2140,
       "cueStart": 1051,
       "cueEnd": 1055,
       "verdict": "Falso",
-      "explanation": "Classificação reaproveitada de Lupa. Esta importação não representa uma nova apuração independente. Lula recebeu duas condenações na Lava Jato: no caso do sítio de Atibaia e do triplex do Guarujá. Nenhuma delas, porém, foi confirmada pelo Supremo Tribunal Federal (STF). Ambas foram posteriormente anuladas pela Corte.",
+      "explanation": "Lula teve condenações em primeira e segunda instâncias, com recursos no STJ; o STF não o condenou nesses processos e anulou as decisões da vara incompetente. Anulação processual não é absolvição de mérito, mas tampouco permite afirmar condenação em todas as instâncias.",
       "evidence": [
         {
-          "title": "Checagem de Lupa",
-          "url": "https://www.agencialupa.org/checagem/2026/10/18/ao-vivo-checagem-do-debate-entre-lula-e-flavio-bolsonaro-na-band/",
-          "publisher": "Lupa",
+          "title": "Anulação das condenações da Justiça Federal de Curitiba",
+          "url": "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=464261",
+          "publisher": "Supremo Tribunal Federal",
           "position": "context"
         }
       ],
-      "limitations": "Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.",
+      "limitations": "Pesquisa na web e revisão documental em 2026-11-01, com referência ao debate de 2026-10-18. Locutor atribuído pelo contexto textual, sem conferência acústica. A citação mantém a legenda fornecida. As classificações importadas permanecem como histórico e não determinam esta conclusão.",
       "importedChecks": [
         {
           "publisher": "Lupa",
@@ -1426,27 +1325,20 @@
       "topic": "Segurança",
       "quote": "que você deu emprego para para para para a irmã e para a mulher do cara que é o escritório do crime que mandou matar Marielle.",
       "speaker": "Lula",
-      "speakerOrigin": "fact-check-source",
       "timestampSeconds": 2230,
       "cueStart": 1102,
       "cueEnd": 1105,
-      "verdict": "Inconclusivo",
-      "explanation": "As fontes editoriais reunidas divergem na classificação. A divergência foi preservada; não foi escolhido um vencedor por maioria. Uma reportagem de O Globo, publicada em janeiro de 2019, mostrou que o senador Flávio Bolsonaro empregou até novembro de 2018 a mãe e a mulher do capitão Adriano Magalhães da Nóbrega, do Escritório do Crime. Também faziam parte da organização criminosa Domingos e Chiquinho Brazão, responsáveis pelo assassinato da ex-vereadora Marielle Franco.",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "Foram contratadas a mãe e a mulher de Adriano, não a irmã. A confirmação desses vínculos não prova que ele fosse mandante do assassinato de Marielle nem participação de Flávio no crime. A citação mistura parentesco e acusação criminal não demonstrada.",
       "evidence": [
         {
-          "title": "Checagem de Lupa",
-          "url": "https://www.agencialupa.org/checagem/2026/10/18/ao-vivo-checagem-do-debate-entre-lula-e-flavio-bolsonaro-na-band/",
-          "publisher": "Lupa",
-          "position": "context"
-        },
-        {
-          "title": "Checagem de g1 · Fato ou Fake",
-          "url": "https://g1.globo.com/fato-ou-fake/eleicoes/noticia/2026/10/19/veja-o-que-e-fato-ou-fake-nas-falas-de-flavio-bolsonaro-e-lula-no-debate-da-band-no-2o-turno-das-eleicoes-2026.ghtml#chunk-fi5b2",
-          "publisher": "g1 · Fato ou Fake",
+          "title": "Nota de Queiroz confirma indicação da mãe e da mulher de Adriano",
+          "url": "https://exame.com/brasil/queiroz-confirma-indicacao-de-mae-e-esposa-de-suspeito-de-liderar-milicia/",
+          "publisher": "Exame",
           "position": "context"
         }
       ],
-      "limitations": "Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.",
+      "limitations": "Pesquisa na web e revisão documental em 2026-11-01, com referência ao debate de 2026-10-18. Locutor atribuído pelo contexto textual, sem conferência acústica. A citação mantém a legenda fornecida. As classificações importadas permanecem como histórico e não determinam esta conclusão.",
       "importedChecks": [
         {
           "publisher": "Lupa",
@@ -1714,27 +1606,20 @@
       "topic": "Geral",
       "quote": "monte de recordes negativos, é recorde de mulher assassinada, recorde de mulher",
       "speaker": "Flávio Bolsonaro",
-      "speakerOrigin": "fact-check-source",
       "timestampSeconds": 2534,
       "cueStart": 1267,
       "cueEnd": 1268,
-      "verdict": "Inconclusivo",
-      "explanation": "As fontes editoriais reunidas divergem na classificação. A divergência foi preservada; não foi escolhido um vencedor por maioria. O Anuário Brasileiro de Segurança Pública traz dois dados sobre o tema: feminicídios e homicídios com vítimas mulheres. Os feminicídios são assassinatos motivados pelo gênero — ou seja, mulheres assassinadas por serem mulheres —, enquanto os “homicídios com vítimas mulheres” contabilizam todos os assassinatos com vítimas do gênero feminino, independentemente da motivação. Em 2025, foi registrado o maior número de feminicídios da história: 1.571, o que representa uma taxa de 1,4 por 100 mil habitantes. O levantamento explica que o aumento no número de feminicídios decorre “de uma melhora na qualidade dos registros e do reconhecimento do…",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "Feminicídio, homicídio de mulher e total de mulheres assassinadas não são indicadores idênticos. O recorde de feminicídios não demonstra recorde histórico de todas as mortes violentas femininas. A afirmação precisa definir o indicador e o período.",
       "evidence": [
         {
-          "title": "Checagem de Aos Fatos",
-          "url": "https://www.aosfatos.org/noticias/checamos-lula-flavio-bolsonaro-debate-band/#f74c8ac8-cdb1-488b-a7a7-442337d66ad6",
-          "publisher": "Aos Fatos",
-          "position": "context"
-        },
-        {
-          "title": "Checagem de g1 · Fato ou Fake",
-          "url": "https://g1.globo.com/fato-ou-fake/eleicoes/noticia/2026/10/19/veja-o-que-e-fato-ou-fake-nas-falas-de-flavio-bolsonaro-e-lula-no-debate-da-band-no-2o-turno-das-eleicoes-2026.ghtml#chunk-9f553",
-          "publisher": "g1 · Fato ou Fake",
+          "title": "Anuário Brasileiro de Segurança Pública 2026",
+          "url": "https://forumseguranca.org.br/wp-content/uploads/2026/07/anuario-2026.pdf",
+          "publisher": "Fórum Brasileiro de Segurança Pública",
           "position": "context"
         }
       ],
-      "limitations": "Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.",
+      "limitations": "Pesquisa na web e revisão documental em 2026-11-01, com referência ao debate de 2026-10-18. Locutor atribuído pelo contexto textual, sem conferência acústica. A citação mantém a legenda fornecida. As classificações importadas permanecem como histórico e não determinam esta conclusão.",
       "importedChecks": [
         {
           "publisher": "Aos Fatos",
@@ -1756,21 +1641,20 @@
       "topic": "Geral",
       "quote": "de mulher assassinada, recorde de mulher espancada, recorde de empresa fechada,",
       "speaker": "Flávio Bolsonaro",
-      "speakerOrigin": "fact-check-source",
       "timestampSeconds": 2536,
       "cueStart": 1268,
       "cueEnd": 1269,
-      "verdict": "Verdadeiro",
-      "explanation": "Classificação reaproveitada de Aos Fatos. Esta importação não representa uma nova apuração independente. Em 2025, foi registrado o maior número de lesões corporais dolosas contra mulheres da série histórica: foram 286.270 casos, que correspondem a uma taxa de 261,7 casos por 100 mil habitantes. Os dados são do último Anuário Brasileiro de Segurança Pública.",
+      "verdict": "Majoritariamente verdadeiro",
+      "explanation": "O Anuário 2026 documenta crescimento de registros de violência doméstica e lesão contra mulheres. “Espancamento” não é indicador único e pode misturar notificações distintas. A alta de registros também não mede, isoladamente, responsabilidade causal exclusiva do governo federal.",
       "evidence": [
         {
-          "title": "Checagem de Aos Fatos",
-          "url": "https://www.aosfatos.org/noticias/checamos-lula-flavio-bolsonaro-debate-band/#c42816f1-5e3b-4a52-bd05-8cc9f47b4a08",
-          "publisher": "Aos Fatos",
+          "title": "Anuário Brasileiro de Segurança Pública 2026",
+          "url": "https://forumseguranca.org.br/wp-content/uploads/2026/07/anuario-2026.pdf",
+          "publisher": "Fórum Brasileiro de Segurança Pública",
           "position": "context"
         }
       ],
-      "limitations": "Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.",
+      "limitations": "Pesquisa na web e revisão documental em 2026-11-01, com referência ao debate de 2026-10-18. Locutor atribuído pelo contexto textual, sem conferência acústica. A citação mantém a legenda fornecida. As classificações importadas permanecem como histórico e não determinam esta conclusão.",
       "importedChecks": [
         {
           "publisher": "Aos Fatos",
@@ -1858,33 +1742,20 @@
       "topic": "Geral",
       "quote": "janelas de 7 bilhões que você gastou com a Janja, eu vou tirar dele da Janja e",
       "speaker": "Flávio Bolsonaro",
-      "speakerOrigin": "fact-check-source",
       "timestampSeconds": 2721,
       "cueStart": 1369,
       "cueEnd": 1370,
       "verdict": "Falso",
-      "explanation": "Classificação reaproveitada de Lupa, Aos Fatos, g1 · Fato ou Fake. Esta importação não representa uma nova apuração independente. A declaração já foi desmentida pela Lupa em setembro de 2026. Ao contrário do que sugere o candidato, os R$ 7 bilhões não foram gastos apenas por Lula e pela primeira-dama Janja da Silva. O valor corresponde às despesas com viagens de toda a estrutura do governo federal entre 2023 e 2025, incluindo passagens e diárias de servidores e autoridades de diferentes órgãos.",
+      "explanation": "Os cerca de R$ 7 bilhões correspondem a viagens de toda a estrutura federal no período comparado, não exclusivamente a Lula e Janja. A consulta discriminada por órgão feita pela Lupa mostra a troca de universo. Atribuir a soma à primeira-dama está errado.",
       "evidence": [
         {
-          "title": "Checagem de Lupa",
-          "url": "https://www.agencialupa.org/checagem/2026/10/18/ao-vivo-checagem-do-debate-entre-lula-e-flavio-bolsonaro-na-band/",
+          "title": "Apuração dos gastos com viagens e do recorte de órgãos",
+          "url": "https://www.agencialupa.org/jornalismo/2026/09/25/e-falso-que-lula-gastou-r-735-bilhoes-em-viagens-com-janja/",
           "publisher": "Lupa",
-          "position": "context"
-        },
-        {
-          "title": "Checagem de Aos Fatos",
-          "url": "https://www.aosfatos.org/noticias/checamos-lula-flavio-bolsonaro-debate-band/#1ce87ff7-6209-40b3-bbd7-f638264c4b1d",
-          "publisher": "Aos Fatos",
-          "position": "context"
-        },
-        {
-          "title": "Checagem de g1 · Fato ou Fake",
-          "url": "https://g1.globo.com/fato-ou-fake/eleicoes/noticia/2026/10/19/veja-o-que-e-fato-ou-fake-nas-falas-de-flavio-bolsonaro-e-lula-no-debate-da-band-no-2o-turno-das-eleicoes-2026.ghtml#chunk-fceth",
-          "publisher": "g1 · Fato ou Fake",
           "position": "context"
         }
       ],
-      "limitations": "Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.",
+      "limitations": "Pesquisa na web e revisão documental em 2026-11-01, com referência ao debate de 2026-10-18. Locutor atribuído pelo contexto textual, sem conferência acústica. A citação mantém a legenda fornecida. As classificações importadas permanecem como histórico e não determinam esta conclusão.",
       "importedChecks": [
         {
           "publisher": "Lupa",
@@ -1996,21 +1867,20 @@
       "topic": "Geral",
       "quote": "melhorou para você na saúde. Com esse prontuário único único eletrônico, eu vou conectar todas as informações com base no seu CPF, da rede municipal, da rede estadual, da rede federal e também da rede privada e vai ter na palma da",
       "speaker": "Flávio Bolsonaro",
-      "speakerOrigin": "fact-check-source",
       "timestampSeconds": 3312,
       "cueStart": 1639,
       "cueEnd": 1644,
       "verdict": "Impreciso ou fora de contexto",
-      "explanation": "Classificação reaproveitada de Aos Fatos. Esta importação não representa uma nova apuração independente. Flávio promete criar um prontuário eletrônico único para integrar as informações de saúde dos pacientes, mas o Brasil já conta com sistemas que desempenham essa função. Criada em 2020, durante o governo Jair Bolsonaro (PL), a RNDS (Rede Nacional de Dados em Saúde) permite o compartilhamento de registros clínicos entre diferentes estabelecimentos e sistemas de saúde, enquanto o Prontuário Eletrônico do Cidadão é utilizado na atenção primária. As informações disponíveis também podem ser consultadas pela população por meio do Meu SUS Digital. Em agosto de 2026, segundo o Ministério da Saúde, a RNDS já reunia mais de 5 bilhões de registros —…",
+      "explanation": "É promessa de integrar dados, mas a Rede Nacional de Dados em Saúde já está regulamentada e permite interoperabilidade. Propor ampliar a integração é diferente de criar do zero esse tipo de prontuário; cobertura efetiva nacional não decorre só de existir a norma.",
       "evidence": [
         {
-          "title": "Checagem de Aos Fatos",
-          "url": "https://www.aosfatos.org/noticias/checamos-lula-flavio-bolsonaro-debate-band/#119cc342-9528-4876-94da-12af9e102b86",
-          "publisher": "Aos Fatos",
+          "title": "Rede Nacional de Dados em Saúde — norma de fevereiro de 2026",
+          "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2026/prt10192_06_02_2026.html",
+          "publisher": "Ministério da Saúde",
           "position": "context"
         }
       ],
-      "limitations": "Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.",
+      "limitations": "Pesquisa na web e revisão documental em 2026-11-01, com referência ao debate de 2026-10-18. Locutor atribuído pelo contexto textual, sem conferência acústica. A citação mantém a legenda fornecida. As classificações importadas permanecem como histórico e não determinam esta conclusão.",
       "importedChecks": [
         {
           "publisher": "Aos Fatos",
@@ -2080,21 +1950,20 @@
       "topic": "Segurança",
       "quote": "fazer. Agora, aquele que cometeu crime ou de ele não sai. Aquele que praticou estupro não sai. Aquele que praticou violência contra a mulher não sai.",
       "speaker": "Lula",
-      "speakerOrigin": "fact-check-source",
       "timestampSeconds": 3731,
       "cueStart": 1841,
       "cueEnd": 1845,
-      "verdict": "Verdadeiro",
-      "explanation": "Classificação reaproveitada de Lupa. Esta importação não representa uma nova apuração independente. Em abril de 2024, durante o governo Lula, foi sancionada a Lei nº 14.843, de 11 de abril de 2024, que alterou a Lei de Execução Penal (Lei nº 7.210/1984, artigo 122, § 2º) e proibiu a saída temporária de presos condenados por crimes hediondos ou praticados com violência ou grave ameaça contra pessoas.",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "A legislação restringe saídas temporárias, mas direitos de execução penal dependem da data do delito, regime e aplicação da lei no tempo. Não se pode concluir proibição retroativa e universal para qualquer condenado pelas categorias citadas.",
       "evidence": [
         {
-          "title": "Checagem de Lupa",
-          "url": "https://www.agencialupa.org/checagem/2026/10/18/ao-vivo-checagem-do-debate-entre-lula-e-flavio-bolsonaro-na-band/",
-          "publisher": "Lupa",
+          "title": "Saída temporária e aplicação da lei penal no tempo",
+          "url": "https://scon.stj.jus.br/SCON/GetInteiroTeorDoAcordao?dt_publicacao=17%2F12%2F2024&num_registro=202403139174",
+          "publisher": "Superior Tribunal de Justiça",
           "position": "context"
         }
       ],
-      "limitations": "Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.",
+      "limitations": "Pesquisa na web e revisão documental em 2026-11-01, com referência ao debate de 2026-10-18. Locutor atribuído pelo contexto textual, sem conferência acústica. A citação mantém a legenda fornecida. As classificações importadas permanecem como histórico e não determinam esta conclusão.",
       "importedChecks": [
         {
           "publisher": "Lupa",
@@ -2140,33 +2009,20 @@
       "topic": "Economia",
       "quote": "Nos quatro anos do governo deles, a inflação de alimentos estava 56.17%. Agora, nos meus quatro anos, está 13%.",
       "speaker": "Lula",
-      "speakerOrigin": "fact-check-source",
       "timestampSeconds": 3929,
       "cueStart": 1943,
       "cueEnd": 1945,
-      "verdict": "Verdadeiro",
-      "explanation": "Classificação reaproveitada de Lupa, Aos Fatos, g1 · Fato ou Fake. Esta importação não representa uma nova apuração independente. De acordo com dados do Índice Nacional de Preços ao Consumidor Amplo (IPCA) do Instituto Brasileiro de Geografia e Estatística (IBGE), os preços dos alimentos subiram 54,2% entre janeiro de 2019 e julho de 2022, durante o governo de Jair Bolsonaro. No governo Lula, a alta foi de 13,6% nos primeiros 43 meses de mandato.",
+      "verdict": "Inconclusivo",
+      "explanation": "A comparação requer reproduzir o mesmo subgrupo do IPCA e as mesmas janelas temporais. Alimentação no domicílio e alimentação e bebidas não são equivalentes; 2026 ainda não estava encerrado. A pesquisa não reproduziu 56,17% e 13% em bases idênticas.",
       "evidence": [
         {
-          "title": "Checagem de Lupa",
-          "url": "https://www.agencialupa.org/checagem/2026/10/18/ao-vivo-checagem-do-debate-entre-lula-e-flavio-bolsonaro-na-band/",
-          "publisher": "Lupa",
-          "position": "context"
-        },
-        {
-          "title": "Checagem de Aos Fatos",
-          "url": "https://www.aosfatos.org/noticias/checamos-lula-flavio-bolsonaro-debate-band/#671fafd4-b6f2-418d-a2a6-1ead725649c2",
-          "publisher": "Aos Fatos",
-          "position": "context"
-        },
-        {
-          "title": "Checagem de g1 · Fato ou Fake",
-          "url": "https://g1.globo.com/fato-ou-fake/eleicoes/noticia/2026/10/19/veja-o-que-e-fato-ou-fake-nas-falas-de-flavio-bolsonaro-e-lula-no-debate-da-band-no-2o-turno-das-eleicoes-2026.ghtml#chunk-f6cq3",
-          "publisher": "g1 · Fato ou Fake",
+          "title": "IPCA — séries e resultados do índice de preços ao consumidor",
+          "url": "https://www.ibge.gov.br/estatisticas/economicas/precos-e-custos/9256-indice-nacional-de-precos-ao-consumidor-amplo.html",
+          "publisher": "IBGE",
           "position": "context"
         }
       ],
-      "limitations": "Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.",
+      "limitations": "Pesquisa na web e revisão documental em 2026-11-01, com referência ao debate de 2026-10-18. Locutor atribuído pelo contexto textual, sem conferência acústica. A citação mantém a legenda fornecida. As classificações importadas permanecem como histórico e não determinam esta conclusão.",
       "importedChecks": [
         {
           "publisher": "Lupa",
@@ -2194,21 +2050,20 @@
       "topic": "Economia",
       "quote": "eles, o salário mínimo comprava 1.8 cesta básica. No meu governo, já está com 2.2 cesta básica. Eu quero chegar a",
       "speaker": "Lula",
-      "speakerOrigin": "fact-check-source",
       "timestampSeconds": 3947,
       "cueStart": 1949,
       "cueEnd": 1951,
-      "verdict": "Impreciso ou fora de contexto",
-      "explanation": "Classificação reaproveitada de Lupa. Esta importação não representa uma nova apuração independente. Uma análise produzida pelo economista Bruno Imaizumi, da consultoria 4intelligence, publicada pelo jornal Folha de S. Paulo, mostra que, em agosto de 2026, um salário mínimo conseguia comprar o equivalente a 1,8 cesta básica. O estudo leva em consideração dados de São Paulo, já que não há um levantamento nacional, segundo a reportagem.",
+      "verdict": "Inconclusivo",
+      "explanation": "Cestas do Dieese variam por capital e mês; é necessário definir salário bruto ou líquido, cesta e datas. Sem essa base, 1,8 e 2,2 não representam uma medida nacional única. A valorização do mínimo não certifica esses dois quocientes.",
       "evidence": [
         {
-          "title": "Checagem de Lupa",
-          "url": "https://www.agencialupa.org/checagem/2026/10/18/ao-vivo-checagem-do-debate-entre-lula-e-flavio-bolsonaro-na-band/",
-          "publisher": "Lupa",
+          "title": "Pesquisa nacional da cesta básica — metodologia e resultados por capital",
+          "url": "https://www.dieese.org.br/metodologia/metodologiaCestaBasica2025.pdf",
+          "publisher": "Dieese",
           "position": "context"
         }
       ],
-      "limitations": "Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.",
+      "limitations": "Pesquisa na web e revisão documental em 2026-11-01, com referência ao debate de 2026-10-18. Locutor atribuído pelo contexto textual, sem conferência acústica. A citação mantém a legenda fornecida. As classificações importadas permanecem como histórico e não determinam esta conclusão.",
       "importedChecks": [
         {
           "publisher": "Lupa",
@@ -2284,21 +2139,20 @@
       "topic": "Geral",
       "quote": "ou seja quando eu cheguei na presidência em 2003 esse país que tinha tido 18 mil médicos do mais médico estava só com 12 mil médicos hoje nós estamos com 27 mil médicos quase 28 mil médicos",
       "speaker": "Lula",
-      "speakerOrigin": "fact-check-source",
       "timestampSeconds": 4225,
       "cueStart": 2079,
       "cueEnd": 2085,
-      "verdict": "Verdadeiro",
-      "explanation": "Classificação reaproveitada de g1 · Fato ou Fake. Esta importação não representa uma nova apuração independente. A série histórica disponibilizada no site do Ministério da Saúde indica que, após expansão do Mais Médicos, em 2015, o programa chegou a ter 18.240 profissionais.",
+      "verdict": "Majoritariamente verdadeiro",
+      "explanation": "O Ministério da Saúde registrou cerca de 27 mil profissionais em junho de 2026 e recuperação do programa após o menor contingente de 2022. O SRT diz 2003, mas o Mais Médicos foi criado em 2013: a data literal está corrompida e não foi tratada como fato.",
       "evidence": [
         {
-          "title": "Checagem de g1 · Fato ou Fake",
-          "url": "https://g1.globo.com/fato-ou-fake/eleicoes/noticia/2026/10/19/veja-o-que-e-fato-ou-fake-nas-falas-de-flavio-bolsonaro-e-lula-no-debate-da-band-no-2o-turno-das-eleicoes-2026.ghtml#chunk-12g06",
-          "publisher": "g1 · Fato ou Fake",
+          "title": "Mais Médicos aos 13 anos: quantitativo de profissionais em junho de 2026",
+          "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/junho/mais-medicos-completa-13-anos-levando-assistencia-a-67-milhoes-de-brasileiros-e-fortalecendo-o-sus-em-todo-o-pais/",
+          "publisher": "Ministério da Saúde",
           "position": "context"
         }
       ],
-      "limitations": "Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.",
+      "limitations": "Pesquisa na web e revisão documental em 2026-11-01, com referência ao debate de 2026-10-18. Locutor atribuído pelo contexto textual, sem conferência acústica. A citação mantém a legenda fornecida. As classificações importadas permanecem como histórico e não determinam esta conclusão.",
       "importedChecks": [
         {
           "publisher": "g1 · Fato ou Fake",
@@ -2314,27 +2168,20 @@
       "topic": "Economia",
       "quote": "a economia brasileira voltou a crescer o PIB industrial de 3.4%.",
       "speaker": "Lula",
-      "speakerOrigin": "fact-check-source",
       "timestampSeconds": 4946,
       "cueStart": 2384,
       "cueEnd": 2385,
-      "verdict": "Impreciso ou fora de contexto",
-      "explanation": "Classificação reaproveitada de Lupa, g1 · Fato ou Fake. Esta importação não representa uma nova apuração independente. O PIB da Indústria em 2025 fechou o período com crescimento de 1,4% em comparação com o ano anterior; em 2024 foi 3,3% e em 2023 cerca de 1,6% na mesma escala de comparação.",
+      "verdict": "Inconclusivo",
+      "explanation": "A série registra crescimento de 3,4% para o PIB total de 2024, não permite atribuir automaticamente o mesmo número ao PIB industrial. O trecho não fixa ano e pode conter erro de legenda. A conclusão exige identificar a série setorial e o período.",
       "evidence": [
         {
-          "title": "Checagem de Lupa",
-          "url": "https://www.agencialupa.org/checagem/2026/10/18/ao-vivo-checagem-do-debate-entre-lula-e-flavio-bolsonaro-na-band/",
-          "publisher": "Lupa",
-          "position": "context"
-        },
-        {
-          "title": "Checagem de g1 · Fato ou Fake",
-          "url": "https://g1.globo.com/fato-ou-fake/eleicoes/noticia/2026/10/19/veja-o-que-e-fato-ou-fake-nas-falas-de-flavio-bolsonaro-e-lula-no-debate-da-band-no-2o-turno-das-eleicoes-2026.ghtml#chunk-e3ka",
-          "publisher": "g1 · Fato ou Fake",
+          "title": "Panorama macroeconômico — série histórica do PIB",
+          "url": "https://www.gov.br/fazenda/pt-br/central-de-conteudo/publicacoes/conjuntura-economica/panorama-macroeconomico/2025/panmacro_slides_julho25.pdf",
+          "publisher": "Ministério da Fazenda",
           "position": "context"
         }
       ],
-      "limitations": "Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.",
+      "limitations": "Pesquisa na web e revisão documental em 2026-11-01, com referência ao debate de 2026-10-18. Locutor atribuído pelo contexto textual, sem conferência acústica. A citação mantém a legenda fornecida. As classificações importadas permanecem como histórico e não determinam esta conclusão.",
       "importedChecks": [
         {
           "publisher": "Lupa",
@@ -2440,21 +2287,26 @@
       "topic": "Geral",
       "quote": "terroristas não. Ele foi para lá para defender CV e PCC, pelo amor de Deus.",
       "speaker": "Flávio Bolsonaro",
-      "speakerOrigin": "fact-check-source",
       "timestampSeconds": 5273,
       "cueStart": 2543,
       "cueEnd": 2544,
-      "verdict": "Falso",
-      "explanation": "Classificação reaproveitada de Aos Fatos. Esta importação não representa uma nova apuração independente. Lula de fato se posicionou contra a classificação do PCC (Primeiro Comando da Capital) e do CV (Comando Vermelho) como organizações terroristas pelos Estados Unidos, mas isso não significa que tenha defendido as facções criminosas. Durante encontro com Donald Trump, em maio de 2026, o presidente brasileiro propôs ampliar a cooperação no combate ao crime organizado, sem discutir diretamente a classificação das facções. O governo brasileiro, porém, apresentou à delegação americana argumentos contrários à medida por entender que as organizações visam o lucro financeiro e não terrorista, e que a designação como tal poderia abrir espaço para…",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "O governo brasileiro se opôs ao enquadramento de facções como terrorismo pelos EUA por argumentos jurídicos e de soberania. Essa posição não comprova defesa das atividades criminosas do PCC ou do Comando Vermelho. A afirmação converte disputa de instrumento penal em apoio ao crime.",
       "evidence": [
         {
-          "title": "Checagem de Aos Fatos",
-          "url": "https://www.aosfatos.org/noticias/checamos-lula-flavio-bolsonaro-debate-band/#6c5c65cf-2c84-4155-8897-999987b6ae24",
-          "publisher": "Aos Fatos",
+          "title": "Oposição brasileira ao enquadramento de facções como terrorismo",
+          "url": "https://elpais.com/internacional/2026-05-29/estados-unidos-designa-a-dos-bandas-criminales-de-brasil-como-organizaciones-terroristas.html",
+          "publisher": "El País",
+          "position": "context"
+        },
+        {
+          "title": "Tramitação e sanção da Lei Antifacção em março de 2026",
+          "url": "https://www.congressonacional.leg.br/materias/materias-bicamerais/-/ver/pl-5582-2025",
+          "publisher": "Congresso Nacional",
           "position": "context"
         }
       ],
-      "limitations": "Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.",
+      "limitations": "Pesquisa na web e revisão documental em 2026-11-01, com referência ao debate de 2026-10-18. Locutor atribuído pelo contexto textual, sem conferência acústica. A citação mantém a legenda fornecida. As classificações importadas permanecem como histórico e não determinam esta conclusão.",
       "importedChecks": [
         {
           "publisher": "Aos Fatos",
@@ -2470,21 +2322,26 @@
       "topic": "Geral",
       "quote": "em uma criança. Diferente do que faz esse atual governo, que acha que as pessoas que abusam de crianças, por exemplo, os pedófilos, eles são pessoas doentes, não são pessoas criminosas.",
       "speaker": "Flávio Bolsonaro",
-      "speakerOrigin": "fact-check-source",
       "timestampSeconds": 5683,
       "cueStart": 2745,
       "cueEnd": 2750,
       "verdict": "Falso",
-      "explanation": "Classificação reaproveitada de Aos Fatos. Esta importação não representa uma nova apuração independente. É falso que o governo Lula considera que pessoas que cometem abuso sexual contra crianças sejam apenas doentes, e não criminosas. Em agosto deste ano, o presidente sancionou uma lei que endureceu as penas para crimes de abuso e exploração sexual infantil, inclusive na internet. A legislação aumentou de oito para dez anos a pena máxima para a produção e a comercialização de material de violência sexual contra crianças e adolescentes e ampliou as punições para o aliciamento de menores de 14 anos. A norma complementa o ECA Digital (Estatuto Digital da Criança e do Adolescente), sancionado em 2025, que estabelece medidas para proteger crianças e…",
+      "explanation": "Abuso sexual de criança continua crime no Código Penal e no ECA; reconhecer transtorno clínico em determinado caso não extingue responsabilidade penal. A PF também realizou operações contra exploração sexual infantil em 2026. Não há norma governamental que transforme abuso em conduta não criminosa.",
       "evidence": [
         {
-          "title": "Checagem de Aos Fatos",
-          "url": "https://www.aosfatos.org/noticias/checamos-lula-flavio-bolsonaro-debate-band/#3e49785b-7f5c-4979-8887-f747d6deec3d",
-          "publisher": "Aos Fatos",
+          "title": "Código Penal brasileiro — texto compilado",
+          "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+          "publisher": "Presidência da República",
+          "position": "context"
+        },
+        {
+          "title": "Operação federal contra abuso sexual infantojuvenil em junho de 2026",
+          "url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/06/pf-deflagra-operacao-desmascarados-contra-crimes-de-abuso-sexual-infantojuvenil-na-internet",
+          "publisher": "Polícia Federal",
           "position": "context"
         }
       ],
-      "limitations": "Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.",
+      "limitations": "Pesquisa na web e revisão documental em 2026-11-01, com referência ao debate de 2026-10-18. Locutor atribuído pelo contexto textual, sem conferência acústica. A citação mantém a legenda fornecida. As classificações importadas permanecem como histórico e não determinam esta conclusão.",
       "importedChecks": [
         {
           "publisher": "Aos Fatos",
@@ -2554,21 +2411,20 @@
       "topic": "Geral",
       "quote": "Estão vendo algum combate a quem revende um celular",
       "speaker": "Flávio Bolsonaro",
-      "speakerOrigin": "fact-check-source",
       "timestampSeconds": 5813,
       "cueStart": 2805,
       "cueEnd": 2806,
       "verdict": "Falso",
-      "explanation": "Classificação reaproveitada de Lupa. Esta importação não representa uma nova apuração independente. Ao contrário do que sugere Flávio Bolsonaro, o governo Lula adotou medidas para combater a receptação e a revenda ilegal de celulares roubados ou furtados. Em abril de 2026, Lula sancionou a Lei nº 15.397/2026, originada de um projeto parlamentar, que aumentou as punições para crimes de furto, roubo e receptação.",
+      "explanation": "O Celular Seguro tem ações documentadas de bloqueio, identificação e recuperação. Elas não demonstram eliminação do mercado ilegal, mas contradizem a ideia de inexistência de qualquer combate à circulação de aparelhos subtraídos.",
       "evidence": [
         {
-          "title": "Checagem de Lupa",
-          "url": "https://www.agencialupa.org/checagem/2026/10/18/ao-vivo-checagem-do-debate-entre-lula-e-flavio-bolsonaro-na-band/",
-          "publisher": "Lupa",
+          "title": "Ações e recuperação de celulares no Celular Seguro",
+          "url": "https://www.gov.br/mj/pt-br/acesso-a-informacao/acoes-e-programas/celular-seguro/noticias-celular-seguro",
+          "publisher": "Ministério da Justiça e Segurança Pública",
           "position": "context"
         }
       ],
-      "limitations": "Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.",
+      "limitations": "Pesquisa na web e revisão documental em 2026-11-01, com referência ao debate de 2026-10-18. Locutor atribuído pelo contexto textual, sem conferência acústica. A citação mantém a legenda fornecida. As classificações importadas permanecem como histórico e não determinam esta conclusão.",
       "importedChecks": [
         {
           "publisher": "Lupa",
@@ -2584,21 +2440,26 @@
       "topic": "Geral",
       "quote": "a Lei Geral da Liberdade Econômica, nós criamos o Simples, nós criamos o MEI,",
       "speaker": "Lula",
-      "speakerOrigin": "fact-check-source",
       "timestampSeconds": 5952,
       "cueStart": 2873,
       "cueEnd": 2874,
       "verdict": "Impreciso ou fora de contexto",
-      "explanation": "Classificação reaproveitada de Lupa. Esta importação não representa uma nova apuração independente. O primeiro regime tributário chamado Simples (Sistema Simplificado de Pagamento de Impostos e Contribuições das Microempresas e das Empresas de Pequeno Porte) foi criado pela Lei nº 9.317/1996, de 5 de dezembro de 1996, durante o governo de Fernando Henrique Cardoso (FHC). O que o governo Lula criou foi o Simples Nacional, instituído pela Lei Complementar nº 123/2006, de 14 de dezembro de 2006. O novo regime substituiu a legislação anterior e ampliou a unificação de tributos, incluindo impostos estaduais e municipais.",
+      "explanation": "O Simples Nacional foi instituído pela LC 123/2006 sob Lula; a Lei de Liberdade Econômica é de 2019, sob Bolsonaro. A citação completa reúne medidas de governos diferentes e não deve atribuir todas a uma única administração.",
       "evidence": [
         {
-          "title": "Checagem de Lupa",
-          "url": "https://www.agencialupa.org/checagem/2026/10/18/ao-vivo-checagem-do-debate-entre-lula-e-flavio-bolsonaro-na-band/",
-          "publisher": "Lupa",
+          "title": "Lei Complementar 123/2006 e regime do Simples Nacional",
+          "url": "https://www8.receita.fazenda.gov.br/SimplesNacional/Documentos/Pagina.aspx?id=3",
+          "publisher": "Receita Federal",
+          "position": "context"
+        },
+        {
+          "title": "Lei 13.874/2019 — Liberdade Econômica",
+          "url": "https://legis.senado.gov.br/norma/31412289",
+          "publisher": "Senado Federal — legislação",
           "position": "context"
         }
       ],
-      "limitations": "Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.",
+      "limitations": "Pesquisa na web e revisão documental em 2026-11-01, com referência ao debate de 2026-10-18. Locutor atribuído pelo contexto textual, sem conferência acústica. A citação mantém a legenda fornecida. As classificações importadas permanecem como histórico e não determinam esta conclusão.",
       "importedChecks": [
         {
           "publisher": "Lupa",
@@ -2614,33 +2475,20 @@
       "topic": "Geral",
       "quote": "criamos o Simples, nós criamos o MEI,",
       "speaker": "Lula",
-      "speakerOrigin": "fact-check-source",
       "timestampSeconds": 5953,
       "cueStart": 2874,
       "cueEnd": 2874,
       "verdict": "Verdadeiro",
-      "explanation": "Classificação reaproveitada de Aos Fatos, g1 · Fato ou Fake, g1 · Fato ou Fake. Esta importação não representa uma nova apuração independente. A lei que instituiu a figura do MEI (Microempreendedor Individual) foi proposta pelo deputado Mendes Thame (PV-SP) e aprovada em dezembro de 2008, sendo sancionada pelo então presidente Luiz Inácio Lula da Silva em 19 de dezembro daquele ano. Inicialmente, a legislação permitia que empresários optantes pelo Simples Nacional, com receita bruta anual de até R$ 36 mil, recolhessem tributos em valores fixos mensais e contribuíssem para a Previdência Social. Atualmente, o teto da MEI é de R$ 81 mil e, na última semana, foi aprovado o aumento desse limite. A partir de 1º de janeiro de 2027, o teto de faturamento anual salta para R$ 110 mil (o que…",
+      "explanation": "A LC 128/2008 criou o regime do microempreendedor individual, com vigência em 2009, durante o segundo governo Lula. A autoria institucional envolve Executivo e Congresso; o marco legal sustenta a cronologia citada.",
       "evidence": [
         {
-          "title": "Checagem de Aos Fatos",
-          "url": "https://www.aosfatos.org/noticias/checamos-lula-flavio-bolsonaro-debate-band/#a76581cc-26e1-4c66-84f3-1489ee3e4766",
-          "publisher": "Aos Fatos",
-          "position": "context"
-        },
-        {
-          "title": "Checagem de g1 · Fato ou Fake",
-          "url": "https://g1.globo.com/fato-ou-fake/eleicoes/noticia/2026/10/19/veja-o-que-e-fato-ou-fake-nas-falas-de-flavio-bolsonaro-e-lula-no-debate-da-band-no-2o-turno-das-eleicoes-2026.ghtml#chunk-4h1bn",
-          "publisher": "g1 · Fato ou Fake",
-          "position": "context"
-        },
-        {
-          "title": "Checagem de g1 · Fato ou Fake",
-          "url": "https://g1.globo.com/fato-ou-fake/eleicoes/noticia/2026/10/19/veja-o-que-e-fato-ou-fake-nas-falas-de-flavio-bolsonaro-e-lula-no-debate-da-band-no-2o-turno-das-eleicoes-2026.ghtml#chunk-4eduf",
-          "publisher": "g1 · Fato ou Fake",
+          "title": "Lei Complementar 128 de 19 de dezembro de 2008",
+          "url": "https://legislacao.presidencia.gov.br/atos/?ano=2008&ato=75eoXSq5UNRpWT05e&numero=128&tipo=LCP",
+          "publisher": "Presidência da República — legislação",
           "position": "context"
         }
       ],
-      "limitations": "Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.",
+      "limitations": "Pesquisa na web e revisão documental em 2026-11-01, com referência ao debate de 2026-10-18. Locutor atribuído pelo contexto textual, sem conferência acústica. A citação mantém a legenda fornecida. As classificações importadas permanecem como histórico e não determinam esta conclusão.",
       "importedChecks": [
         {
           "publisher": "Aos Fatos",
@@ -2668,27 +2516,20 @@
       "topic": "Geral",
       "quote": "fizeram e não fazem. Eles sabem que quando eles governaram o país, ficou efetivamente ficou um déficit de 2.8%.",
       "speaker": "Lula",
-      "speakerOrigin": "fact-check-source",
       "timestampSeconds": 6010,
       "cueStart": 2899,
       "cueEnd": 2903,
       "verdict": "Falso",
-      "explanation": "Classificação reaproveitada de Lupa, g1 · Fato ou Fake. Esta importação não representa uma nova apuração independente. O governo central encerrou 2022 com superávit primário de R$ 54,1 bilhões, como mostram dados do Tesouro Nacional (página 5), equivalente a 0,5% do Produto Interno Bruto (PIB), e não com déficit de 2,8%, como afirmou Lula. O resultado positivo, contudo, foi influenciado pelo adiamento do pagamento de precatórios — dívidas da União reconhecidas definitivamente pela Justiça — durante o governo de Jair Bolsonaro (PL). Em dezembro de 2023, já na gestão Lula, foram pagos R$ 92,4 bilhões em precatórios, o que contribuiu para o déficit registrado naquele ano, de R$ 228,5 bilhões, ou 2,1% do PIB.",
+      "explanation": "Em 2022, o governo central registrou superávit primário de R$ 59,7 bilhões, não déficit primário de 2,8% do PIB. Resultado nominal inclui juros e é outra medida. Sem fixar conceito e ano, a fala troca indicadores fiscais.",
       "evidence": [
         {
-          "title": "Checagem de Lupa",
-          "url": "https://www.agencialupa.org/checagem/2026/10/18/ao-vivo-checagem-do-debate-entre-lula-e-flavio-bolsonaro-na-band/",
-          "publisher": "Lupa",
-          "position": "context"
-        },
-        {
-          "title": "Checagem de g1 · Fato ou Fake",
-          "url": "https://g1.globo.com/fato-ou-fake/eleicoes/noticia/2026/10/19/veja-o-que-e-fato-ou-fake-nas-falas-de-flavio-bolsonaro-e-lula-no-debate-da-band-no-2o-turno-das-eleicoes-2026.ghtml#chunk-271f2",
-          "publisher": "g1 · Fato ou Fake",
+          "title": "Resultado primário do governo federal em 2022",
+          "url": "https://www.gov.br/tesouronacional/pt-br/noticias/governo-federal-apresenta-superavit-primario-de-r-59-7-bilhoes-em-2022/",
+          "publisher": "Tesouro Nacional",
           "position": "context"
         }
       ],
-      "limitations": "Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.",
+      "limitations": "Pesquisa na web e revisão documental em 2026-11-01, com referência ao debate de 2026-10-18. Locutor atribuído pelo contexto textual, sem conferência acústica. A citação mantém a legenda fornecida. As classificações importadas permanecem como histórico e não determinam esta conclusão.",
       "importedChecks": [
         {
           "publisher": "Lupa",
@@ -2710,21 +2551,20 @@
       "topic": "Geral",
       "quote": "2.8. Nós não só reduzimos como agora apresentamos um orçamento com superávit de 0.1%. É a primeira vez. E também porque",
       "speaker": "Lula",
-      "speakerOrigin": "fact-check-source",
       "timestampSeconds": 6021,
       "cueStart": 2904,
       "cueEnd": 2907,
-      "verdict": "Verdadeiro",
-      "explanation": "Classificação reaproveitada de Lupa. Esta importação não representa uma nova apuração independente. De fato, o governo apresentou um orçamento com superávit primário de R$18,6 bilhões — 0,13% do Produto Interno Bruto (PIB) para 2027 (página 24) — considerando todas as receitas e despesas primárias, sem descontos. Mas o governo trabalha (para fins de cumprimento de meta fiscal) com uma estimativa maior, de R$ 83,4 bilhões, o que corresponde a 0,56% do PIB, levando em consideração despesas e o pagamento de precatórios.",
+      "verdict": "Majoritariamente verdadeiro",
+      "explanation": "O PLOA 2027 prevê R$ 18,6 bilhões de superávit primário antes dos ajustes para a meta, perto da ordem de 0,1% do PIB. É projeção orçamentária, não resultado já realizado; o indicador ajustado para a meta é diferente.",
       "evidence": [
         {
-          "title": "Checagem de Lupa",
-          "url": "https://www.agencialupa.org/checagem/2026/10/18/ao-vivo-checagem-do-debate-entre-lula-e-flavio-bolsonaro-na-band/",
-          "publisher": "Lupa",
+          "title": "Proposta orçamentária de 2027 e superávit estimado",
+          "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/setembro/governo-federal-apresenta-projeto-de-orcamento-de-2027-com-previsao-de-superavit-primario-de-r-18-6-bilhoes",
+          "publisher": "Ministério da Fazenda",
           "position": "context"
         }
       ],
-      "limitations": "Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.",
+      "limitations": "Pesquisa na web e revisão documental em 2026-11-01, com referência ao debate de 2026-10-18. Locutor atribuído pelo contexto textual, sem conferência acústica. A citação mantém a legenda fornecida. As classificações importadas permanecem como histórico e não determinam esta conclusão.",
       "importedChecks": [
         {
           "publisher": "Lupa",
@@ -2740,21 +2580,26 @@
       "topic": "Geral",
       "quote": "0.1%. É a primeira vez. E também porque",
       "speaker": "Lula",
-      "speakerOrigin": "fact-check-source",
       "timestampSeconds": 6028,
       "cueStart": 2907,
       "cueEnd": 2907,
-      "verdict": "Impreciso ou fora de contexto",
-      "explanation": "Classificação reaproveitada de Lupa. Esta importação não representa uma nova apuração independente. Essa não é a primeira vez que projeções de equilíbrio ou superávit terminam em déficit. Isso ocorre porque as projeções são estimativas de receitas e despesas, que podem mudar ao longo do ano. Assim, mesmo quando o orçamento prevê equilíbrio ou superávit, o resultado efetivo pode ser deficitário. Em 2024, a previsão era de 0% (página 16); entretanto, o país apresentou um déficit primário de R$ 47,6 bilhões em 2024, o equivalente a 0,4% do PIB.",
+      "verdict": "Falso",
+      "explanation": "Já houve orçamentos e resultados primários superavitários, inclusive em 2022. Apresentar projeção positiva em 2026 não é a primeira ocorrência histórica. O fragmento foi interpretado no contexto da frase anterior sobre superávit.",
       "evidence": [
         {
-          "title": "Checagem de Lupa",
-          "url": "https://www.agencialupa.org/checagem/2026/10/18/ao-vivo-checagem-do-debate-entre-lula-e-flavio-bolsonaro-na-band/",
-          "publisher": "Lupa",
+          "title": "Resultado primário do governo federal em 2022",
+          "url": "https://www.gov.br/tesouronacional/pt-br/noticias/governo-federal-apresenta-superavit-primario-de-r-59-7-bilhoes-em-2022/",
+          "publisher": "Tesouro Nacional",
+          "position": "context"
+        },
+        {
+          "title": "Proposta orçamentária de 2027 e superávit estimado",
+          "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/setembro/governo-federal-apresenta-projeto-de-orcamento-de-2027-com-previsao-de-superavit-primario-de-r-18-6-bilhoes",
+          "publisher": "Ministério da Fazenda",
           "position": "context"
         }
       ],
-      "limitations": "Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.",
+      "limitations": "Pesquisa na web e revisão documental em 2026-11-01, com referência ao debate de 2026-10-18. Locutor atribuído pelo contexto textual, sem conferência acústica. A citação mantém a legenda fornecida. As classificações importadas permanecem como histórico e não determinam esta conclusão.",
       "importedChecks": [
         {
           "publisher": "Lupa",
@@ -2770,21 +2615,20 @@
       "topic": "Geral",
       "quote": "eu fui o primeiro presidente, o único presidente que fiz superávit durante todos os 8 anos de governo. Então, é com",
       "speaker": "Lula",
-      "speakerOrigin": "fact-check-source",
       "timestampSeconds": 6032,
       "cueStart": 2908,
       "cueEnd": 2910,
-      "verdict": "Verdadeiro",
-      "explanation": "Classificação reaproveitada de g1 · Fato ou Fake. Esta importação não representa uma nova apuração independente. O Fato ou Fake consultou a base de dados do Resultado Primário do Governo Central, divulgada pelo Tesouro Nacional em 27 de janeiro de 2023. Ela mostra que, nos oito anos que englobam os dois primeiros mandatos de Lula, os resultados primários foram positivos entre 2003 e 2010.",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "Os governos Lula de 2003 a 2010 registraram superávits primários, mas a exclusividade depende de conceito e série: outros presidentes também tiveram períodos integralmente superavitários no mesmo indicador. Superávit primário não significa saldo nominal positivo depois dos juros.",
       "evidence": [
         {
-          "title": "Checagem de g1 · Fato ou Fake",
-          "url": "https://g1.globo.com/fato-ou-fake/eleicoes/noticia/2026/10/19/veja-o-que-e-fato-ou-fake-nas-falas-de-flavio-bolsonaro-e-lula-no-debate-da-band-no-2o-turno-das-eleicoes-2026.ghtml#chunk-blfkj",
-          "publisher": "g1 · Fato ou Fake",
+          "title": "Série histórica das necessidades de financiamento do setor público",
+          "url": "https://www.bcb.gov.br/htms/infecon/seriehistdivliq-p.asp?frame=1",
+          "publisher": "Banco Central do Brasil",
           "position": "context"
         }
       ],
-      "limitations": "Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.",
+      "limitations": "Pesquisa na web e revisão documental em 2026-11-01, com referência ao debate de 2026-10-18. Locutor atribuído pelo contexto textual, sem conferência acústica. A citação mantém a legenda fornecida. As classificações importadas permanecem como histórico e não determinam esta conclusão.",
       "importedChecks": [
         {
           "publisher": "g1 · Fato ou Fake",
@@ -2826,12 +2670,12 @@
     }
   ],
   "limitations": [
-    "Os juízos pertencem aos veículos citados; não houve nova apuração independente de todas as fontes primárias.",
+    "42 afirmações receberam nova pesquisa na web e revisão documental em 2026-11-01, incluindo todas as pendências de ausência de checagem específica. As demais preservam a conclusão editorial atribuída ao veículo, identificada em cada item.",
     "A transcrição fornecida é automática e foi mantida integralmente, sem revisão integral do áudio. Números, nomes, negações e identificação de voz podem conter erros.",
     "O acervo de origem já agrupa fontes. Não use maioria de veículos como prova factual. Divergências editoriais foram mantidas inconclusivas.",
-    "Uma checagem automatizada isolada e uma página inicial sem permalink não sustentam conclusão própria; aparecem como contexto com classificação inconclusiva.",
-    "As contagens se referem às afirmações importadas e com autoria indicada pela fonte. Não representam a proporção de todas as falas do debate nem intenção de mentir.",
-    "Evento no acervo de origem: 2026-10-18. O título do vídeo pode indicar a data de retransmissão em outro fuso."
+    "Classificações automatizadas e links genéricos de origem são apenas histórico. As novas conclusões usam as fontes específicas indicadas em cada item, sem votação entre rótulos de veículos.",
+    "As contagens se referem ao recorte de afirmações alinhadas. Locutores dos itens revistos foram avaliados pelo contexto textual, sem reconhecimento de voz. Não representam a proporção de todas as falas nem intenção de mentir.",
+    "Referência histórica: 2026-10-18. Evento no acervo de origem: 2026-10-18. O título do vídeo pode indicar a data de retransmissão em outro fuso."
   ]
 }
 -->
@@ -2848,131 +2692,125 @@ A transcrição completa de 3172 blocos foi preservada. Foram alinhados 80 dos 8
 
 ## import-0c74fa8215aa8a7850df · Impreciso ou fora de contexto · blocos 147–150
 
-Locutor conforme fonte: Flávio Bolsonaro.
+Locutor pelo contexto textual: Flávio Bolsonaro.
 
 > marginais com leis mais duras, com a lei antifacção que nós aprovamos, os líderes dessas organizações vão ficar até 80 anos presos. Você que mora nessas nessas
 
-Classificação reaproveitada de Lupa. Esta importação não representa uma nova apuração independente. A Lei Antifacção (Lei nº 15.358/2026) foi apresentada pela Presidência da República, no governo Lula, via Projeto de Lei nº 5585/2025, e sancionada em março deste ano. O artigo 2º prevê reclusão de 20 a 40 anos para o crime de domínio social estruturado, com aumento de dois terços até o dobro para quem exerce comando ou liderança, mesmo sem executar pessoalmente os atos.
+A Lei Antifacção agravou penas e contém hipóteses de aumento, mas somar ou dobrar penas abstratas não equivale a oitenta anos efetivos de prisão. O art. 75 do Código Penal limita o tempo de cumprimento a quarenta anos, ressalvadas regras de unificação legalmente aplicáveis.
 
-- [Lupa](https://www.agencialupa.org/checagem/2026/10/18/ao-vivo-checagem-do-debate-entre-lula-e-flavio-bolsonaro-na-band/)
+- [Congresso Nacional](https://www.congressonacional.leg.br/materias/materias-bicamerais/-/ver/pl-5582-2025)
+- [Presidência da República](https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm)
 
-Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.
+Pesquisa na web e revisão documental em 2026-11-01, com referência ao debate de 2026-10-18. Locutor atribuído pelo contexto textual, sem conferência acústica. A citação mantém a legenda fornecida. As classificações importadas permanecem como histórico e não determinam esta conclusão.
 
-## import-514e3accd2be6d51d0b4 · Inconclusivo · blocos 165–167
+## import-514e3accd2be6d51d0b4 · Impreciso ou fora de contexto · blocos 165–167
 
-Locutor conforme fonte: Flávio Bolsonaro.
+Locutor pelo contexto textual: Flávio Bolsonaro.
 
 > que coloca nas ruas marginais perigosos alegando que não tem vagas no sistema penitenciário. Eu vou construir mais de
 
-As fontes editoriais reunidas divergem na classificação. A divergência foi preservada; não foi escolhido um vencedor por maioria. Não há norma que preveja a soltura automática de condenados por crimes hediondos — ou por qualquer outro crime — em razão da falta de vagas no sistema prisional. Existem medidas que permitem revisar a situação dos presos e autorizar saídas antecipadas, mas sua aplicação depende de decisão judicial, que deve considerar o tempo de pena cumprido, o comportamento do condenado, a natureza do crime praticado e os demais requisitos previstos na legislação.
+A Súmula Vinculante 56 proíbe regime mais gravoso por falta de estabelecimento adequado e exige alternativas avaliadas judicialmente. Ela não manda libertar indiscriminadamente todos os presos nem constitui política pessoal do presidente.
 
-- [Lupa](https://www.agencialupa.org/checagem/2026/10/18/ao-vivo-checagem-do-debate-entre-lula-e-flavio-bolsonaro-na-band/)
-- [Aos Fatos](https://www.aosfatos.org/noticias/checamos-lula-flavio-bolsonaro-debate-band/#ae98f6ac-9518-41a1-ba91-5de7b9a7857c)
+- [Supremo Tribunal Federal](https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp?base=26&sumula=3352)
 
-Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.
+Pesquisa na web e revisão documental em 2026-11-01, com referência ao debate de 2026-10-18. Locutor atribuído pelo contexto textual, sem conferência acústica. A citação mantém a legenda fornecida. As classificações importadas permanecem como histórico e não determinam esta conclusão.
 
-## import-c5e246b12100e938c36c · Impreciso ou fora de contexto · blocos 185–188
+## import-c5e246b12100e938c36c · Fato · blocos 185–188
 
-Locutor conforme fonte: Lula.
+Locutor pelo contexto textual: Lula.
 
 > Todo mundo sabe que a Constituição de 88 garantiu que a segurança pública era uma das responsabilidades dos estados.
 
-Classificação reaproveitada de Aos Fatos. Esta importação não representa uma nova apuração independente. O artigo 144 da Constituição determina que a segurança pública “é dever do Estado, direito e responsabilidade de todos” e diz que ela deve ser preservada por seis polícias: a federal, a rodoviária federal, a ferroviária federal, a civil, a militar e a penal federal. Por mais que a maior parte dos crimes seja do âmbito das instituições estaduais — polícias civil e militar —, o texto constitucional também detalha quais tipos de infrações são investigadas pela esfera federal. A PF, por exemplo, apura infrações penais de ordem política, infrações com repercussão interestadual ou internacional e também tem o trabalho de combater o tráfico de…
+O art. 144 atribui aos estados polícias civis e militares; a segurança também envolve União e municípios. A fala diz “uma das responsabilidades” dos estados, sem excluir essas competências complementares.
 
-- [Aos Fatos](https://www.aosfatos.org/noticias/checamos-lula-flavio-bolsonaro-debate-band/#561a4a04-d71a-46b4-b07b-afb8c3da06b8)
+- [Presidência da República](https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm)
 
-Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.
+Pesquisa na web e revisão documental em 2026-11-01, com referência ao debate de 2026-10-18. Locutor atribuído pelo contexto textual, sem conferência acústica. A citação mantém a legenda fornecida. As classificações importadas permanecem como histórico e não determinam esta conclusão.
 
-## import-b5adf6016f5206f1ce80 · Inconclusivo · blocos 196–199
+## import-b5adf6016f5206f1ce80 · Fato · blocos 196–199
 
-Locutor conforme fonte: Lula.
+Locutor pelo contexto textual: Lula.
 
 > Eu já fiz a lei antifacção, ela foi aprovada, já aumentamos o tempo de cadeia para aqueles que participam da da da das facções. Nós já estamos
 
-As fontes editoriais reunidas divergem na classificação. A divergência foi preservada; não foi escolhido um vencedor por maioria. A Lei Antifacção (Lei nº 15.358/2026) é oriunda de um Projeto de Lei (PL) apresentado em novembro de 2025 pelo poder Executivo — chefiado pelo presidente Lula. O PL 5582, enviado à Câmara em 1ª de novembro de 2025, previa o Marco Legal de Combate ao Crime Organizado no Brasil.
+O PL 5.582/2025 resultou na Lei 15.358, sancionada em março de 2026, com agravamento de penas para atuação em organizações criminosas. A aprovação é anterior ao debate; sua existência não demonstra, por si, redução já causada na criminalidade.
 
-- [Lupa](https://www.agencialupa.org/checagem/2026/10/18/ao-vivo-checagem-do-debate-entre-lula-e-flavio-bolsonaro-na-band/)
-- [Aos Fatos](https://www.aosfatos.org/noticias/checamos-lula-flavio-bolsonaro-debate-band/#38fe2b22-17be-4460-b176-4cde13dbb44b)
-- [g1 · Fato ou Fake](https://g1.globo.com/fato-ou-fake/eleicoes/noticia/2026/10/19/veja-o-que-e-fato-ou-fake-nas-falas-de-flavio-bolsonaro-e-lula-no-debate-da-band-no-2o-turno-das-eleicoes-2026.ghtml#chunk-6uukm)
+- [Congresso Nacional](https://www.congressonacional.leg.br/materias/materias-bicamerais/-/ver/pl-5582-2025)
 
-Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.
+Pesquisa na web e revisão documental em 2026-11-01, com referência ao debate de 2026-10-18. Locutor atribuído pelo contexto textual, sem conferência acústica. A citação mantém a legenda fornecida. As classificações importadas permanecem como histórico e não determinam esta conclusão.
 
-## import-304fd5e67c2d4ef0b471 · Inconclusivo · blocos 255–259
+## import-304fd5e67c2d4ef0b471 · Majoritariamente fato · blocos 255–259
 
-Locutor conforme fonte: Lula.
+Locutor pelo contexto textual: Lula.
 
 > E tenho o orgulho de ter sido o primeiro presidente da República a conseguir dois graus de investimento nesse país. No meu, de 2007 a 2010. Depois nós perdemos. E tenho o orgulho de ter o
 
-As fontes editoriais reunidas divergem na classificação. A divergência foi preservada; não foi escolhido um vencedor por maioria. Lula era presidente quando o Brasil recebeu, pela primeira vez, dois graus de investimento — avaliação conferida por agências internacionais de risco a países considerados bons pagadores e seguros para investir. Em 2008, sob gestão de Lula, o Brasil recebeu grau concedido pela S&P (Standard & Poor’s) e pela Fitch Ratings. No ano seguinte, o país conquistou reconhecimento da Moody’s. O Brasil perdeu os graus de investimento em 2015, no governo Dilma Rousseff (PT).
+S&P e Fitch concederam grau de investimento em 2008; Moody’s, em 2009, durante o segundo governo Lula. O marco ocorreu no intervalo indicado. São avaliações de agências distintas, e não dois degraus necessariamente obtidos numa única escala.
 
-- [Aos Fatos](https://www.aosfatos.org/noticias/checamos-lula-flavio-bolsonaro-debate-band/#c6a0757d-0d16-4c1e-938b-e6bf79adfe23)
-- [g1 · Fato ou Fake](https://g1.globo.com/fato-ou-fake/eleicoes/noticia/2026/10/19/veja-o-que-e-fato-ou-fake-nas-falas-de-flavio-bolsonaro-e-lula-no-debate-da-band-no-2o-turno-das-eleicoes-2026.ghtml#chunk-hs7a)
+- [Ministério da Fazenda — Tesouro Nacional](https://www.gov.br/fazenda/pt-br/acesso-a-informacao/auditorias/secretaria-do-tesouro-nacional-stn/relatorio-de-auditoria-2010.pdf)
 
-Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.
+Pesquisa na web e revisão documental em 2026-11-01, com referência ao debate de 2026-10-18. Locutor atribuído pelo contexto textual, sem conferência acústica. A citação mantém a legenda fornecida. As classificações importadas permanecem como histórico e não determinam esta conclusão.
 
 ## import-e312cecc3a10900b1f41 · Inconclusivo · blocos 262–266
 
-Locutor conforme fonte: Lula.
+Locutor pelo contexto textual: Lula.
 
 > investimento. É importante lembrar que esse país cresceu 10% e 1/2% em 2010 e depois que eu deixei a presidente ele só voltou a crescer acima de 3% depois que eu votei na presidenta da República por
 
-Há divergência relevante entre a citação publicada e a legenda automática. A conclusão depende de conferência do áudio. Segundo dados da série histórica do Instituto Brasileiro de Geografia e Estatística (IBGE), que trata do crescimento ou retração da economia brasileira, o Brasil encerrou o ano de 2010 — o último do segundo mandato de Lula — com um crescimento de 7,5%.
+A série oficial registra PIB de 7,5% em 2010, mas o SRT diz “10% e 1/2%”. A discrepância impede atribuir um número literal com segurança sem ouvir o áudio. O dado histórico está verificado; a legenda não foi silenciosamente corrigida.
 
-- [Lupa](https://www.agencialupa.org/checagem/2026/10/18/ao-vivo-checagem-do-debate-entre-lula-e-flavio-bolsonaro-na-band/)
-- [Aos Fatos](https://www.aosfatos.org/noticias/checamos-lula-flavio-bolsonaro-debate-band/#c0da81c1-9546-4e11-85f5-3d3cb9b7f4f4)
-- [Aos Fatos](https://www.aosfatos.org/noticias/checamos-lula-flavio-bolsonaro-debate-band/#7e318c11-def9-4d49-8f13-525016d9ae2a)
+- [Ministério da Fazenda](https://www.gov.br/fazenda/pt-br/central-de-conteudo/publicacoes/conjuntura-economica/panorama-macroeconomico/2025/panmacro_slides_julho25.pdf)
 
-O trecho contém divergência relevante de número/expressão entre SRT e checagem publicada. Não concluir sem conferir o áudio. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. 2 registros sobre a mesma afirmação foram reunidos em um único item, sem multiplicar fontes nos gráficos. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.
+Pesquisa na web e revisão documental em 2026-11-01, com referência ao debate de 2026-10-18. Locutor atribuído pelo contexto textual, sem conferência acústica. A citação mantém a legenda fornecida. As classificações importadas permanecem como histórico e não determinam esta conclusão.
 
 ## import-232c927b76f5e1eb0530 · Papo · blocos 264–266
 
-Locutor conforme fonte: Lula.
+Locutor pelo contexto textual: Lula.
 
 > depois que eu deixei a presidente ele só voltou a crescer acima de 3% depois que eu votei na presidenta da República por
 
-Classificação reaproveitada de Lupa, Aos Fatos. Esta importação não representa uma nova apuração independente. A economia do Brasil cresceu 3% ou mais em outros governos e não apenas nas gestões de Lula. Em 2011, por exemplo, primeiro ano do governo de Dilma Rousseff (PT), o Produto Interno Bruto (PIB) brasileiro cresceu 3,9%. Em 2013, cresceu 3,0%.
+O PIB cresceu acima de 3% em anos entre a saída de Lula em 2010 e o retorno em 2023, incluindo 2011 e 2021. A afirmação de exclusividade é refutada pela série histórica, independentemente de revisões pontuais de valores.
 
-- [Lupa](https://www.agencialupa.org/checagem/2026/10/18/ao-vivo-checagem-do-debate-entre-lula-e-flavio-bolsonaro-na-band/)
-- [Aos Fatos](https://www.aosfatos.org/noticias/checamos-lula-flavio-bolsonaro-debate-band/#f9acd0fa-842c-4c29-b06d-daae96a2e6d4)
+- [Ministério da Fazenda](https://www.gov.br/fazenda/pt-br/central-de-conteudo/publicacoes/conjuntura-economica/panorama-macroeconomico/2025/panmacro_slides_julho25.pdf)
 
-Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.
+Pesquisa na web e revisão documental em 2026-11-01, com referência ao debate de 2026-10-18. Locutor atribuído pelo contexto textual, sem conferência acústica. A citação mantém a legenda fornecida. As classificações importadas permanecem como histórico e não determinam esta conclusão.
 
-## import-658f778ca5f3f490b5a5 · Fato · blocos 278–279
+## import-658f778ca5f3f490b5a5 · Majoritariamente fato · blocos 278–279
 
-Locutor conforme fonte: Lula.
+Locutor pelo contexto textual: Lula.
 
 > criamos o MEI. E por conta do MEI nós temos 17 milhões e e 500 mil MEIs hoje.
 
-Classificação reaproveitada de Aos Fatos. Esta importação não representa uma nova apuração independente. O Brasil possui 17.690.947 MEIs (Microempreendedores Individuais) segundo a Receita Federal. O dado é do último sábado (17).
+O Ministério do Empreendedorismo informou em julho de 2026 que medidas alcançam mais de dezessete milhões de MEIs. Isso sustenta a ordem de grandeza, mas não reproduz uma extração cadastral na data exata que certifique 17,5 milhões de registros ativos.
 
-- [Aos Fatos](https://www.aosfatos.org/noticias/checamos-lula-flavio-bolsonaro-debate-band/#0501fade-389a-4bb8-ae85-a133aaa709d9)
+- [Ministério do Empreendedorismo](https://www.gov.br/memp/pt-br/assuntos/noticias/governo-do-brasil-lanca-medidas-para-mais-de-17-milhoes-de-meis)
 
-Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.
+Pesquisa na web e revisão documental em 2026-11-01, com referência ao debate de 2026-10-18. Locutor atribuído pelo contexto textual, sem conferência acústica. A citação mantém a legenda fornecida. As classificações importadas permanecem como histórico e não determinam esta conclusão.
 
-## import-279a9ca4388025d99edf · Fato · blocos 286–288
+## import-279a9ca4388025d99edf · Inconclusivo · blocos 286–288
 
-Locutor conforme fonte: Lula.
+Locutor pelo contexto textual: Lula.
 
 > que o país, e é importante lembrar que quando eu cheguei na presidência esse país devia 30 bilhões pro FMI, esse
 
-Classificação reaproveitada de g1 · Fato ou Fake. Esta importação não representa uma nova apuração independente. Antes das eleições presidenciais de 2002, ano em que Lula foi eleito presidente pela primeira vez, a gestão de Fernando Henrique Cardoso recorreu ao Fundo Monetário Internacional (FMI) para enfrentar a turbulência financeira em um cenário de crise cambial.
+O Banco Central documenta passivos e pagamentos ao FMI, inclusive quitação antecipada em 2005. Para conferir US$ 30 bilhões na posse é preciso saldo, moeda de conversão e data de referência; pagamentos de um ano não confirmam automaticamente o estoque alegado.
 
-- [g1 · Fato ou Fake](https://g1.globo.com/fato-ou-fake/eleicoes/noticia/2026/10/19/veja-o-que-e-fato-ou-fake-nas-falas-de-flavio-bolsonaro-e-lula-no-debate-da-band-no-2o-turno-das-eleicoes-2026.ghtml#chunk-9ss19)
+- [Banco Central do Brasil](https://www.bcb.gov.br/htms/reladmbc2005/RelatorioAdmBC2005.pdf)
 
-Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.
+Pesquisa na web e revisão documental em 2026-11-01, com referência ao debate de 2026-10-18. Locutor atribuído pelo contexto textual, sem conferência acústica. A citação mantém a legenda fornecida. As classificações importadas permanecem como histórico e não determinam esta conclusão.
 
-## import-fde2219e41c2d0b47ba2 · Inconclusivo · blocos 291–292
+## import-fde2219e41c2d0b47ba2 · Impreciso ou fora de contexto · blocos 291–292
 
-Locutor conforme fonte: Lula.
+Locutor pelo contexto textual: Lula.
 
 > tinha reserva. Nós pagamos o FMI, nós fizemos 270 bilhões de reserva que até
 
-As fontes editoriais reunidas divergem na classificação. A divergência foi preservada; não foi escolhido um vencedor por maioria. As reservas internacionais do Brasil, em 31 de dezembro de 2010, último dia de gestão do segundo governo Lula, chegaram a US$ 288,575 bilhões. O valor é 20,7% superior aos US$ 239,054 bilhões registrados no final de dezembro de 2009. Em relação ao início do governo Lula, em 2003, o aumento foi de 665%, uma vez que as reservas estavam em US$ 37,7 bilhões.
+O pagamento antecipado ao FMI ocorreu em 2005; as reservas fecharam 2010 em US$ 288,6 bilhões, segundo o Banco Central. US$ 270 bilhões não é o saldo de encerramento nem todo o acréscimo no mandato: trata-se de grandezas e datas diferentes.
 
-- [Lupa](https://www.agencialupa.org/checagem/2026/10/18/ao-vivo-checagem-do-debate-entre-lula-e-flavio-bolsonaro-na-band/)
-- [Aos Fatos](https://www.aosfatos.org/noticias/checamos-lula-flavio-bolsonaro-debate-band/#ccdea9df-d906-4fe3-8556-354dac739e2f)
+- [Banco Central do Brasil](https://www.bcb.gov.br/htms/reladmbc2005/RelatorioAdmBC2005.pdf)
+- [Banco Central do Brasil](https://www.bcb.gov.br/publicacoes/atascopom/19012011)
 
-Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.
+Pesquisa na web e revisão documental em 2026-11-01, com referência ao debate de 2026-10-18. Locutor atribuído pelo contexto textual, sem conferência acústica. A citação mantém a legenda fornecida. As classificações importadas permanecem como histórico e não determinam esta conclusão.
 
 ## import-b6cdbbb9e3b597ab0c3b · Fato · blocos 295–295
 
@@ -2986,17 +2824,18 @@ Classificação reaproveitada de Aos Fatos. Esta importação não representa um
 
 Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.
 
-## import-f4ec250cc5582e6bd169 · Impreciso ou fora de contexto · blocos 325–329
+## import-f4ec250cc5582e6bd169 · Inconclusivo · blocos 325–329
 
-Locutor conforme fonte: Flávio Bolsonaro.
+Locutor pelo contexto textual: Flávio Bolsonaro.
 
 > brasileiras que escolheram a mudança. O simples fato de Flávio Bolsonaro virar do primeiro pro o segundo turno. Na frente, a taxa de juro futuro já caiu 2%. Com essa dívida que o atual governo
 
-Classificação reaproveitada de Aos Fatos. Esta importação não representa uma nova apuração independente. De fato, as taxas de juros futuros registraram forte queda após Flávio terminar o primeiro turno à frente de Lula — a maior queda desde março de 2020, mês de início da pandemia de Covid-19. Apesar disso, o candidato generaliza um movimento que varia conforme o vencimento dos contratos e confunde a queda em pontos percentuais com o percentual de queda, que são valores diferentes. A queda está relacionada, entre outros fatores, à expectativa do mercado de que um eventual governo Flávio promova um ajuste nas contas públicas. O candidato prometeu cortar R$ 200 bilhões em gastos federais já no primeiro ano de mandato, promessa que reduz a…
+Uma queda nos contratos futuros precisa de vencimento, cotação inicial e final e distinguir porcentagem de ponto percentual. A pesquisa não encontrou série identificada que reproduza os 2% e isole a eleição como causa. Juros futuros não são a própria Selic.
 
-- [Aos Fatos](https://www.aosfatos.org/noticias/checamos-lula-flavio-bolsonaro-debate-band/#a14369fc-4eaf-49a6-8982-8f85249cbc19)
+- [Banco Central do Brasil](https://www.bcb.gov.br/controleinflacao/comunicadoscopom/21261)
+- [Banco Central do Brasil](https://www.bcb.gov.br/publicacoes/focus/02102026)
 
-Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.
+Pesquisa na web e revisão documental em 2026-11-01, com referência ao debate de 2026-10-18. Locutor atribuído pelo contexto textual, sem conferência acústica. A citação mantém a legenda fornecida. As classificações importadas permanecem como histórico e não determinam esta conclusão.
 
 ## import-5907c03c5ecc90cef51f · Fato · blocos 329–331
 
@@ -3064,40 +2903,40 @@ Correspondência textual conferida; preservada a legenda original. Locutor atrib
 
 ## import-968cab054237b042f081 · Papo · blocos 481–482
 
-Locutor conforme fonte: Flávio Bolsonaro.
+Locutor pelo contexto textual: Flávio Bolsonaro.
 
 > investigado, mas a Polícia Federal até agora não foi atrás do seu filho. Por
 
-Classificação reaproveitada de Aos Fatos, g1 · Fato ou Fake. Esta importação não representa uma nova apuração independente. A Polícia Federal já investiga Fábio Luís Lula da Silva, conhecido como Lulinha, em três inquéritos abertos entre julho e agosto de 2026 com autorização do STF (Supremo Tribunal Federal). As apurações investigam suspeitas de tráfico de influência e favorecimento de empresas em negociações com órgãos federais, incluindo possíveis vínculos com Antônio Carlos Camilo Antunes, o “Careca do INSS”. A PF também obteve autorização judicial para quebrar os sigilos bancário, fiscal e telemático de Lulinha, que vive na Espanha desde 2023 e nega irregularidades.
+Em fevereiro de 2026, a PF pediu quebra de sigilos de Lulinha; em agosto houve nova investigação autorizada pelo STF. Portanto, não é correto afirmar que a PF jamais foi atrás dele. Investigar não significa comprovar culpa.
 
-- [Aos Fatos](https://www.aosfatos.org/noticias/checamos-lula-flavio-bolsonaro-debate-band/#0b58bb62-4782-403b-9785-f3987338fdff)
-- [g1 · Fato ou Fake](https://g1.globo.com/fato-ou-fake/eleicoes/noticia/2026/10/19/veja-o-que-e-fato-ou-fake-nas-falas-de-flavio-bolsonaro-e-lula-no-debate-da-band-no-2o-turno-das-eleicoes-2026.ghtml#chunk-3afp4)
+- [Folha de S.Paulo](https://www1.folha.uol.com.br/mercado/2026/02/andre-mendonca-quebra-sigilos-de-lulinha-a-pedido-da-policia-federal.shtml)
+- [Agência Brasil](https://agenciabrasil.ebc.com.br/justica/noticia/2026-08/flavio-dino-autoriza-novo-inquerito-da-pf-para-investigar-lulinha)
 
-Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.
+Pesquisa na web e revisão documental em 2026-11-01, com referência ao debate de 2026-10-18. Locutor atribuído pelo contexto textual, sem conferência acústica. A citação mantém a legenda fornecida. As classificações importadas permanecem como histórico e não determinam esta conclusão.
 
-## import-adc9dc2ba243ec911fbd · Impreciso ou fora de contexto · blocos 533–536
+## import-adc9dc2ba243ec911fbd · Inconclusivo · blocos 533–536
 
-Locutor conforme fonte: Lula.
+Locutor pelo contexto textual: Lula.
 
 > anos de trabalho, nós conseguimos debelar essa quadrilha e prendemos muita gente e já arrecadamos 100 bilhões da quadrilha e já pagamos
 
-Classificação reaproveitada de Aos Fatos. Esta importação não representa uma nova apuração independente. A Polícia Federal e a CGU (Controladoria-Geral da União) de fato desarticularam um esquema de descontos indevidos em aposentadorias e pensões do INSS, com prisões e indiciamentos de investigados, mas Lula confunde o bloqueio judicial de bens com a recuperação efetiva de dinheiro. Segundo o então presidente do INSS, Gilberto Waller, a AGU (Advocacia-Geral da União) conseguiu bloquear cerca de R$ 6,1 bilhões em bens e recursos financeiros ligados aos investigados, mas os ressarcimentos foram financiados com recursos públicos. A recuperação dos valores desviados ainda depende dos processos judiciais.
+A legenda diz R$ 100 bilhões, enquanto o título herdado dizia R$ 6 bilhões. A AGU documenta pedido de bloqueio de R$ 3,79 bilhões, que também não é dinheiro recuperado. Sem áudio e discriminação dos valores, não se confirma a arrecadação alegada.
 
-- [Aos Fatos](https://www.aosfatos.org/noticias/checamos-lula-flavio-bolsonaro-debate-band/#467ef1fa-9070-436d-8ee1-9e6c2e39e34b)
+- [Advocacia-Geral da União](https://www.gov.br/agu/pt-br/comunicacao/noticias/agu-pede-bloqueio-de-r-3-79-bilhoes-de-11-associacoes-suspeitas-de-fraudes-contra-aposentados)
 
-Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.
+Pesquisa na web e revisão documental em 2026-11-01, com referência ao debate de 2026-10-18. Locutor atribuído pelo contexto textual, sem conferência acústica. A citação mantém a legenda fornecida. As classificações importadas permanecem como histórico e não determinam esta conclusão.
 
-## import-0cf36ad7e7dc45b7c6a5 · Fato · blocos 536–537
+## import-0cf36ad7e7dc45b7c6a5 · Inconclusivo · blocos 536–537
 
-Locutor conforme fonte: Lula.
+Locutor pelo contexto textual: Lula.
 
 > quadrilha e já pagamos três bilhões e meio aos aposentados.
 
-Classificação reaproveitada de Aos Fatos. Esta importação não representa uma nova apuração independente. Lula acerta ao afirmar que o governo federal já devolveu mais de R$ 3,5 bilhões a aposentados e pensionistas que sofreram descontos indevidos em seus benefícios do INSS (Instituto Nacional do Seguro Social). Em entrevista ao "Poder360" na última quinta-feira (15), o ministro da Previdência Social, Wolney Queiroz, disse que já foram pagos R$ 3,52 bilhões a mais de cinco milhões de beneficiários e que não havia pagamentos pendentes entre aqueles que solicitaram a devolução e cumpriram os requisitos.
+A Previdência informou R$ 3,2 bilhões ressarcidos até junho de 2026. O dado comprova devoluções, mas não permite confirmar exatamente R$ 3,5 bilhões na data do debate sem balanço posterior comparável. Pedido de ressarcimento e valor pago são diferentes.
 
-- [Aos Fatos](https://www.aosfatos.org/noticias/checamos-lula-flavio-bolsonaro-debate-band/#bc4c8ae0-1e01-4650-ad5c-c72eff8ca0b6)
+- [Ministério da Previdência Social](https://www.gov.br/previdencia/pt-br/noticias/2026/junho/beneficiarios-podem-contestar-descontos-indevidos-ate-este-sabado-20-de-junho)
 
-Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.
+Pesquisa na web e revisão documental em 2026-11-01, com referência ao debate de 2026-10-18. Locutor atribuído pelo contexto textual, sem conferência acústica. A citação mantém a legenda fornecida. As classificações importadas permanecem como histórico e não determinam esta conclusão.
 
 ## import-73bb74951bbd9782dc12 · Impreciso ou fora de contexto · blocos 605–606
 
@@ -3137,16 +2976,15 @@ Correspondência textual conferida; preservada a legenda original. Locutor atrib
 
 ## import-98938abd904437c06fb2 · Inconclusivo · blocos 684–688
 
-Locutor conforme fonte: Flávio Bolsonaro.
+Locutor pelo contexto textual: Flávio Bolsonaro.
 
 > igual o teu não, que você, o áudio do Vocal falou que é teu dinheirinho por fora. 30 milhões pro o Lula por fora, dinheiro ilegal.
 
-As fontes editoriais reunidas divergem na classificação. A divergência foi preservada; não foi escolhido um vencedor por maioria. A revista Veja publicou em 9 de outubro deste ano uma reportagem com supostos relatos de Daniel Vorcaro, dono do banco Master, afirmando que liberou dinheiro para um documentário sobre o presidente Luiz Inácio Lula da Silva (PT) em troca de negócios no governo. De acordo com o texto, o ex-banqueiro revelou ter negociado com o ex-tesoureiro do PT, João Vaccari Neto, o pagamento para conseguir acessar os cofres dos fundos de pensão de servidores federais. Essas conversas teriam ocorrido entre final de 2023 e começo de 2024 — o documentário Lula, de Oliver Stone, foi lançado em 19 de maio de 2024 em Cannes.
+A reportagem confirma circulação de gravação atribuída a Vorcaro, contestada quanto à origem e integridade. Isso documenta a acusação; não comprova pagamento ilícito de R$ 30 milhões nem recebimento por Lula ou seu instituto.
 
-- [Lupa](https://www.agencialupa.org/checagem/2026/10/18/ao-vivo-checagem-do-debate-entre-lula-e-flavio-bolsonaro-na-band/)
-- [g1 · Fato ou Fake](https://g1.globo.com/fato-ou-fake/eleicoes/noticia/2026/10/19/veja-o-que-e-fato-ou-fake-nas-falas-de-flavio-bolsonaro-e-lula-no-debate-da-band-no-2o-turno-das-eleicoes-2026.ghtml#chunk-5764n)
+- [CNN Brasil](https://www.cnnbrasil.com.br/politica/entenda-caso-envolvendo-audio-de-vorcaro-sobre-filme-de-lula/)
 
-Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.
+Pesquisa na web e revisão documental em 2026-11-01, com referência ao debate de 2026-10-18. Locutor atribuído pelo contexto textual, sem conferência acústica. A citação mantém a legenda fornecida. As classificações importadas permanecem como histórico e não determinam esta conclusão.
 
 ## import-f3fcf286806420925fe6 · Impreciso ou fora de contexto · blocos 757–760
 
@@ -3187,108 +3025,101 @@ Correspondência textual conferida; preservada a legenda original. Locutor atrib
 
 ## import-0b3b83f44d2d8518d23b · Impreciso ou fora de contexto · blocos 863–867
 
-Locutor conforme fonte: Lula.
+Locutor pelo contexto textual: Lula.
 
 > comprou uma casa de 10 milhões e pagou à vista uma parte dela com dinheiro do BRB, >> [limpando a garganta] >> que está metido no caso do Banco do
 
-Classificação reaproveitada de Aos Fatos, g1 · Fato ou Fake. Esta importação não representa uma nova apuração independente. Lula se refere a um empréstimo que o senador pegou com o BRB (Banco de Brasília) para comprar uma casa de R$ 6 milhões em Brasília — e não de R$ 10 milhões, como citou. Do total do valor do imóvel, R$ 3,1 milhões foram financiados pelo BRB. A instituição de fato é investigada por fraudes na aquisição de carteiras de crédito do Banco Master, investigação que continua em andamento. O próprio presidente do BRB afirmou que foram abertos ao menos 20 processos para apurar o envolvimento de funcionários no esquema.
+A compra de 2021 foi registrada por cerca de R$ 6 milhões, com financiamento de R$ 3,1 milhões pelo BRB. Esse empréstimo não é pagamento inteiramente à vista, e R$ 10 milhões não é o preço da escritura. Vínculo entre bancos não prova crime na operação particular.
 
-- [Aos Fatos](https://www.aosfatos.org/noticias/checamos-lula-flavio-bolsonaro-debate-band/#0195c0c7-06f2-4a46-a635-9961aaad4d62)
-- [g1 · Fato ou Fake](https://g1.globo.com/fato-ou-fake/eleicoes/noticia/2026/10/19/veja-o-que-e-fato-ou-fake-nas-falas-de-flavio-bolsonaro-e-lula-no-debate-da-band-no-2o-turno-das-eleicoes-2026.ghtml#chunk-6blt1)
+- [Folha de S.Paulo](https://www1.folha.uol.com.br/poder/2021/03/entenda-compra-da-mansao-de-r-6-mi-por-flavio-bolsonaro.shtml)
 
-Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.
+Pesquisa na web e revisão documental em 2026-11-01, com referência ao debate de 2026-10-18. Locutor atribuído pelo contexto textual, sem conferência acústica. A citação mantém a legenda fornecida. As classificações importadas permanecem como histórico e não determinam esta conclusão.
 
-## import-45f4c75c2a73ae75d4e8 · Fato · blocos 929–930
+## import-45f4c75c2a73ae75d4e8 · Impreciso ou fora de contexto · blocos 929–930
 
-Locutor conforme fonte: Lula.
+Locutor pelo contexto textual: Lula.
 
 > Da mesma forma que eu paguei, anistiei 12 bilhões e 70 de dívida dos MEI.
 
-Classificação reaproveitada de Lupa. Esta importação não representa uma nova apuração independente. O Congresso aprovou em 16 de outubro um Projeto de Lei Complementar (PLC nº 186/2026), apresentado pelo Poder Executivo, que, entre outros pontos, atualiza o limite de faturamento do Microempreendedor Individual (MEI) e perdoa dívidas fiscais acumuladas com o governo federal.
+O pacote aprovado remite débitos federais de MEIs conforme critérios, com valores divulgados que variam segundo estágio e cesta de dívidas. A redação do SRT não preserva a cifra com clareza; não se trata de perdão irrestrito de todas as obrigações de todo MEI.
 
-- [Lupa](https://www.agencialupa.org/checagem/2026/10/18/ao-vivo-checagem-do-debate-entre-lula-e-flavio-bolsonaro-na-band/)
+- [Ministério do Empreendedorismo](https://www.gov.br/memp/pt-br/assuntos/noticias/congresso-aprova-pacote-do-mei-com-teto-de-ate-r-140-mil-dois-empregados-e-perdao-de-dividas-federais)
+- [Ministério do Empreendedorismo](https://www.gov.br/memp/pt-br/assuntos/noticias/lula-sanciona-lei-que-amplia-beneficios-para-meis-e-envia-ao-congresso-pec-sobre-tarifa-zero-no-transporte-coletivo)
 
-Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.
+Pesquisa na web e revisão documental em 2026-11-01, com referência ao debate de 2026-10-18. Locutor atribuído pelo contexto textual, sem conferência acústica. A citação mantém a legenda fornecida. As classificações importadas permanecem como histórico e não determinam esta conclusão.
 
-## import-f612f7d405088fbaacc7 · Impreciso ou fora de contexto · blocos 947–949
+## import-f612f7d405088fbaacc7 · Majoritariamente fato · blocos 947–949
 
-Locutor conforme fonte: Flávio Bolsonaro.
+Locutor pelo contexto textual: Flávio Bolsonaro.
 
 > Bolsa Família, você sabe, né? O foi o presidente Bolsonaro que passou para no mínimo 600 reais o Bolsa Família. Você
 
-Classificação reaproveitada de Lupa, g1 · Fato ou Fake. Esta importação não representa uma nova apuração independente. Em agosto de 2021, o ex-presidente Jair Bolsonaro (PL) enviou uma Medida Provisória ao Congresso que criava o Auxílio Brasil, em substituição ao Bolsa Família. O valor mínimo proposto na época, entretanto, foi de R$ 400. O governo só decidiu aumentar o valor do auxílio para R$ 600 em junho de 2022, o que foi considerada uma estratégia para atrair os eleitores mais pobres, tendo em vista a disputa presidencial.
+No governo Bolsonaro, o Auxílio Brasil chegou a R$ 600 em agosto de 2022. O adicional estava previsto até dezembro daquele ano; não era ainda uma garantia permanente no formato posterior do Bolsa Família.
 
-- [Lupa](https://www.agencialupa.org/checagem/2026/10/18/ao-vivo-checagem-do-debate-entre-lula-e-flavio-bolsonaro-na-band/)
-- [g1 · Fato ou Fake](https://g1.globo.com/fato-ou-fake/eleicoes/noticia/2026/10/19/veja-o-que-e-fato-ou-fake-nas-falas-de-flavio-bolsonaro-e-lula-no-debate-da-band-no-2o-turno-das-eleicoes-2026.ghtml#chunk-bjg6c)
+- [Caixa Econômica Federal](https://caixanoticias.caixa.gov.br/Paginas/Not%C3%ADcias/2022/08-AGOSTO/caixa-antecipa-pagamento-do-auxilio-brasil-e-auxilio-gas.aspx)
 
-Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.
+Pesquisa na web e revisão documental em 2026-11-01, com referência ao debate de 2026-10-18. Locutor atribuído pelo contexto textual, sem conferência acústica. A citação mantém a legenda fornecida. As classificações importadas permanecem como histórico e não determinam esta conclusão.
 
 ## import-c929085ebc129cfe85df · Impreciso ou fora de contexto · blocos 954–956
 
-Locutor conforme fonte: Flávio Bolsonaro.
+Locutor pelo contexto textual: Flávio Bolsonaro.
 
 > 100 para outro, era em média 190. O presidente Bolsonaro triplicou esse valor. Então Lula, eu lamento muito que
 
-Classificação reaproveitada de Lupa. Esta importação não representa uma nova apuração independente. Embora o valor médio do Bolsa Família fosse de R$ 187,91 em janeiro de 2019, primeiro mês do governo Jair Bolsonaro, o salto para o patamar de R$ 600 ocorreu devido ao Auxílio Emergencial durante a pandemia e à reestruturação promovida pelo Auxílio Brasil às vésperas do período eleitoral em 2022. Além disso, a proposta orçamentária enviada pelo governo Bolsonaro para o exercício de 2023 previa a fixação do benefício em R$ 400.
+R$ 190 era média do Bolsa Família em determinado período, não valor universal. O Auxílio Brasil passou por etapa de R$ 400 antes dos R$ 600 de agosto de 2022. Comparar extremos oculta essa sequência e a natureza temporária do adicional original.
 
-- [Lupa](https://www.agencialupa.org/checagem/2026/10/18/ao-vivo-checagem-do-debate-entre-lula-e-flavio-bolsonaro-na-band/)
+- [Caixa Econômica Federal](https://caixanoticias.caixa.gov.br/Paginas/Not%C3%ADcias/2022/08-AGOSTO/caixa-antecipa-pagamento-do-auxilio-brasil-e-auxilio-gas.aspx)
 
-Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.
+Pesquisa na web e revisão documental em 2026-11-01, com referência ao debate de 2026-10-18. Locutor atribuído pelo contexto textual, sem conferência acústica. A citação mantém a legenda fornecida. As classificações importadas permanecem como histórico e não determinam esta conclusão.
 
-## import-f06a321e5f6709e6c10c · Fato · blocos 1000–1003
+## import-f06a321e5f6709e6c10c · Majoritariamente fato · blocos 1000–1003
 
-Locutor conforme fonte: Lula.
+Locutor pelo contexto textual: Lula.
 
 > senador da República e foi interferir para que um policial que matou uma criança de 5 anos com uma bala de fuzil não fosse preso. Me explica por que que
 
-Classificação reaproveitada de Aos Fatos, g1 · Fato ou Fake. Esta importação não representa uma nova apuração independente. Flávio Bolsonaro defendeu, como advogado, o policial militar Bruno Dias Delaroli, acusado de assassinar Ana Clara Machado, de 5 anos, com dois tiros de fuzil em uma favela em Niterói (RJ). O crime aconteceu em 2021 e, à época, Delaroli teve a prisão preventiva decretada. Flávio Bolsonaro passou a integrar a defesa do policial em 2024, e assinou um recurso apresentado ao STJ (Superior Tribunal de Justiça) para reverter a decisão do TJ-RJ (Tribunal de Justiça do Estado do Rio de Janeiro) de enviar o caso a júri popular. O recurso foi negado e o caso ainda aguarda julgamento. O policial já havia sido condenado por homicídio doloso em 2014 pela…
+A atuação de Flávio na defesa do policial é identificada em acórdão do STJ e foi reconhecida pela defesa. O cliente era acusado da morte de Ana Clara. Atuar em recurso não equivale a decisão de soltura do senador nem substitui julgamento da culpa.
 
-- [Aos Fatos](https://www.aosfatos.org/noticias/checamos-lula-flavio-bolsonaro-debate-band/#7fc7e320-dece-42c6-b232-047c6d33a04c)
-- [g1 · Fato ou Fake](https://g1.globo.com/fato-ou-fake/eleicoes/noticia/2026/10/19/veja-o-que-e-fato-ou-fake-nas-falas-de-flavio-bolsonaro-e-lula-no-debate-da-band-no-2o-turno-das-eleicoes-2026.ghtml#chunk-96gik)
+- [Folha de S.Paulo](https://www1.folha.uol.com.br/cotidiano/2026/10/flavio-bolsonaro-advogou-para-pm-acusado-de-matar-menina-de-5-anos-no-rio.shtml)
 
-Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.
+Pesquisa na web e revisão documental em 2026-11-01, com referência ao debate de 2026-10-18. Locutor atribuído pelo contexto textual, sem conferência acústica. A citação mantém a legenda fornecida. As classificações importadas permanecem como histórico e não determinam esta conclusão.
 
-## import-9d4b3f8ea9500d86fef6 · Papo · blocos 1005–1007
+## import-9d4b3f8ea9500d86fef6 · Impreciso ou fora de contexto · blocos 1005–1007
 
-Locutor conforme fonte: Flávio Bolsonaro.
+Locutor pelo contexto textual: Flávio Bolsonaro.
 
 > >> Ô Lula, com você a criminalidade explodiu no Brasil.
 
-Classificação reaproveitada de Lupa, Aos Fatos, g1 · Fato ou Fake, Aos Fatos. Esta importação não representa uma nova apuração independente. Os dados do Anuário Brasileiro de Segurança Pública de 2026, publicado pelo Fórum Brasileiro de Segurança Pública, não sustentam a afirmação de que a criminalidade “explodiu” no país.
+O Anuário 2026 não sustenta aumento uniforme de toda criminalidade: homicídios, roubos, furtos e violência contra mulheres têm trajetórias diferentes. A generalização “explodiu” exige indicar crime, taxa, período e base; não se atribui toda variação ao presidente.
 
-- [Lupa](https://www.agencialupa.org/checagem/2026/10/18/ao-vivo-checagem-do-debate-entre-lula-e-flavio-bolsonaro-na-band/)
-- [Aos Fatos](https://www.aosfatos.org/noticias/checamos-lula-flavio-bolsonaro-debate-band/#8d14e036-8f94-4a96-9e00-ef39e9cd6056)
-- [g1 · Fato ou Fake](https://g1.globo.com/fato-ou-fake/eleicoes/noticia/2026/10/19/veja-o-que-e-fato-ou-fake-nas-falas-de-flavio-bolsonaro-e-lula-no-debate-da-band-no-2o-turno-das-eleicoes-2026.ghtml#chunk-2m690)
-- [Aos Fatos](https://www.aosfatos.org/noticias/checamos-lula-flavio-bolsonaro-debate-band/#dfcd83e3-8bdf-40ff-989c-b8927a3ae579)
+- [Fórum Brasileiro de Segurança Pública](https://forumseguranca.org.br/wp-content/uploads/2026/07/anuario-2026.pdf)
 
-Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. 2 registros sobre a mesma afirmação foram reunidos em um único item, sem multiplicar fontes nos gráficos. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.
+Pesquisa na web e revisão documental em 2026-11-01, com referência ao debate de 2026-10-18. Locutor atribuído pelo contexto textual, sem conferência acústica. A citação mantém a legenda fornecida. As classificações importadas permanecem como histórico e não determinam esta conclusão.
 
 ## import-db9bfaf44010e727cdbe · Impreciso ou fora de contexto · blocos 1008–1010
 
-Locutor conforme fonte: Flávio Bolsonaro.
+Locutor pelo contexto textual: Flávio Bolsonaro.
 
 > Inclusive, você pode explicar por que que 73% dos presidiários votaram em você?
 
-Classificação reaproveitada de Lupa, Aos Fatos, g1 · Fato ou Fake, Aos Fatos. Esta importação não representa uma nova apuração independente. O dado citado pelo senador e candidato à presidência engana ao afirmar que 73% dos presidiários votaram em Lula. A legislação brasileira garante o voto ao preso provisório, que ainda não foi condenado em definitivo, e ao adolescente com 16 anos ou mais. Os encarcerados que já tiveram a condenação criminal transitada em julgado perdem seus direitos políticos, inclusive ao voto.
+O percentual deriva de votos válidos em seções de unidades prisionais e socioeducativas, que também podem receber servidores. Não representa toda população presa; condenados definitivamente têm direitos políticos suspensos. O arredondamento não resolve a troca do universo medido.
 
-- [Lupa](https://www.agencialupa.org/checagem/2026/10/18/ao-vivo-checagem-do-debate-entre-lula-e-flavio-bolsonaro-na-band/)
-- [Aos Fatos](https://www.aosfatos.org/noticias/checamos-lula-flavio-bolsonaro-debate-band/#a2818be4-1a62-4905-9ac7-f87c6236bf0e)
-- [g1 · Fato ou Fake](https://g1.globo.com/fato-ou-fake/eleicoes/noticia/2026/10/19/veja-o-que-e-fato-ou-fake-nas-falas-de-flavio-bolsonaro-e-lula-no-debate-da-band-no-2o-turno-das-eleicoes-2026.ghtml#chunk-1h2rk)
-- [Aos Fatos](https://www.aosfatos.org/noticias/checamos-lula-flavio-bolsonaro-debate-band/#fc445639-14cf-4065-90e5-2f8fb1e99e25)
+- [Folha de S.Paulo](https://www1.folha.uol.com.br/poder/2026/10/preso-pode-votar-saiba-o-que-diz-a-lei-e-quais-sao-as-excecoes.shtml)
+- [Presidência da República](https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm)
 
-Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. 2 registros sobre a mesma afirmação foram reunidos em um único item, sem multiplicar fontes nos gráficos. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.
+Pesquisa na web e revisão documental em 2026-11-01, com referência ao debate de 2026-10-18. Locutor atribuído pelo contexto textual, sem conferência acústica. A citação mantém a legenda fornecida. As classificações importadas permanecem como histórico e não determinam esta conclusão.
 
 ## import-0de3f8552c16c774c54d · Papo · blocos 1051–1055
 
-Locutor conforme fonte: Flávio Bolsonaro.
+Locutor pelo contexto textual: Flávio Bolsonaro.
 
 > foi condenado em segunda instância, você foi condenado no STJ, você foi condenado no STF, você foi condenado em todas as instâncias, Lula, e foi descondenado pelos seus amigos. Você quer falar de
 
-Classificação reaproveitada de Lupa. Esta importação não representa uma nova apuração independente. Lula recebeu duas condenações na Lava Jato: no caso do sítio de Atibaia e do triplex do Guarujá. Nenhuma delas, porém, foi confirmada pelo Supremo Tribunal Federal (STF). Ambas foram posteriormente anuladas pela Corte.
+Lula teve condenações em primeira e segunda instâncias, com recursos no STJ; o STF não o condenou nesses processos e anulou as decisões da vara incompetente. Anulação processual não é absolvição de mérito, mas tampouco permite afirmar condenação em todas as instâncias.
 
-- [Lupa](https://www.agencialupa.org/checagem/2026/10/18/ao-vivo-checagem-do-debate-entre-lula-e-flavio-bolsonaro-na-band/)
+- [Supremo Tribunal Federal](https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=464261)
 
-Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.
+Pesquisa na web e revisão documental em 2026-11-01, com referência ao debate de 2026-10-18. Locutor atribuído pelo contexto textual, sem conferência acústica. A citação mantém a legenda fornecida. As classificações importadas permanecem como histórico e não determinam esta conclusão.
 
 ## import-b22e967da7ca52c6239c · Papo · blocos 1088–1088
 
@@ -3303,18 +3134,17 @@ Classificação reaproveitada de Aos Fatos, g1 · Fato ou Fake. Esta importaçã
 
 Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.
 
-## import-8ec622c7f1e7f96f9f98 · Inconclusivo · blocos 1102–1105
+## import-8ec622c7f1e7f96f9f98 · Impreciso ou fora de contexto · blocos 1102–1105
 
-Locutor conforme fonte: Lula.
+Locutor pelo contexto textual: Lula.
 
 > que você deu emprego para para para para a irmã e para a mulher do cara que é o escritório do crime que mandou matar Marielle.
 
-As fontes editoriais reunidas divergem na classificação. A divergência foi preservada; não foi escolhido um vencedor por maioria. Uma reportagem de O Globo, publicada em janeiro de 2019, mostrou que o senador Flávio Bolsonaro empregou até novembro de 2018 a mãe e a mulher do capitão Adriano Magalhães da Nóbrega, do Escritório do Crime. Também faziam parte da organização criminosa Domingos e Chiquinho Brazão, responsáveis pelo assassinato da ex-vereadora Marielle Franco.
+Foram contratadas a mãe e a mulher de Adriano, não a irmã. A confirmação desses vínculos não prova que ele fosse mandante do assassinato de Marielle nem participação de Flávio no crime. A citação mistura parentesco e acusação criminal não demonstrada.
 
-- [Lupa](https://www.agencialupa.org/checagem/2026/10/18/ao-vivo-checagem-do-debate-entre-lula-e-flavio-bolsonaro-na-band/)
-- [g1 · Fato ou Fake](https://g1.globo.com/fato-ou-fake/eleicoes/noticia/2026/10/19/veja-o-que-e-fato-ou-fake-nas-falas-de-flavio-bolsonaro-e-lula-no-debate-da-band-no-2o-turno-das-eleicoes-2026.ghtml#chunk-fi5b2)
+- [Exame](https://exame.com/brasil/queiroz-confirma-indicacao-de-mae-e-esposa-de-suspeito-de-liderar-milicia/)
 
-Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.
+Pesquisa na web e revisão documental em 2026-11-01, com referência ao debate de 2026-10-18. Locutor atribuído pelo contexto textual, sem conferência acústica. A citação mantém a legenda fornecida. As classificações importadas permanecem como histórico e não determinam esta conclusão.
 
 ## import-beadea6c16a825300bdf · Papo · blocos 1106–1108
 
@@ -3403,30 +3233,29 @@ Classificação reaproveitada de Aos Fatos. Esta importação não representa um
 
 Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.
 
-## import-a4f2fa663e32950e5950 · Inconclusivo · blocos 1267–1268
+## import-a4f2fa663e32950e5950 · Impreciso ou fora de contexto · blocos 1267–1268
 
-Locutor conforme fonte: Flávio Bolsonaro.
+Locutor pelo contexto textual: Flávio Bolsonaro.
 
 > monte de recordes negativos, é recorde de mulher assassinada, recorde de mulher
 
-As fontes editoriais reunidas divergem na classificação. A divergência foi preservada; não foi escolhido um vencedor por maioria. O Anuário Brasileiro de Segurança Pública traz dois dados sobre o tema: feminicídios e homicídios com vítimas mulheres. Os feminicídios são assassinatos motivados pelo gênero — ou seja, mulheres assassinadas por serem mulheres —, enquanto os “homicídios com vítimas mulheres” contabilizam todos os assassinatos com vítimas do gênero feminino, independentemente da motivação. Em 2025, foi registrado o maior número de feminicídios da história: 1.571, o que representa uma taxa de 1,4 por 100 mil habitantes. O levantamento explica que o aumento no número de feminicídios decorre “de uma melhora na qualidade dos registros e do reconhecimento do…
+Feminicídio, homicídio de mulher e total de mulheres assassinadas não são indicadores idênticos. O recorde de feminicídios não demonstra recorde histórico de todas as mortes violentas femininas. A afirmação precisa definir o indicador e o período.
 
-- [Aos Fatos](https://www.aosfatos.org/noticias/checamos-lula-flavio-bolsonaro-debate-band/#f74c8ac8-cdb1-488b-a7a7-442337d66ad6)
-- [g1 · Fato ou Fake](https://g1.globo.com/fato-ou-fake/eleicoes/noticia/2026/10/19/veja-o-que-e-fato-ou-fake-nas-falas-de-flavio-bolsonaro-e-lula-no-debate-da-band-no-2o-turno-das-eleicoes-2026.ghtml#chunk-9f553)
+- [Fórum Brasileiro de Segurança Pública](https://forumseguranca.org.br/wp-content/uploads/2026/07/anuario-2026.pdf)
 
-Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.
+Pesquisa na web e revisão documental em 2026-11-01, com referência ao debate de 2026-10-18. Locutor atribuído pelo contexto textual, sem conferência acústica. A citação mantém a legenda fornecida. As classificações importadas permanecem como histórico e não determinam esta conclusão.
 
-## import-46d0c2b0de5950179244 · Fato · blocos 1268–1269
+## import-46d0c2b0de5950179244 · Majoritariamente fato · blocos 1268–1269
 
-Locutor conforme fonte: Flávio Bolsonaro.
+Locutor pelo contexto textual: Flávio Bolsonaro.
 
 > de mulher assassinada, recorde de mulher espancada, recorde de empresa fechada,
 
-Classificação reaproveitada de Aos Fatos. Esta importação não representa uma nova apuração independente. Em 2025, foi registrado o maior número de lesões corporais dolosas contra mulheres da série histórica: foram 286.270 casos, que correspondem a uma taxa de 261,7 casos por 100 mil habitantes. Os dados são do último Anuário Brasileiro de Segurança Pública.
+O Anuário 2026 documenta crescimento de registros de violência doméstica e lesão contra mulheres. “Espancamento” não é indicador único e pode misturar notificações distintas. A alta de registros também não mede, isoladamente, responsabilidade causal exclusiva do governo federal.
 
-- [Aos Fatos](https://www.aosfatos.org/noticias/checamos-lula-flavio-bolsonaro-debate-band/#c42816f1-5e3b-4a52-bd05-8cc9f47b4a08)
+- [Fórum Brasileiro de Segurança Pública](https://forumseguranca.org.br/wp-content/uploads/2026/07/anuario-2026.pdf)
 
-Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.
+Pesquisa na web e revisão documental em 2026-11-01, com referência ao debate de 2026-10-18. Locutor atribuído pelo contexto textual, sem conferência acústica. A citação mantém a legenda fornecida. As classificações importadas permanecem como histórico e não determinam esta conclusão.
 
 ## import-c509e1261e5e7a02b642 · Papo · blocos 1269–1269
 
@@ -3455,17 +3284,15 @@ Correspondência textual conferida; preservada a legenda original. Locutor atrib
 
 ## import-5c0a2eba3304a144c710 · Papo · blocos 1369–1370
 
-Locutor conforme fonte: Flávio Bolsonaro.
+Locutor pelo contexto textual: Flávio Bolsonaro.
 
 > janelas de 7 bilhões que você gastou com a Janja, eu vou tirar dele da Janja e
 
-Classificação reaproveitada de Lupa, Aos Fatos, g1 · Fato ou Fake. Esta importação não representa uma nova apuração independente. A declaração já foi desmentida pela Lupa em setembro de 2026. Ao contrário do que sugere o candidato, os R$ 7 bilhões não foram gastos apenas por Lula e pela primeira-dama Janja da Silva. O valor corresponde às despesas com viagens de toda a estrutura do governo federal entre 2023 e 2025, incluindo passagens e diárias de servidores e autoridades de diferentes órgãos.
+Os cerca de R$ 7 bilhões correspondem a viagens de toda a estrutura federal no período comparado, não exclusivamente a Lula e Janja. A consulta discriminada por órgão feita pela Lupa mostra a troca de universo. Atribuir a soma à primeira-dama está errado.
 
-- [Lupa](https://www.agencialupa.org/checagem/2026/10/18/ao-vivo-checagem-do-debate-entre-lula-e-flavio-bolsonaro-na-band/)
-- [Aos Fatos](https://www.aosfatos.org/noticias/checamos-lula-flavio-bolsonaro-debate-band/#1ce87ff7-6209-40b3-bbd7-f638264c4b1d)
-- [g1 · Fato ou Fake](https://g1.globo.com/fato-ou-fake/eleicoes/noticia/2026/10/19/veja-o-que-e-fato-ou-fake-nas-falas-de-flavio-bolsonaro-e-lula-no-debate-da-band-no-2o-turno-das-eleicoes-2026.ghtml#chunk-fceth)
+- [Lupa](https://www.agencialupa.org/jornalismo/2026/09/25/e-falso-que-lula-gastou-r-735-bilhoes-em-viagens-com-janja/)
 
-Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.
+Pesquisa na web e revisão documental em 2026-11-01, com referência ao debate de 2026-10-18. Locutor atribuído pelo contexto textual, sem conferência acústica. A citação mantém a legenda fornecida. As classificações importadas permanecem como histórico e não determinam esta conclusão.
 
 ## import-465316fa084898544e16 · Inconclusivo · blocos 1413–1420
 
@@ -3495,15 +3322,15 @@ Correspondência textual conferida; preservada a legenda original. Locutor atrib
 
 ## import-67a404127fa0bb965c0e · Impreciso ou fora de contexto · blocos 1639–1644
 
-Locutor conforme fonte: Flávio Bolsonaro.
+Locutor pelo contexto textual: Flávio Bolsonaro.
 
 > melhorou para você na saúde. Com esse prontuário único único eletrônico, eu vou conectar todas as informações com base no seu CPF, da rede municipal, da rede estadual, da rede federal e também da rede privada e vai ter na palma da
 
-Classificação reaproveitada de Aos Fatos. Esta importação não representa uma nova apuração independente. Flávio promete criar um prontuário eletrônico único para integrar as informações de saúde dos pacientes, mas o Brasil já conta com sistemas que desempenham essa função. Criada em 2020, durante o governo Jair Bolsonaro (PL), a RNDS (Rede Nacional de Dados em Saúde) permite o compartilhamento de registros clínicos entre diferentes estabelecimentos e sistemas de saúde, enquanto o Prontuário Eletrônico do Cidadão é utilizado na atenção primária. As informações disponíveis também podem ser consultadas pela população por meio do Meu SUS Digital. Em agosto de 2026, segundo o Ministério da Saúde, a RNDS já reunia mais de 5 bilhões de registros —…
+É promessa de integrar dados, mas a Rede Nacional de Dados em Saúde já está regulamentada e permite interoperabilidade. Propor ampliar a integração é diferente de criar do zero esse tipo de prontuário; cobertura efetiva nacional não decorre só de existir a norma.
 
-- [Aos Fatos](https://www.aosfatos.org/noticias/checamos-lula-flavio-bolsonaro-debate-band/#119cc342-9528-4876-94da-12af9e102b86)
+- [Ministério da Saúde](https://bvsms.saude.gov.br/bvs/saudelegis/gm/2026/prt10192_06_02_2026.html)
 
-Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.
+Pesquisa na web e revisão documental em 2026-11-01, com referência ao debate de 2026-10-18. Locutor atribuído pelo contexto textual, sem conferência acústica. A citação mantém a legenda fornecida. As classificações importadas permanecem como histórico e não determinam esta conclusão.
 
 ## import-56c314a3d3d52c6d4697 · Inconclusivo · blocos 1811–1814
 
@@ -3519,17 +3346,17 @@ As fontes editoriais reunidas divergem na classificação. A divergência foi pr
 
 Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.
 
-## import-33f292ac5efed05723f6 · Fato · blocos 1841–1845
+## import-33f292ac5efed05723f6 · Impreciso ou fora de contexto · blocos 1841–1845
 
-Locutor conforme fonte: Lula.
+Locutor pelo contexto textual: Lula.
 
 > fazer. Agora, aquele que cometeu crime ou de ele não sai. Aquele que praticou estupro não sai. Aquele que praticou violência contra a mulher não sai.
 
-Classificação reaproveitada de Lupa. Esta importação não representa uma nova apuração independente. Em abril de 2024, durante o governo Lula, foi sancionada a Lei nº 14.843, de 11 de abril de 2024, que alterou a Lei de Execução Penal (Lei nº 7.210/1984, artigo 122, § 2º) e proibiu a saída temporária de presos condenados por crimes hediondos ou praticados com violência ou grave ameaça contra pessoas.
+A legislação restringe saídas temporárias, mas direitos de execução penal dependem da data do delito, regime e aplicação da lei no tempo. Não se pode concluir proibição retroativa e universal para qualquer condenado pelas categorias citadas.
 
-- [Lupa](https://www.agencialupa.org/checagem/2026/10/18/ao-vivo-checagem-do-debate-entre-lula-e-flavio-bolsonaro-na-band/)
+- [Superior Tribunal de Justiça](https://scon.stj.jus.br/SCON/GetInteiroTeorDoAcordao?dt_publicacao=17%2F12%2F2024&num_registro=202403139174)
 
-Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.
+Pesquisa na web e revisão documental em 2026-11-01, com referência ao debate de 2026-10-18. Locutor atribuído pelo contexto textual, sem conferência acústica. A citação mantém a legenda fornecida. As classificações importadas permanecem como histórico e não determinam esta conclusão.
 
 ## import-1bd31635a809c1b17652 · Impreciso ou fora de contexto · blocos 1879–1882
 
@@ -3543,31 +3370,29 @@ Classificação reaproveitada de Lupa. Esta importação não representa uma nov
 
 Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.
 
-## import-b1222542c69d03119a47 · Fato · blocos 1943–1945
+## import-b1222542c69d03119a47 · Inconclusivo · blocos 1943–1945
 
-Locutor conforme fonte: Lula.
+Locutor pelo contexto textual: Lula.
 
 > Nos quatro anos do governo deles, a inflação de alimentos estava 56.17%. Agora, nos meus quatro anos, está 13%.
 
-Classificação reaproveitada de Lupa, Aos Fatos, g1 · Fato ou Fake. Esta importação não representa uma nova apuração independente. De acordo com dados do Índice Nacional de Preços ao Consumidor Amplo (IPCA) do Instituto Brasileiro de Geografia e Estatística (IBGE), os preços dos alimentos subiram 54,2% entre janeiro de 2019 e julho de 2022, durante o governo de Jair Bolsonaro. No governo Lula, a alta foi de 13,6% nos primeiros 43 meses de mandato.
+A comparação requer reproduzir o mesmo subgrupo do IPCA e as mesmas janelas temporais. Alimentação no domicílio e alimentação e bebidas não são equivalentes; 2026 ainda não estava encerrado. A pesquisa não reproduziu 56,17% e 13% em bases idênticas.
 
-- [Lupa](https://www.agencialupa.org/checagem/2026/10/18/ao-vivo-checagem-do-debate-entre-lula-e-flavio-bolsonaro-na-band/)
-- [Aos Fatos](https://www.aosfatos.org/noticias/checamos-lula-flavio-bolsonaro-debate-band/#671fafd4-b6f2-418d-a2a6-1ead725649c2)
-- [g1 · Fato ou Fake](https://g1.globo.com/fato-ou-fake/eleicoes/noticia/2026/10/19/veja-o-que-e-fato-ou-fake-nas-falas-de-flavio-bolsonaro-e-lula-no-debate-da-band-no-2o-turno-das-eleicoes-2026.ghtml#chunk-f6cq3)
+- [IBGE](https://www.ibge.gov.br/estatisticas/economicas/precos-e-custos/9256-indice-nacional-de-precos-ao-consumidor-amplo.html)
 
-Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.
+Pesquisa na web e revisão documental em 2026-11-01, com referência ao debate de 2026-10-18. Locutor atribuído pelo contexto textual, sem conferência acústica. A citação mantém a legenda fornecida. As classificações importadas permanecem como histórico e não determinam esta conclusão.
 
-## import-702af0cfadd2498cc181 · Impreciso ou fora de contexto · blocos 1949–1951
+## import-702af0cfadd2498cc181 · Inconclusivo · blocos 1949–1951
 
-Locutor conforme fonte: Lula.
+Locutor pelo contexto textual: Lula.
 
 > eles, o salário mínimo comprava 1.8 cesta básica. No meu governo, já está com 2.2 cesta básica. Eu quero chegar a
 
-Classificação reaproveitada de Lupa. Esta importação não representa uma nova apuração independente. Uma análise produzida pelo economista Bruno Imaizumi, da consultoria 4intelligence, publicada pelo jornal Folha de S. Paulo, mostra que, em agosto de 2026, um salário mínimo conseguia comprar o equivalente a 1,8 cesta básica. O estudo leva em consideração dados de São Paulo, já que não há um levantamento nacional, segundo a reportagem.
+Cestas do Dieese variam por capital e mês; é necessário definir salário bruto ou líquido, cesta e datas. Sem essa base, 1,8 e 2,2 não representam uma medida nacional única. A valorização do mínimo não certifica esses dois quocientes.
 
-- [Lupa](https://www.agencialupa.org/checagem/2026/10/18/ao-vivo-checagem-do-debate-entre-lula-e-flavio-bolsonaro-na-band/)
+- [Dieese](https://www.dieese.org.br/metodologia/metodologiaCestaBasica2025.pdf)
 
-Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.
+Pesquisa na web e revisão documental em 2026-11-01, com referência ao debate de 2026-10-18. Locutor atribuído pelo contexto textual, sem conferência acústica. A citação mantém a legenda fornecida. As classificações importadas permanecem como histórico e não determinam esta conclusão.
 
 ## import-c324eb019d3c75ee66e6 · Fato · blocos 1953–1956
 
@@ -3593,30 +3418,29 @@ Classificação reaproveitada de Aos Fatos. Esta importação não representa um
 
 Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.
 
-## import-7c9aae14a4d8ffcac109 · Fato · blocos 2079–2085
+## import-7c9aae14a4d8ffcac109 · Majoritariamente fato · blocos 2079–2085
 
-Locutor conforme fonte: Lula.
+Locutor pelo contexto textual: Lula.
 
 > ou seja quando eu cheguei na presidência em 2003 esse país que tinha tido 18 mil médicos do mais médico estava só com 12 mil médicos hoje nós estamos com 27 mil médicos quase 28 mil médicos
 
-Classificação reaproveitada de g1 · Fato ou Fake. Esta importação não representa uma nova apuração independente. A série histórica disponibilizada no site do Ministério da Saúde indica que, após expansão do Mais Médicos, em 2015, o programa chegou a ter 18.240 profissionais.
+O Ministério da Saúde registrou cerca de 27 mil profissionais em junho de 2026 e recuperação do programa após o menor contingente de 2022. O SRT diz 2003, mas o Mais Médicos foi criado em 2013: a data literal está corrompida e não foi tratada como fato.
 
-- [g1 · Fato ou Fake](https://g1.globo.com/fato-ou-fake/eleicoes/noticia/2026/10/19/veja-o-que-e-fato-ou-fake-nas-falas-de-flavio-bolsonaro-e-lula-no-debate-da-band-no-2o-turno-das-eleicoes-2026.ghtml#chunk-12g06)
+- [Ministério da Saúde](https://www.gov.br/saude/pt-br/assuntos/noticias/2026/junho/mais-medicos-completa-13-anos-levando-assistencia-a-67-milhoes-de-brasileiros-e-fortalecendo-o-sus-em-todo-o-pais/)
 
-Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.
+Pesquisa na web e revisão documental em 2026-11-01, com referência ao debate de 2026-10-18. Locutor atribuído pelo contexto textual, sem conferência acústica. A citação mantém a legenda fornecida. As classificações importadas permanecem como histórico e não determinam esta conclusão.
 
-## import-2f0bf355095fda09411a · Impreciso ou fora de contexto · blocos 2384–2385
+## import-2f0bf355095fda09411a · Inconclusivo · blocos 2384–2385
 
-Locutor conforme fonte: Lula.
+Locutor pelo contexto textual: Lula.
 
 > a economia brasileira voltou a crescer o PIB industrial de 3.4%.
 
-Classificação reaproveitada de Lupa, g1 · Fato ou Fake. Esta importação não representa uma nova apuração independente. O PIB da Indústria em 2025 fechou o período com crescimento de 1,4% em comparação com o ano anterior; em 2024 foi 3,3% e em 2023 cerca de 1,6% na mesma escala de comparação.
+A série registra crescimento de 3,4% para o PIB total de 2024, não permite atribuir automaticamente o mesmo número ao PIB industrial. O trecho não fixa ano e pode conter erro de legenda. A conclusão exige identificar a série setorial e o período.
 
-- [Lupa](https://www.agencialupa.org/checagem/2026/10/18/ao-vivo-checagem-do-debate-entre-lula-e-flavio-bolsonaro-na-band/)
-- [g1 · Fato ou Fake](https://g1.globo.com/fato-ou-fake/eleicoes/noticia/2026/10/19/veja-o-que-e-fato-ou-fake-nas-falas-de-flavio-bolsonaro-e-lula-no-debate-da-band-no-2o-turno-das-eleicoes-2026.ghtml#chunk-e3ka)
+- [Ministério da Fazenda](https://www.gov.br/fazenda/pt-br/central-de-conteudo/publicacoes/conjuntura-economica/panorama-macroeconomico/2025/panmacro_slides_julho25.pdf)
 
-Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.
+Pesquisa na web e revisão documental em 2026-11-01, com referência ao debate de 2026-10-18. Locutor atribuído pelo contexto textual, sem conferência acústica. A citação mantém a legenda fornecida. As classificações importadas permanecem como histórico e não determinam esta conclusão.
 
 ## import-83f457a7d64cdb96e116 · Papo · blocos 2478–2481
 
@@ -3644,29 +3468,31 @@ Classificação reaproveitada de Lupa, Aos Fatos, g1 · Fato ou Fake. Esta impor
 
 Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.
 
-## import-8d1053f7d7cd6574c905 · Papo · blocos 2543–2544
+## import-8d1053f7d7cd6574c905 · Impreciso ou fora de contexto · blocos 2543–2544
 
-Locutor conforme fonte: Flávio Bolsonaro.
+Locutor pelo contexto textual: Flávio Bolsonaro.
 
 > terroristas não. Ele foi para lá para defender CV e PCC, pelo amor de Deus.
 
-Classificação reaproveitada de Aos Fatos. Esta importação não representa uma nova apuração independente. Lula de fato se posicionou contra a classificação do PCC (Primeiro Comando da Capital) e do CV (Comando Vermelho) como organizações terroristas pelos Estados Unidos, mas isso não significa que tenha defendido as facções criminosas. Durante encontro com Donald Trump, em maio de 2026, o presidente brasileiro propôs ampliar a cooperação no combate ao crime organizado, sem discutir diretamente a classificação das facções. O governo brasileiro, porém, apresentou à delegação americana argumentos contrários à medida por entender que as organizações visam o lucro financeiro e não terrorista, e que a designação como tal poderia abrir espaço para…
+O governo brasileiro se opôs ao enquadramento de facções como terrorismo pelos EUA por argumentos jurídicos e de soberania. Essa posição não comprova defesa das atividades criminosas do PCC ou do Comando Vermelho. A afirmação converte disputa de instrumento penal em apoio ao crime.
 
-- [Aos Fatos](https://www.aosfatos.org/noticias/checamos-lula-flavio-bolsonaro-debate-band/#6c5c65cf-2c84-4155-8897-999987b6ae24)
+- [El País](https://elpais.com/internacional/2026-05-29/estados-unidos-designa-a-dos-bandas-criminales-de-brasil-como-organizaciones-terroristas.html)
+- [Congresso Nacional](https://www.congressonacional.leg.br/materias/materias-bicamerais/-/ver/pl-5582-2025)
 
-Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.
+Pesquisa na web e revisão documental em 2026-11-01, com referência ao debate de 2026-10-18. Locutor atribuído pelo contexto textual, sem conferência acústica. A citação mantém a legenda fornecida. As classificações importadas permanecem como histórico e não determinam esta conclusão.
 
 ## import-41d3ea42deb876adc62e · Papo · blocos 2745–2750
 
-Locutor conforme fonte: Flávio Bolsonaro.
+Locutor pelo contexto textual: Flávio Bolsonaro.
 
 > em uma criança. Diferente do que faz esse atual governo, que acha que as pessoas que abusam de crianças, por exemplo, os pedófilos, eles são pessoas doentes, não são pessoas criminosas.
 
-Classificação reaproveitada de Aos Fatos. Esta importação não representa uma nova apuração independente. É falso que o governo Lula considera que pessoas que cometem abuso sexual contra crianças sejam apenas doentes, e não criminosas. Em agosto deste ano, o presidente sancionou uma lei que endureceu as penas para crimes de abuso e exploração sexual infantil, inclusive na internet. A legislação aumentou de oito para dez anos a pena máxima para a produção e a comercialização de material de violência sexual contra crianças e adolescentes e ampliou as punições para o aliciamento de menores de 14 anos. A norma complementa o ECA Digital (Estatuto Digital da Criança e do Adolescente), sancionado em 2025, que estabelece medidas para proteger crianças e…
+Abuso sexual de criança continua crime no Código Penal e no ECA; reconhecer transtorno clínico em determinado caso não extingue responsabilidade penal. A PF também realizou operações contra exploração sexual infantil em 2026. Não há norma governamental que transforme abuso em conduta não criminosa.
 
-- [Aos Fatos](https://www.aosfatos.org/noticias/checamos-lula-flavio-bolsonaro-debate-band/#3e49785b-7f5c-4979-8887-f747d6deec3d)
+- [Presidência da República](https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm)
+- [Polícia Federal](https://www.gov.br/pf/pt-br/assuntos/noticias/2026/06/pf-deflagra-operacao-desmascarados-contra-crimes-de-abuso-sexual-infantojuvenil-na-internet)
 
-Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.
+Pesquisa na web e revisão documental em 2026-11-01, com referência ao debate de 2026-10-18. Locutor atribuído pelo contexto textual, sem conferência acústica. A citação mantém a legenda fornecida. As classificações importadas permanecem como histórico e não determinam esta conclusão.
 
 ## import-c17de80af321b84fa6b2 · Papo · blocos 2802–2804
 
@@ -3684,90 +3510,89 @@ Correspondência textual conferida; preservada a legenda original. Locutor atrib
 
 ## import-b07a4395211f3d8e32ea · Papo · blocos 2805–2806
 
-Locutor conforme fonte: Flávio Bolsonaro.
+Locutor pelo contexto textual: Flávio Bolsonaro.
 
 > Estão vendo algum combate a quem revende um celular
 
-Classificação reaproveitada de Lupa. Esta importação não representa uma nova apuração independente. Ao contrário do que sugere Flávio Bolsonaro, o governo Lula adotou medidas para combater a receptação e a revenda ilegal de celulares roubados ou furtados. Em abril de 2026, Lula sancionou a Lei nº 15.397/2026, originada de um projeto parlamentar, que aumentou as punições para crimes de furto, roubo e receptação.
+O Celular Seguro tem ações documentadas de bloqueio, identificação e recuperação. Elas não demonstram eliminação do mercado ilegal, mas contradizem a ideia de inexistência de qualquer combate à circulação de aparelhos subtraídos.
 
-- [Lupa](https://www.agencialupa.org/checagem/2026/10/18/ao-vivo-checagem-do-debate-entre-lula-e-flavio-bolsonaro-na-band/)
+- [Ministério da Justiça e Segurança Pública](https://www.gov.br/mj/pt-br/acesso-a-informacao/acoes-e-programas/celular-seguro/noticias-celular-seguro)
 
-Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.
+Pesquisa na web e revisão documental em 2026-11-01, com referência ao debate de 2026-10-18. Locutor atribuído pelo contexto textual, sem conferência acústica. A citação mantém a legenda fornecida. As classificações importadas permanecem como histórico e não determinam esta conclusão.
 
 ## import-c2d55ee7bb31ef30a2fa · Impreciso ou fora de contexto · blocos 2873–2874
 
-Locutor conforme fonte: Lula.
+Locutor pelo contexto textual: Lula.
 
 > a Lei Geral da Liberdade Econômica, nós criamos o Simples, nós criamos o MEI,
 
-Classificação reaproveitada de Lupa. Esta importação não representa uma nova apuração independente. O primeiro regime tributário chamado Simples (Sistema Simplificado de Pagamento de Impostos e Contribuições das Microempresas e das Empresas de Pequeno Porte) foi criado pela Lei nº 9.317/1996, de 5 de dezembro de 1996, durante o governo de Fernando Henrique Cardoso (FHC). O que o governo Lula criou foi o Simples Nacional, instituído pela Lei Complementar nº 123/2006, de 14 de dezembro de 2006. O novo regime substituiu a legislação anterior e ampliou a unificação de tributos, incluindo impostos estaduais e municipais.
+O Simples Nacional foi instituído pela LC 123/2006 sob Lula; a Lei de Liberdade Econômica é de 2019, sob Bolsonaro. A citação completa reúne medidas de governos diferentes e não deve atribuir todas a uma única administração.
 
-- [Lupa](https://www.agencialupa.org/checagem/2026/10/18/ao-vivo-checagem-do-debate-entre-lula-e-flavio-bolsonaro-na-band/)
+- [Receita Federal](https://www8.receita.fazenda.gov.br/SimplesNacional/Documentos/Pagina.aspx?id=3)
+- [Senado Federal — legislação](https://legis.senado.gov.br/norma/31412289)
 
-Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.
+Pesquisa na web e revisão documental em 2026-11-01, com referência ao debate de 2026-10-18. Locutor atribuído pelo contexto textual, sem conferência acústica. A citação mantém a legenda fornecida. As classificações importadas permanecem como histórico e não determinam esta conclusão.
 
 ## import-859d59e94cfaef22592f · Fato · blocos 2874–2874
 
-Locutor conforme fonte: Lula.
+Locutor pelo contexto textual: Lula.
 
 > criamos o Simples, nós criamos o MEI,
 
-Classificação reaproveitada de Aos Fatos, g1 · Fato ou Fake, g1 · Fato ou Fake. Esta importação não representa uma nova apuração independente. A lei que instituiu a figura do MEI (Microempreendedor Individual) foi proposta pelo deputado Mendes Thame (PV-SP) e aprovada em dezembro de 2008, sendo sancionada pelo então presidente Luiz Inácio Lula da Silva em 19 de dezembro daquele ano. Inicialmente, a legislação permitia que empresários optantes pelo Simples Nacional, com receita bruta anual de até R$ 36 mil, recolhessem tributos em valores fixos mensais e contribuíssem para a Previdência Social. Atualmente, o teto da MEI é de R$ 81 mil e, na última semana, foi aprovado o aumento desse limite. A partir de 1º de janeiro de 2027, o teto de faturamento anual salta para R$ 110 mil (o que…
+A LC 128/2008 criou o regime do microempreendedor individual, com vigência em 2009, durante o segundo governo Lula. A autoria institucional envolve Executivo e Congresso; o marco legal sustenta a cronologia citada.
 
-- [Aos Fatos](https://www.aosfatos.org/noticias/checamos-lula-flavio-bolsonaro-debate-band/#a76581cc-26e1-4c66-84f3-1489ee3e4766)
-- [g1 · Fato ou Fake](https://g1.globo.com/fato-ou-fake/eleicoes/noticia/2026/10/19/veja-o-que-e-fato-ou-fake-nas-falas-de-flavio-bolsonaro-e-lula-no-debate-da-band-no-2o-turno-das-eleicoes-2026.ghtml#chunk-4h1bn)
-- [g1 · Fato ou Fake](https://g1.globo.com/fato-ou-fake/eleicoes/noticia/2026/10/19/veja-o-que-e-fato-ou-fake-nas-falas-de-flavio-bolsonaro-e-lula-no-debate-da-band-no-2o-turno-das-eleicoes-2026.ghtml#chunk-4eduf)
+- [Presidência da República — legislação](https://legislacao.presidencia.gov.br/atos/?ano=2008&ato=75eoXSq5UNRpWT05e&numero=128&tipo=LCP)
 
-Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.
+Pesquisa na web e revisão documental em 2026-11-01, com referência ao debate de 2026-10-18. Locutor atribuído pelo contexto textual, sem conferência acústica. A citação mantém a legenda fornecida. As classificações importadas permanecem como histórico e não determinam esta conclusão.
 
 ## import-1c6bfd335b595b5bf35d · Papo · blocos 2899–2903
 
-Locutor conforme fonte: Lula.
+Locutor pelo contexto textual: Lula.
 
 > fizeram e não fazem. Eles sabem que quando eles governaram o país, ficou efetivamente ficou um déficit de 2.8%.
 
-Classificação reaproveitada de Lupa, g1 · Fato ou Fake. Esta importação não representa uma nova apuração independente. O governo central encerrou 2022 com superávit primário de R$ 54,1 bilhões, como mostram dados do Tesouro Nacional (página 5), equivalente a 0,5% do Produto Interno Bruto (PIB), e não com déficit de 2,8%, como afirmou Lula. O resultado positivo, contudo, foi influenciado pelo adiamento do pagamento de precatórios — dívidas da União reconhecidas definitivamente pela Justiça — durante o governo de Jair Bolsonaro (PL). Em dezembro de 2023, já na gestão Lula, foram pagos R$ 92,4 bilhões em precatórios, o que contribuiu para o déficit registrado naquele ano, de R$ 228,5 bilhões, ou 2,1% do PIB.
+Em 2022, o governo central registrou superávit primário de R$ 59,7 bilhões, não déficit primário de 2,8% do PIB. Resultado nominal inclui juros e é outra medida. Sem fixar conceito e ano, a fala troca indicadores fiscais.
 
-- [Lupa](https://www.agencialupa.org/checagem/2026/10/18/ao-vivo-checagem-do-debate-entre-lula-e-flavio-bolsonaro-na-band/)
-- [g1 · Fato ou Fake](https://g1.globo.com/fato-ou-fake/eleicoes/noticia/2026/10/19/veja-o-que-e-fato-ou-fake-nas-falas-de-flavio-bolsonaro-e-lula-no-debate-da-band-no-2o-turno-das-eleicoes-2026.ghtml#chunk-271f2)
+- [Tesouro Nacional](https://www.gov.br/tesouronacional/pt-br/noticias/governo-federal-apresenta-superavit-primario-de-r-59-7-bilhoes-em-2022/)
 
-Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.
+Pesquisa na web e revisão documental em 2026-11-01, com referência ao debate de 2026-10-18. Locutor atribuído pelo contexto textual, sem conferência acústica. A citação mantém a legenda fornecida. As classificações importadas permanecem como histórico e não determinam esta conclusão.
 
-## import-a07ab7dc2fdf57499ea5 · Fato · blocos 2904–2907
+## import-a07ab7dc2fdf57499ea5 · Majoritariamente fato · blocos 2904–2907
 
-Locutor conforme fonte: Lula.
+Locutor pelo contexto textual: Lula.
 
 > 2.8. Nós não só reduzimos como agora apresentamos um orçamento com superávit de 0.1%. É a primeira vez. E também porque
 
-Classificação reaproveitada de Lupa. Esta importação não representa uma nova apuração independente. De fato, o governo apresentou um orçamento com superávit primário de R$18,6 bilhões — 0,13% do Produto Interno Bruto (PIB) para 2027 (página 24) — considerando todas as receitas e despesas primárias, sem descontos. Mas o governo trabalha (para fins de cumprimento de meta fiscal) com uma estimativa maior, de R$ 83,4 bilhões, o que corresponde a 0,56% do PIB, levando em consideração despesas e o pagamento de precatórios.
+O PLOA 2027 prevê R$ 18,6 bilhões de superávit primário antes dos ajustes para a meta, perto da ordem de 0,1% do PIB. É projeção orçamentária, não resultado já realizado; o indicador ajustado para a meta é diferente.
 
-- [Lupa](https://www.agencialupa.org/checagem/2026/10/18/ao-vivo-checagem-do-debate-entre-lula-e-flavio-bolsonaro-na-band/)
+- [Ministério da Fazenda](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/setembro/governo-federal-apresenta-projeto-de-orcamento-de-2027-com-previsao-de-superavit-primario-de-r-18-6-bilhoes)
 
-Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.
+Pesquisa na web e revisão documental em 2026-11-01, com referência ao debate de 2026-10-18. Locutor atribuído pelo contexto textual, sem conferência acústica. A citação mantém a legenda fornecida. As classificações importadas permanecem como histórico e não determinam esta conclusão.
 
-## import-42dd435dcaf69ca548dc · Impreciso ou fora de contexto · blocos 2907–2907
+## import-42dd435dcaf69ca548dc · Papo · blocos 2907–2907
 
-Locutor conforme fonte: Lula.
+Locutor pelo contexto textual: Lula.
 
 > 0.1%. É a primeira vez. E também porque
 
-Classificação reaproveitada de Lupa. Esta importação não representa uma nova apuração independente. Essa não é a primeira vez que projeções de equilíbrio ou superávit terminam em déficit. Isso ocorre porque as projeções são estimativas de receitas e despesas, que podem mudar ao longo do ano. Assim, mesmo quando o orçamento prevê equilíbrio ou superávit, o resultado efetivo pode ser deficitário. Em 2024, a previsão era de 0% (página 16); entretanto, o país apresentou um déficit primário de R$ 47,6 bilhões em 2024, o equivalente a 0,4% do PIB.
+Já houve orçamentos e resultados primários superavitários, inclusive em 2022. Apresentar projeção positiva em 2026 não é a primeira ocorrência histórica. O fragmento foi interpretado no contexto da frase anterior sobre superávit.
 
-- [Lupa](https://www.agencialupa.org/checagem/2026/10/18/ao-vivo-checagem-do-debate-entre-lula-e-flavio-bolsonaro-na-band/)
+- [Tesouro Nacional](https://www.gov.br/tesouronacional/pt-br/noticias/governo-federal-apresenta-superavit-primario-de-r-59-7-bilhoes-em-2022/)
+- [Ministério da Fazenda](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/setembro/governo-federal-apresenta-projeto-de-orcamento-de-2027-com-previsao-de-superavit-primario-de-r-18-6-bilhoes)
 
-Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.
+Pesquisa na web e revisão documental em 2026-11-01, com referência ao debate de 2026-10-18. Locutor atribuído pelo contexto textual, sem conferência acústica. A citação mantém a legenda fornecida. As classificações importadas permanecem como histórico e não determinam esta conclusão.
 
-## import-f23ad14b80a4350c83eb · Fato · blocos 2908–2910
+## import-f23ad14b80a4350c83eb · Impreciso ou fora de contexto · blocos 2908–2910
 
-Locutor conforme fonte: Lula.
+Locutor pelo contexto textual: Lula.
 
 > eu fui o primeiro presidente, o único presidente que fiz superávit durante todos os 8 anos de governo. Então, é com
 
-Classificação reaproveitada de g1 · Fato ou Fake. Esta importação não representa uma nova apuração independente. O Fato ou Fake consultou a base de dados do Resultado Primário do Governo Central, divulgada pelo Tesouro Nacional em 27 de janeiro de 2023. Ela mostra que, nos oito anos que englobam os dois primeiros mandatos de Lula, os resultados primários foram positivos entre 2003 e 2010.
+Os governos Lula de 2003 a 2010 registraram superávits primários, mas a exclusividade depende de conceito e série: outros presidentes também tiveram períodos integralmente superavitários no mesmo indicador. Superávit primário não significa saldo nominal positivo depois dos juros.
 
-- [g1 · Fato ou Fake](https://g1.globo.com/fato-ou-fake/eleicoes/noticia/2026/10/19/veja-o-que-e-fato-ou-fake-nas-falas-de-flavio-bolsonaro-e-lula-no-debate-da-band-no-2o-turno-das-eleicoes-2026.ghtml#chunk-blfkj)
+- [Banco Central do Brasil](https://www.bcb.gov.br/htms/infecon/seriehistdivliq-p.asp?frame=1)
 
-Correspondência textual conferida; preservada a legenda original. Locutor atribuído pela checagem citada, sem reconhecimento acústico. A citação reproduz o SRT fornecido, inclusive possíveis erros. Consulte os veículos para o texto completo e as fontes primárias; resumos de origem não substituem os documentos.
+Pesquisa na web e revisão documental em 2026-11-01, com referência ao debate de 2026-10-18. Locutor atribuído pelo contexto textual, sem conferência acústica. A citação mantém a legenda fornecida. As classificações importadas permanecem como histórico e não determinam esta conclusão.
 
 ## import-ef0a6b08a794dbff9937 · Impreciso ou fora de contexto · blocos 3084–3085
 
@@ -3783,9 +3608,9 @@ Correspondência textual conferida; preservada a legenda original. Locutor atrib
 
 ## Limitações
 
-- Os juízos pertencem aos veículos citados; não houve nova apuração independente de todas as fontes primárias.
+- 42 afirmações receberam nova pesquisa na web e revisão documental em 2026-11-01, incluindo todas as pendências de ausência de checagem específica. As demais preservam a conclusão editorial atribuída ao veículo, identificada em cada item.
 - A transcrição fornecida é automática e foi mantida integralmente, sem revisão integral do áudio. Números, nomes, negações e identificação de voz podem conter erros.
 - O acervo de origem já agrupa fontes. Não use maioria de veículos como prova factual. Divergências editoriais foram mantidas inconclusivas.
-- Uma checagem automatizada isolada e uma página inicial sem permalink não sustentam conclusão própria; aparecem como contexto com classificação inconclusiva.
-- As contagens se referem às afirmações importadas e com autoria indicada pela fonte. Não representam a proporção de todas as falas do debate nem intenção de mentir.
-- Evento no acervo de origem: 2026-10-18. O título do vídeo pode indicar a data de retransmissão em outro fuso.
+- Classificações automatizadas e links genéricos de origem são apenas histórico. As novas conclusões usam as fontes específicas indicadas em cada item, sem votação entre rótulos de veículos.
+- As contagens se referem ao recorte de afirmações alinhadas. Locutores dos itens revistos foram avaliados pelo contexto textual, sem reconhecimento de voz. Não representam a proporção de todas as falas nem intenção de mentir.
+- Referência histórica: 2026-10-18. Evento no acervo de origem: 2026-10-18. O título do vídeo pode indicar a data de retransmissão em outro fuso.

@@ -1,0 +1,760 @@
+{
+  "videoId": "B3wbe4ctywE",
+  "participants": [
+    {
+      "id": "michelle",
+      "name": "Michelle Soares",
+      "aliases": [
+        "Michelle",
+        "Michele"
+      ],
+      "role": "guest",
+      "source": "video-title"
+    },
+    {
+      "id": "ben",
+      "name": "Ben Mendes",
+      "aliases": [
+        "Ben",
+        "Benone"
+      ],
+      "role": "guest",
+      "source": "video-title"
+    }
+  ],
+  "limitations": [
+    "A referência é 28/11/2025. Regras posteriores não foram aplicadas retroativamente. Informações clínicas são avaliadas documentalmente e não constituem diagnóstico ou orientação individual de tratamento."
+  ],
+  "coverageNotes": "Identidade pessoal, juízos morais e propostas políticas não recebem voto factual. Bloqueio puberal, hormonização cruzada, cirurgia e acompanhamento psicossocial são intervenções distintas, com critérios e níveis de evidência próprios.",
+  "claims": [
+    {
+      "cueStart": 103,
+      "cueEnd": 168,
+      "speaker": "Ben Mendes",
+      "title": "Uso de recursos públicos por deputada e trajetória profissional de Ben",
+      "verdict": "Inconclusivo",
+      "explanation": "A acusação não identifica de forma suficiente despesas, documentos ou procedimento de controle. A apresentação autobiográfica também não foi confrontada com todos os registros. Não se conclui irregularidade de uma pessoa por insinuação.",
+      "sources": []
+    },
+    {
+      "cueStart": 181,
+      "cueEnd": 244,
+      "speaker": "Michelle Soares",
+      "title": "Apresentação e história pessoal de Michelle",
+      "verdict": "Inconclusivo",
+      "explanation": "O relato autobiográfico é preservado, mas não foi auditado por registros pessoais. A checagem não decide a identidade da participante.",
+      "sources": []
+    },
+    {
+      "cueStart": 257,
+      "cueEnd": 274,
+      "speaker": "Michelle Soares",
+      "title": "Decisão britânica teria sido determinada por influência política de J. K. Rowling",
+      "verdict": "Inconclusivo",
+      "explanation": "Opinião sobre o caráter político da decisão não demonstra influência causal sobre os julgadores. O financiamento de uma litigante, se documentado, ainda exigiria evidência adicional para comprovar determinação do resultado.",
+      "sources": [
+        "nov-uksc"
+      ]
+    },
+    {
+      "cueStart": 287,
+      "cueEnd": 294,
+      "speaker": "Michelle Soares",
+      "title": "Torá e Talmude reconheceriam seis ou sete gêneros",
+      "verdict": "Inconclusivo",
+      "explanation": "A fala alterna Torá e Talmude e não identifica passagens. Categorias rabínicas de sexo e condição corporal não podem ser equiparadas automaticamente a identidades de gênero contemporâneas sem análise textual e histórica.",
+      "sources": []
+    },
+    {
+      "cueStart": 295,
+      "cueEnd": 303,
+      "speaker": "Michelle Soares",
+      "title": "Faafafine, muxes, hijras e kathoey demonstram diversidade cultural de gênero",
+      "verdict": "Inconclusivo",
+      "explanation": "A existência de categorias locais não resolve a tradução de todas como terceiro gênero nem as datas de sua origem. Não foram examinadas fontes etnográficas e documentos específicos para cada sociedade.",
+      "sources": []
+    },
+    {
+      "cueStart": 306,
+      "cueEnd": 314,
+      "speaker": "Michelle Soares",
+      "title": "O gene SRY foi identificado em 1990",
+      "verdict": "Verdadeiro",
+      "explanation": "Sinclair e colaboradores publicaram a identificação do SRY na Nature em julho de 1990. A descoberta molecular não marca o início do conhecimento sobre reprodução ou diferenciação sexual.",
+      "sources": [
+        "nov-sry"
+      ]
+    },
+    {
+      "cueStart": 304,
+      "cueEnd": 318,
+      "speaker": "Michelle Soares",
+      "title": "Sexo biológico só passou a ser compreendido há menos de duzentos anos e não se relaciona ao gênero",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "A OMS diferencia sexo, gênero e identidade e descreve interações entre fatores biológicos e sociais. A descoberta de um gene em 1990 não estabelece início recente de todo o conhecimento sobre sexo, nem ausência absoluta de relação entre dimensões.",
+      "sources": [
+        "extra-fem-genero",
+        "nov-sry"
+      ]
+    },
+    {
+      "cueStart": 362,
+      "cueEnd": 449,
+      "speaker": "Ben Mendes",
+      "title": "Suprema Corte britânica interpretou sexo, homem e mulher no Equality Act como sexo biológico",
+      "verdict": "Verdadeiro",
+      "explanation": "Foi a conclusão unânime de For Women Scotland, em abril de 2025, para a interpretação do Equality Act 2010. A Corte também afirmou a continuidade de proteções às pessoas trans. É uma conclusão jurídica nesse estatuto, não definição científica universal de identidade.",
+      "sources": [
+        "nov-uksc"
+      ]
+    },
+    {
+      "cueStart": 460,
+      "cueEnd": 505,
+      "speaker": "Michelle Soares",
+      "title": "A decisão britânica não forneceria uma definição biológica que abarque todas as variações",
+      "verdict": "opinion",
+      "explanation": "A participante formula uma crítica conceitual ao critério legal. Essa avaliação não muda o dispositivo do julgamento e não é medida como fato verdadeiro ou falso.",
+      "sources": []
+    },
+    {
+      "cueStart": 518,
+      "cueEnd": 530,
+      "speaker": "Ben Mendes",
+      "title": "Variações intersexo existem",
+      "verdict": "Verdadeiro",
+      "explanation": "Diferenças de desenvolvimento sexual são reconhecidas na literatura clínica. Elas podem envolver cromossomos, gônadas, hormônios, receptores e anatomia; não há uma única alteração que explique todas.",
+      "sources": [
+        "pav-dsd-guidance"
+      ]
+    },
+    {
+      "cueStart": 536,
+      "cueEnd": 616,
+      "speaker": "Michelle Soares",
+      "title": "A motivação da decisão britânica seria ideológica por ignorar a ciência",
+      "verdict": "opinion",
+      "explanation": "É interpretação crítica sobre fundamentos e objetivos do julgamento. Divergência com um critério jurídico não prova motivação pessoal dos magistrados.",
+      "sources": []
+    },
+    {
+      "cueStart": 648,
+      "cueEnd": 671,
+      "speaker": "Michelle Soares",
+      "title": "Transfobia envolve discriminação por identidade de gênero",
+      "verdict": "Majoritariamente verdadeiro",
+      "explanation": "A formulação é compatível com o núcleo discriminatório tratado na ADO 26. Para configurar crime concreto, é necessário examinar conduta, dolo e enquadramento na Lei do Racismo; nem toda divergência abstrata é automaticamente um delito.",
+      "sources": [
+        "nov-ado26"
+      ]
+    },
+    {
+      "cueStart": 678,
+      "cueEnd": 696,
+      "speaker": "Michelle Soares",
+      "title": "Há mudança de sexo, ginandromorfismo e comportamento homossexual em outras espécies",
+      "verdict": "Inconclusivo",
+      "explanation": "A fala reúne fenômenos biológicos diferentes e espécies nem sempre preservadas corretamente na legenda. Não se verificou cada exemplo com estudo identificado; a extrapolação para identidade humana também exige argumento próprio.",
+      "sources": []
+    },
+    {
+      "cueStart": 714,
+      "cueEnd": 736,
+      "speaker": "Michelle Soares",
+      "title": "Uma pessoa XY pode ter desenvolvimento feminino, e uma XX pode desenvolver características masculinas",
+      "verdict": "Majoritariamente verdadeiro",
+      "explanation": "Diferenças de desenvolvimento sexual incluem situações em que cariótipo e características anatômicas não seguem o padrão mais comum. SRY, outros genes e resposta hormonal participam do processo; isso não garante puberdade espontânea típica em todo caso XY.",
+      "sources": [
+        "nov-sry",
+        "nov-ais",
+        "pav-dsd-guidance"
+      ]
+    },
+    {
+      "cueStart": 763,
+      "cueEnd": 768,
+      "speaker": "Ben Mendes",
+      "title": "Hiperplasia adrenal, insensibilidade androgênica, Turner e Klinefelter são todas alterações cromossômicas",
+      "verdict": "Falso",
+      "explanation": "A insensibilidade aos andrógenos pode decorrer de variante no gene AR em pessoas 46,XY, sem alteração do número de cromossomos. Variantes de genes e alterações do cariótipo não são sinônimos. A lista não pode ser toda classificada como mudança cromossômica.",
+      "sources": [
+        "nov-ais"
+      ]
+    },
+    {
+      "cueStart": 774,
+      "cueEnd": 803,
+      "speaker": "Ben Mendes",
+      "title": "STF equiparou transfobia a racismo sem definir qualquer conduta punível",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "A ADO 26 enquadrou condutas homofóbicas e transfóbicas nos tipos da Lei 7.716/1989 até legislação específica. Pode-se discutir o fundamento constitucional, mas não é correto dizer que a decisão deixou de indicar tipos penais aplicáveis.",
+      "sources": [
+        "nov-ado26"
+      ]
+    },
+    {
+      "cueStart": 795,
+      "cueEnd": 800,
+      "speaker": "Ben Mendes",
+      "title": "A ADO 26 foi ajuizada pelo PPS",
+      "verdict": "Verdadeiro",
+      "explanation": "O requerente da ADO 26 foi o Partido Popular Socialista. A qualificação do pedido como manobra é avaliação política, não consequência automática da identidade do autor.",
+      "sources": [
+        "nov-ado26-processo"
+      ]
+    },
+    {
+      "cueStart": 835,
+      "cueEnd": 839,
+      "speaker": "Michelle Soares",
+      "title": "PL de Kim Kataguiri prevê prisão de responsáveis e médicos por auxílio à transição de menores",
+      "verdict": "Majoritariamente verdadeiro",
+      "explanation": "O PL 192/2023 propõe penas para indução e auxílio material e para permitir ou prescrever tratamentos a menores. Era uma proposta, não lei vigente. O texto permite identificar o risco penal defendido pela crítica, sem presumir como tribunais interpretariam cada tipo de apoio.",
+      "sources": [
+        "nov-kim"
+      ],
+      "alsoAt": [
+        {
+          "cueStart": 2291,
+          "cueEnd": 2293
+        }
+      ]
+    },
+    {
+      "cueStart": 845,
+      "cueEnd": 868,
+      "speaker": "Michelle Soares",
+      "title": "ANTRA e grupos jurídicos participaram da discussão da ADO 26",
+      "verdict": "Majoritariamente verdadeiro",
+      "explanation": "O registro processual inclui ANTRA e grupos de advogados entre intervenientes. Isso é diferente de autoria formal, que pertence ao PPS; a participação de cada entidade não transfere a titularidade da ação.",
+      "sources": [
+        "nov-ado26-processo"
+      ]
+    },
+    {
+      "cueStart": 882,
+      "cueEnd": 1005,
+      "speaker": "Ben Mendes",
+      "title": "Só o Congresso deveria criminalizar transfobia e a decisão do STF prejudica o movimento",
+      "verdict": "opinion",
+      "explanation": "É posição jurídica e política sobre separação de poderes e estratégia legislativa. A existência da divergência no julgamento não comprova os efeitos sociais alegados.",
+      "sources": []
+    },
+    {
+      "cueStart": 1033,
+      "cueEnd": 1052,
+      "speaker": "Michelle Soares",
+      "title": "Indenizações de Nikolas Ferreira demonstram três condenações por transfobia",
+      "verdict": "Inconclusivo",
+      "explanation": "As cifras e os processos não foram individualizados com decisões integrais nesta revisão. Mesmo que confirmadas indenizações, condenação civil e condenação criminal são categorias diferentes, como observado na resposta.",
+      "sources": []
+    },
+    {
+      "cueStart": 1062,
+      "cueEnd": 1064,
+      "speaker": "Michelle Soares",
+      "title": "A ADO 26 é anterior ao mandato federal de Erika Hilton",
+      "verdict": "Verdadeiro",
+      "explanation": "A ação entrou no STF em dezembro de 2013 e foi julgada em junho de 2019, antes da legislatura federal iniciada em 2023. A cronologia impede atribuir a ela a omissão original que motivou a ação.",
+      "sources": [
+        "nov-ado26-processo"
+      ]
+    },
+    {
+      "cueStart": 1079,
+      "cueEnd": 1092,
+      "speaker": "Michelle Soares",
+      "title": "Nunca houve votação na Câmara e o casamento homoafetivo depende da resolução do CNJ de 2013",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "A Resolução 175/2013 efetivamente uniformiza o casamento homoafetivo, apoiada em precedentes do STF e STJ. Já a negativa de qualquer votação sobre criminalização ignora que é preciso distinguir projetos e suas tramitações; o conjunto histórico não foi demonstrado.",
+      "sources": [
+        "nov-cnj175"
+      ]
+    },
+    {
+      "cueStart": 1145,
+      "cueEnd": 1160,
+      "speaker": "Ben Mendes",
+      "title": "A esquerda quer submeter crianças a cirurgias e hormônios irreversíveis",
+      "verdict": "Inconclusivo",
+      "explanation": "O campo político e as propostas não são identificados de modo verificável. Crianças pré-púberes, adolescentes e modalidades de intervenção têm critérios diferentes; a generalização não foi demonstrada com texto específico.",
+      "sources": []
+    },
+    {
+      "cueStart": 1184,
+      "cueEnd": 1223,
+      "speaker": "Michelle Soares",
+      "title": "Nenhum setor defende hormonização de crianças e oito em dez pacientes do AMTIGOS não são trans",
+      "verdict": "Inconclusivo",
+      "explanation": "A primeira negativa é universal e não verificável sem universo definido. Para a taxa clínica faltam publicação, período, idades e critério de alta ou diagnóstico; não se presume que oito em dez corresponda a toda a população de crianças com diversidade de gênero.",
+      "sources": []
+    },
+    {
+      "cueStart": 1224,
+      "cueEnd": 1264,
+      "speaker": "Michelle Soares",
+      "title": "Transição pré-puberal é social; bloqueio pode começar no Tanner II",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "A norma de 2019 distinguia pré-púberes sem intervenção hormonal de bloqueio a partir de Tanner II, este exclusivamente em pesquisa aprovada. Em novembro de 2025, a resolução de 2025 estava restabelecida e vedava novas prescrições de bloqueio para incongruência; a fala precisa desse contexto regulatório.",
+      "sources": [
+        "nov-cfm2019",
+        "nov-cfm2427",
+        "nov-stf-cfm"
+      ]
+    },
+    {
+      "cueStart": 1265,
+      "cueEnd": 1274,
+      "speaker": "Michelle Soares",
+      "title": "A norma anterior permitia hormonização cruzada aos dezesseis anos",
+      "verdict": "Verdadeiro",
+      "explanation": "Os arts. 9º e 10 da Resolução 2.265/2019 fixavam dezesseis anos como idade mínima para terapia hormonal cruzada, com avaliação e acompanhamento. A resolução de 2025 elevou a idade para dezoito, preservando situações já em tratamento no art. 10.",
+      "sources": [
+        "nov-cfm2019",
+        "nov-cfm2427"
+      ]
+    },
+    {
+      "cueStart": 1275,
+      "cueEnd": 1288,
+      "speaker": "Michelle Soares",
+      "title": "As mesmas drogas têm doses e objetivos diferentes em bloqueio e castração química",
+      "verdict": "Inconclusivo",
+      "explanation": "É possível compartilhar classes farmacológicas entre indicações, mas a fala não identifica substâncias e esquemas. A dose não foi confrontada com protocolos específicos; isso não demonstra por si segurança ou reversibilidade completa.",
+      "sources": []
+    },
+    {
+      "cueStart": 1302,
+      "cueEnd": 1312,
+      "speaker": "Ben Mendes",
+      "title": "Justiça Federal suspendeu a resolução e Flávio Dino a restabeleceu",
+      "verdict": "Verdadeiro",
+      "explanation": "Em outubro de 2025, Dino suspendeu liminar da Justiça Federal do Acre na Rcl 84.653 e restabeleceu a eficácia da resolução. Era decisão provisória, não julgamento final de toda a controvérsia.",
+      "sources": [
+        "nov-stf-cfm"
+      ]
+    },
+    {
+      "cueStart": 1318,
+      "cueEnd": 1360,
+      "speaker": "Ben Mendes",
+      "title": "A suspensão da resolução liberou cirurgia para crianças de qualquer idade",
+      "verdict": "Falso",
+      "explanation": "A Resolução 2.265/2019 já vedava cirurgias de afirmação antes dos dezoito anos. Questionar ou suspender a norma de 2025 não demonstra autorização irrestrita para cirurgia em crianças; o limite anterior e as exigências assistenciais precisam ser considerados.",
+      "sources": [
+        "nov-cfm2019",
+        "nov-cfm2427",
+        "nov-stf-cfm"
+      ]
+    },
+    {
+      "cueStart": 1368,
+      "cueEnd": 1388,
+      "speaker": "Michelle Soares",
+      "title": "A única mudança foi de dezesseis para dezoito e de dezoito para vinte e um anos",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "As idades mudaram, mas a resolução também vedou novas prescrições de bloqueadores para incongruência e alterou requisitos de avaliação. Cirurgia aos vinte e um refere-se ao potencial esterilizador; outras permanecem com mínimo de dezoito. Reduzir a alteração apenas a duas idades omite esses pontos.",
+      "sources": [
+        "nov-cfm2019",
+        "nov-cfm2427"
+      ]
+    },
+    {
+      "cueStart": 1453,
+      "cueEnd": 1502,
+      "speaker": "Ben Mendes",
+      "title": "NHS proibiu bloqueadores por muitas complicações e arrependimentos",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "O NHS retirou o bloqueio da oferta rotineira por evidência limitada sobre benefícios, riscos e resultados. Isso não equivale a comprovação de alta taxa de arrependimento. Restrição clínica e demonstração quantitativa de dano são conclusões diferentes.",
+      "sources": [
+        "nov-nhs",
+        "pav-bloqueadores"
+      ]
+    },
+    {
+      "cueStart": 1534,
+      "cueEnd": 1554,
+      "speaker": "Michelle Soares",
+      "title": "Referência a pesquisas estrangeiras torna a decisão do CFM não científica",
+      "verdict": "opinion",
+      "explanation": "É crítica metodológica à extrapolação entre sistemas de saúde. Origem estrangeira, por si, não determina a validade de uma pesquisa; sua aplicabilidade depende de população, métodos e contexto.",
+      "sources": []
+    },
+    {
+      "cueStart": 1555,
+      "cueEnd": 1570,
+      "speaker": "Michelle Soares",
+      "title": "SOC8 só recomenda acolhimento e não aborda hormônios para adolescentes",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "O SOC8 possui capítulos distintos para crianças e adolescentes e inclui recomendações sobre intervenções médicas sob critérios de avaliação. A descrição apenas psicossocial pode caracterizar o cuidado pré-puberal, mas não todo o documento.",
+      "sources": [
+        "nov-wpath"
+      ]
+    },
+    {
+      "cueStart": 1579,
+      "cueEnd": 1592,
+      "speaker": "Michelle Soares",
+      "title": "Apoio e transição reduzem ideação suicida de 40% para 4%",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "O estudo consultado relaciona apoio familiar a melhores resultados, mas mede tentativas e marcos retrospectivos, não comprova redução universal de ideação de 40% para 4% causada por transição. São desfechos e denominadores distintos.",
+      "sources": [
+        "nov-jama-support"
+      ]
+    },
+    {
+      "cueStart": 1573,
+      "cueEnd": 1578,
+      "speaker": "Michelle Soares",
+      "title": "Médicos não são pesquisadores",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "Formação médica não torna automaticamente alguém pesquisador, mas há médicos que produzem ciência. A própria participante qualifica posteriormente a afirmação. A profissão de um autor não substitui a avaliação do método.",
+      "sources": [
+        "nov-mchugh"
+      ],
+      "alsoAt": [
+        {
+          "cueStart": 1851,
+          "cueEnd": 1863
+        }
+      ]
+    },
+    {
+      "cueStart": 1638,
+      "cueEnd": 1680,
+      "speaker": "Ben Mendes",
+      "title": "Mulher trans seria uma higienização do termo travesti",
+      "verdict": "opinion",
+      "explanation": "É interpretação sobre linguagem e experiências sociais, apoiada em referência à opinião de outra pessoa. A autodefinição de uma pessoa não estabelece uma identidade obrigatória para todas.",
+      "sources": []
+    },
+    {
+      "cueStart": 1693,
+      "cueEnd": 1815,
+      "speaker": "Michelle Soares",
+      "title": "Travesti, cis, trans e prevalência de no máximo 3%",
+      "verdict": "Inconclusivo",
+      "explanation": "A fala combina definições culturais com uma estimativa de prevalência sem país, idade e pesquisa. Prefixos e identidades não fornecem por si uma estimativa populacional; não foi confirmada uma taxa máxima universal.",
+      "sources": []
+    },
+    {
+      "cueStart": 1823,
+      "cueEnd": 1847,
+      "speaker": "Michelle Soares",
+      "title": "Nazistas destruíram o instituto de Hirschfeld e queimaram sua pesquisa em 1933",
+      "verdict": "Majoritariamente verdadeiro",
+      "explanation": "O instituto foi saqueado em maio de 1933 por estudantes nazistas e membros da SA, e materiais foram queimados. A referência genérica a exército nazista é imprecisa sobre os executores; o núcleo histórico é documentado.",
+      "sources": [
+        "nov-hirschfeld"
+      ]
+    },
+    {
+      "cueStart": 1885,
+      "cueEnd": 1933,
+      "speaker": "Ben Mendes",
+      "title": "Identidade trans é transtorno mental equivalente à anorexia",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "O DSM-5-TR diagnostica disforia associada a sofrimento, não identidade trans em si. A CID-11 moveu incongruência para saúde sexual. A analogia com anorexia não estabelece equivalência diagnóstica ou de tratamento.",
+      "sources": [
+        "nov-apa",
+        "nov-who-icd"
+      ]
+    },
+    {
+      "cueStart": 1936,
+      "cueEnd": 1957,
+      "speaker": "Michelle Soares",
+      "title": "Lugar de fala determina posição social, não proíbe outras pessoas de falar",
+      "verdict": "Inconclusivo",
+      "explanation": "A participante oferece uma interpretação de conceito e livro sem passagem e edição identificadas. Não foi feita auditoria textual da obra para certificar toda a explicação.",
+      "sources": []
+    },
+    {
+      "cueStart": 1958,
+      "cueEnd": 1978,
+      "speaker": "Michelle Soares",
+      "title": "Mortes recentes em Belo Horizonte e violência independente de autodefinição",
+      "verdict": "Inconclusivo",
+      "explanation": "Os casos não são individualizados com nomes, datas e investigação. Não se certificam circunstâncias de mortes a partir de referência genérica a vídeos ou portais.",
+      "sources": []
+    },
+    {
+      "cueStart": 1985,
+      "cueEnd": 2026,
+      "speaker": null,
+      "title": "Disforia e incongruência são a mesma categoria e a disforia desapareceu dos manuais",
+      "verdict": "Falso",
+      "explanation": "As classificações e conceitos são distintos. O DSM-5-TR mantém disforia como diagnóstico relacionado a sofrimento; a CID-11 trata incongruência em saúde sexual. Uma pessoa trans pode não ter disforia.",
+      "sources": [
+        "nov-apa",
+        "nov-who-icd",
+        "nov-cfm2427"
+      ],
+      "alsoAt": [
+        {
+          "cueStart": 3387,
+          "cueEnd": 3405
+        }
+      ]
+    },
+    {
+      "cueStart": 2030,
+      "cueEnd": 2072,
+      "speaker": null,
+      "title": "Acompanhamento, psicoterapia e transição podem integrar o cuidado",
+      "verdict": "Majoritariamente verdadeiro",
+      "explanation": "As referências clínicas incluem apoio psicossocial e, conforme avaliação, objetivos e elegibilidade, intervenções sociais ou médicas. Não há um único percurso obrigatório para toda pessoa trans nem indicação automática de cirurgia.",
+      "sources": [
+        "nov-apa"
+      ]
+    },
+    {
+      "cueStart": 2084,
+      "cueEnd": 2092,
+      "speaker": "Michelle Soares",
+      "title": "Transexualidade deixou de ser doença em 1990 e homossexualidade em 1970",
+      "verdict": "Falso",
+      "explanation": "A OMS retirou homossexualidade da classificação de transtornos em 1990. A mudança referente à incongruência integra a CID-11, divulgada em 2018 e adotada em 2019; a fala troca as cronologias. A mudança da associação psiquiátrica americana sobre homossexualidade ocorreu em 1973, não 1970.",
+      "sources": [
+        "nov-who-icd-history",
+        "nov-apa-history"
+      ]
+    },
+    {
+      "cueStart": 2115,
+      "cueEnd": 2126,
+      "speaker": "Michelle Soares",
+      "title": "Em quase seiscentos jovens apenas dois receberam algum tratamento hormonal",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "O estudo de Perth examinou 548 encaminhamentos encerrados e identificou 29 reidentificações; dois desses casos haviam iniciado tratamento. Ao todo, 196 pacientes iniciaram intervenção médica. O número dois descreve um subgrupo, não todos os que receberam hormônios.",
+      "sources": [
+        "nov-jama-perth"
+      ]
+    },
+    {
+      "cueStart": 2127,
+      "cueEnd": 2135,
+      "speaker": "Michelle Soares",
+      "title": "Pesquisa de 28 mil pessoas prova 99,6% de sucesso e 0,4% de erro diagnóstico",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "O inquérito de 27.715 adultos foi amostra não probabilística de pessoas que ainda se identificavam como trans ou de gênero diverso. Razões de destransição e persistência de identidade não medem acurácia diagnóstica nem taxa universal de sucesso. Pessoas que deixaram essa identidade não estão representadas da mesma maneira.",
+      "sources": [
+        "nov-usts"
+      ]
+    },
+    {
+      "cueStart": 2182,
+      "cueEnd": 2207,
+      "speaker": "Ben Mendes",
+      "title": "Tedros retirou a transexualidade dos transtornos por canetada ideológica em 2018",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "A CID-11 foi resultado de processo técnico e foi adotada pelos Estados-membros em 2019, com vigência internacional em 2022. A filiação política atribuída ao diretor não comprova a motivação alegada nem torna a decisão unilateral.",
+      "sources": [
+        "nov-who-adocao",
+        "nov-who-icd"
+      ]
+    },
+    {
+      "cueStart": 2214,
+      "cueEnd": 2245,
+      "speaker": "Michelle Soares",
+      "title": "A publicação em 2019 apenas registrou mudança já consolidada em 1990",
+      "verdict": "Falso",
+      "explanation": "A OMS distingue expressamente a retirada da homossexualidade em 1990 da reclassificação da incongruência na CID-11. Não há base nessa cronologia para afirmar que a classificação de transexualidade já havia mudado em 1990.",
+      "sources": [
+        "nov-who-icd-history"
+      ]
+    },
+    {
+      "cueStart": 2294,
+      "cueEnd": 2298,
+      "speaker": "Michelle Soares",
+      "title": "Comissão aprovou proibição do casamento LGBT por doze a cinco",
+      "verdict": "Inconclusivo",
+      "explanation": "A afirmação exige identificar proposição, comissão e data; a posterior tramitação também não pode ser presumida como revogação do direito vigente. A Resolução 175 continua sendo a referência citada para casamento.",
+      "sources": [
+        "nov-cnj175"
+      ]
+    },
+    {
+      "cueStart": 2355,
+      "cueEnd": 2399,
+      "speaker": "Ben Mendes",
+      "title": "PL 192 criminaliza auxílio material, mas deixa claramente livre todo apoio psicológico",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "O projeto menciona auxílio material e também induzir, influenciar ou instigar. Não explicita uma salvaguarda geral para toda modalidade de apoio psicológico. O alcance penal concreto dependeria da redação aprovada e de interpretação; a leitura categórica vai além do texto.",
+      "sources": [
+        "nov-kim"
+      ]
+    },
+    {
+      "cueStart": 2430,
+      "cueEnd": 2482,
+      "speaker": "Michelle Soares",
+      "title": "O projeto pode alcançar roupas e outras formas de apoio social",
+      "verdict": "Inconclusivo",
+      "explanation": "O texto não define exaustivamente auxílio material. A possibilidade apontada é uma interpretação de alcance e risco, não resultado judicial já estabelecido; era projeto sem vigência.",
+      "sources": [
+        "nov-kim"
+      ]
+    },
+    {
+      "cueStart": 2504,
+      "cueEnd": 2580,
+      "speaker": "Ben Mendes",
+      "title": "Paul McHugh era chefe de psiquiatria da Johns Hopkins em 2014",
+      "verdict": "Falso",
+      "explanation": "A própria Johns Hopkins informa que McHugh dirigiu a área e foi psiquiatra-chefe de 1975 a 2001. Seu artigo de opinião posterior não representa, pelo cargo alegado, posição institucional contemporânea nem estudo clínico com método e amostra.",
+      "sources": [
+        "nov-mchugh"
+      ]
+    },
+    {
+      "cueStart": 2584,
+      "cueEnd": 2647,
+      "speaker": "Michelle Soares",
+      "title": "Artigo de opinião em jornal não é ensaio clínico nem revisão por pares",
+      "verdict": "Majoritariamente verdadeiro",
+      "explanation": "A posição de um pesquisador pode ser relevante, mas sua publicação jornalística não adquire desenho experimental por causa da biografia. O currículo institucional de McHugh distingue seus livros e funções; avaliar resultado clínico exige o estudo correspondente.",
+      "sources": [
+        "nov-mchugh"
+      ]
+    },
+    {
+      "cueStart": 2659,
+      "cueEnd": 2666,
+      "speaker": "Michelle Soares",
+      "title": "Hormônios e cirurgia não mudam cromossomos e podem modificar características sexuais",
+      "verdict": "Majoritariamente verdadeiro",
+      "explanation": "Intervenções hormonais alteram o desenvolvimento ou a manutenção de características sexuais e cirurgias alteram anatomia; não substituem o cariótipo do corpo. Sexo, identidade e características modificáveis precisam ser definidos para evitar uma conclusão absoluta sobre todas as dimensões.",
+      "sources": [
+        "nov-cfm2427",
+        "pav-dsd-guidance"
+      ]
+    },
+    {
+      "cueStart": 2698,
+      "cueEnd": 2754,
+      "speaker": null,
+      "title": "Toda transição de menor é doutrinação ou decisão autônoma da criança",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "Os protocolos citados incluem avaliação especializada, participação de responsáveis e assentimento compatível com a idade. Manifestar desconforto não é autorizar automaticamente tratamento; a origem por doutrinação não decorre do simples fato de a pessoa ser menor.",
+      "sources": [
+        "nov-cfm2019",
+        "nov-cfm2427"
+      ]
+    },
+    {
+      "cueStart": 2985,
+      "cueEnd": 3019,
+      "speaker": null,
+      "title": "CFM autorizou cloroquina e isso demonstra sua confiabilidade",
+      "verdict": "Inconclusivo",
+      "explanation": "A resposta é condicional e não identifica parecer, data e regime de prescrição. A autorização ética de um uso não demonstra eficácia; a conclusão sobre credibilidade institucional é opinião e não substitui exame dos estudos.",
+      "sources": []
+    },
+    {
+      "cueStart": 3037,
+      "cueEnd": 3042,
+      "speaker": "Michelle Soares",
+      "title": "SARS-CoV já era conhecido, mas ainda não infectava humanos",
+      "verdict": "Falso",
+      "explanation": "SARS-CoV causou a epidemia humana de 2002–2003, com milhares de casos e 774 mortes relatadas. SARS-CoV-2 é o vírus associado à covid-19; não é correto dizer que o SARS-CoV anterior ainda não infectava pessoas.",
+      "sources": [
+        "nov-sars"
+      ]
+    },
+    {
+      "cueStart": 3043,
+      "cueEnd": 3068,
+      "speaker": "Michelle Soares",
+      "title": "Medicamentos sem eficácia, inalação e mortes durante a pandemia",
+      "verdict": "Inconclusivo",
+      "explanation": "A alegação combina ensaios de eficácia, recomendações públicas e desfechos de pacientes sem individualizar estudos e casos. A causalidade das mortes mencionadas não foi estabelecida por prontuários ou laudo neste inventário.",
+      "sources": []
+    },
+    {
+      "cueStart": 3093,
+      "cueEnd": 3118,
+      "speaker": null,
+      "title": "Vídeo anterior de Ben sobre atendimento a mulher trans",
+      "verdict": "Inconclusivo",
+      "explanation": "A discussão se refere a uma publicação externa sem link e trecho íntegro. Não foi confirmada a mudança de posição atribuída nem todo o contexto da decisão comentada.",
+      "sources": []
+    },
+    {
+      "cueStart": 3128,
+      "cueEnd": 3243,
+      "speaker": "Michelle Soares",
+      "title": "Experiência pessoal de transição tardia e possíveis efeitos do bloqueio",
+      "verdict": "Inconclusivo",
+      "explanation": "Resultados laboratoriais e história individual não foram auditados. A previsão de como o próprio corpo se desenvolveria sob outro tratamento é contrafactual, sem possibilidade de conclusão individual segura a partir do debate.",
+      "sources": []
+    },
+    {
+      "cueStart": 3246,
+      "cueEnd": 3268,
+      "speaker": "Ben Mendes",
+      "title": "Epigenética e ambiente alteram expressão gênica sem mudar a sequência cromossômica",
+      "verdict": "Majoritariamente verdadeiro",
+      "explanation": "Regulação de expressão e sequência de DNA são dimensões diferentes. Isso é compatível com o papel de genes e resposta hormonal no desenvolvimento, mas não sustenta que o cariótipo determine sozinho todos os desfechos da existência.",
+      "sources": [
+        "nov-ais",
+        "pav-dsd-guidance"
+      ]
+    },
+    {
+      "cueStart": 3273,
+      "cueEnd": 3334,
+      "speaker": null,
+      "title": "Dalgalarondo defende ambiente social de tolerância e igualdade",
+      "verdict": "Inconclusivo",
+      "explanation": "Não foi identificado o artigo específico no superchat para verificar a passagem e seu contexto. A defesa de direitos e a discussão de classificações clínicas não são mutuamente excludentes.",
+      "sources": []
+    },
+    {
+      "cueStart": 3335,
+      "cueEnd": 3506,
+      "speaker": null,
+      "title": "Atualidade do livro de 2008 e distinção entre disforia e incongruência",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "O DSM e a CID são classificações diferentes, e uma atualização da CID não elimina automaticamente um diagnóstico do DSM. A própria resolução de 2025 mantém conceitos separados e não exige sofrimento para toda incongruência.",
+      "sources": [
+        "nov-apa",
+        "nov-who-icd",
+        "nov-cfm2427"
+      ]
+    },
+    {
+      "cueStart": 3517,
+      "cueEnd": 3626,
+      "speaker": "Ben Mendes",
+      "title": "Considerações finais retomam as fontes e a crítica à debatedora",
+      "verdict": "opinion",
+      "explanation": "A avaliação da qualidade dos argumentos e as preferências de interpretação são opiniões. Reiterações das alegações factuais já inventariadas não geram votos adicionais.",
+      "sources": []
+    },
+    {
+      "cueStart": 3638,
+      "cueEnd": 3772,
+      "speaker": "Michelle Soares",
+      "title": "Considerações finais sobre ciência, identidade e terrorismo estocástico",
+      "verdict": "opinion",
+      "explanation": "A participante avalia o debate e o comportamento do adversário. Atribuir uma categoria política ou uma cadeia causal de violência a essa interação exige evidências próprias; não é certificado como diagnóstico ou fato pelo inventário.",
+      "sources": []
+    }
+  ],
+  "referenceDate": "2025-11-28",
+  "reviewedAt": "2026-11-01T04:50:57.498Z",
+  "reviewStatus": "reviewed",
+  "reviewMethod": "text-and-document-review",
+  "transcriptSha256": "1b5810a6b8c5514e5e55e2e56693ad57567e7747fdd02f0700c0517149151b80",
+  "scannedThrough": 3785,
+  "video": {
+    "id": "B3wbe4ctywE",
+    "url": "https://www.youtube.com/watch?v=B3wbe4ctywE",
+    "title": "MICHELLE SOARES vs BEN MENDES - DEBATE - IDENTIDADE DE GÊNERO - PODCAST 3 IRMÃOS #879",
+    "channel": "Podcast 3 irmãos",
+    "thumbnailUrl": "https://i.ytimg.com/vi/B3wbe4ctywE/hqdefault.jpg"
+  }
+}

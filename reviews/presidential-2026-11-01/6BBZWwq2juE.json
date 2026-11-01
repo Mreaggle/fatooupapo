@@ -1,0 +1,1586 @@
+{
+  "videoId": "6BBZWwq2juE",
+  "referenceDate": "2026-10-23",
+  "reviewedAt": "2026-11-01T04:51:00.000Z",
+  "transcriptSha256": "f24819e0d4808d78a69c713dfd92bf991ea94da5dce4a746c87221dfb9b47d20",
+  "baselineClaimCount": 175,
+  "reviewMethod": "web-and-document-review",
+  "claims": [
+    {
+      "id": "import-a8daf6a90080d6034fed",
+      "quoteSha256": "18256c22cf75b577acbf29640e2580b238e05827f77490464136dc82f8661f1c",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "O inventário do TCU reúne obras com repasses federais paralisadas em diferentes administrações. Não são todas obras iniciadas pelo atual presidente. O número depende do ciclo de levantamento; o relatório de 2024 contabilizou 11.941, sem atribuir a origem de todas as paralisações ao governo atual.",
+      "title": "Obras paralisadas e responsabilidade pela origem das paralisações",
+      "sources": [
+        "pres-tcu-obras"
+      ]
+    },
+    {
+      "id": "import-5232356db5adfa9a4326",
+      "quoteSha256": "4c7af40f1985b0f95f9fc3daab66c67a33bcb1efcc1e21aa74ca5f14c853475e",
+      "speaker": "Lula",
+      "verdict": "Verdadeiro",
+      "explanation": "Há obras documentadas nas três ferrovias: Infra S.A. registra frentes da FIOL e da FICO; o Ceará informou novo trecho concluído da Transnordestina em 5/10/2026. A legenda escreve “CIOL/CICO”; os nomes dos projetos são FIOL/FICO. Obra em andamento não equivale à entrega de toda a linha.",
+      "title": "Transnordestina, FIOL e FICO estão em obras",
+      "sources": [
+        "pres-ferrovias",
+        "pres-transnordestina"
+      ]
+    },
+    {
+      "id": "import-2af494daaab5b8e73d98",
+      "quoteSha256": "8b23292881fcf94b589b3a7a55b862448d8cf5d9b6ebef4175766c8c4a872967",
+      "speaker": "Lula",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "O financiamento divulgado prevê R$ 2,5 bilhões da União, contrapartida paulista financiada pelo Banco do Brasil e aporte privado. Há participação federal, mas atribuir o financiamento citado ao BNDES troca a instituição e omite a composição do projeto.",
+      "title": "Recursos do túnel Santos–Guarujá",
+      "sources": [
+        "pres-tunel"
+      ]
+    },
+    {
+      "id": "import-0b0449b79957cb0eca85",
+      "quoteSha256": "e34d53101c021222ea24e526eaca6b2427c949387d4b09de0a857569adb3a8fd",
+      "speaker": "Lula",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "O Terminal Manaus Moderna é um projeto real, com R$ 875,9 milhões anunciados em maio de 2026. A documentação consultada descreve investimento e intervenções previstas; não certifica que o terminal inteiro estivesse pronto ou que todas as frentes já estivessem em execução na data do debate.",
+      "title": "Projeto do Terminal Manaus Moderna",
+      "sources": [
+        "pres-manaus"
+      ]
+    },
+    {
+      "id": "import-33400a64569037c4d7fe",
+      "quoteSha256": "c92e0e295b5696c2c7a8f51195a14fbebb96f0af7db8354c4cc71ddb41fab181",
+      "speaker": "Lula",
+      "verdict": "Inconclusivo",
+      "explanation": "A expansão do metrô de Belo Horizonte tem obras documentadas, inclusive segunda fase da Linha 2 em setembro de 2026. O recorte reúne projetos sem identificar trechos ou percentuais e não permite verificar a afirmação de proximidade da conclusão de “todas” as obras, particularmente no Rio.",
+      "title": "Andamento das obras de mobilidade em BH e no Rio",
+      "sources": [
+        "pres-metro"
+      ]
+    },
+    {
+      "id": "import-e692c54a38139663dd04",
+      "quoteSha256": "7697bc5d244fb8b1119f8ad2c3c87e2df56e24621c775d330f766b6322176586",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "A Selic estava em 13,75%, e há déficit fiscal, mas isso não demonstra destruição generalizada do poder de compra nem uma causa única dos juros e do endividamento. A decisão do Copom considera inflação, expectativas e atividade; crédito familiar depende também de renda, modalidade e condições contratuais.",
+      "title": "Gastos, juros e poder de compra",
+      "sources": [
+        "pres-copom",
+        "pres-fiscal"
+      ]
+    },
+    {
+      "id": "import-057873c0f0b34bfa806a",
+      "quoteSha256": "ae81ee683ad2283de8c63573457d628add1e842bc7ef186d96e6bb6f49937673",
+      "speaker": "Lula",
+      "verdict": "Inconclusivo",
+      "explanation": "R$ 900 é um cálculo contrafactual: depende do ano-base e de qual trajetória de inflação substituiria os aumentos reais. A fonte oficial fixa R$ 1.621 desde janeiro de 2026, mas não apresenta essa simulação. Sem memória de cálculo reproduzível, não se confirma o valor hipotético.",
+      "title": "Mínimo hipotético de R$ 900 sem aumentos reais",
+      "sources": [
+        "pres-reajuste"
+      ]
+    },
+    {
+      "id": "import-97389898a40259de3c4c",
+      "quoteSha256": "b209a97e86cf0d8df2bddbaca6f01b70a361d359eb063ffa704b1d80dda88ede",
+      "speaker": "Lula",
+      "verdict": "Majoritariamente verdadeiro",
+      "explanation": "O Congresso promulgou em outubro de 2026 a mudança da escala 6x1, com dois dias de descanso. A aprovação é real, mas há período de transição: não significa que toda categoria já estivesse sob a nova jornada no momento do debate.",
+      "title": "Aprovação do fim da escala 6x1",
+      "sources": [
+        "pres-6x1",
+        "pres-6x1-vigencia"
+      ]
+    },
+    {
+      "id": "import-e97821d7e8bf4245b223",
+      "quoteSha256": "4459196c5c1f6bf3b57222f3f437d26a277fb5be5a461bcc2a3348e58ec21c19",
+      "speaker": "Lula",
+      "verdict": "Inconclusivo",
+      "explanation": "A tarifa zero aparece como proposta constitucional anunciada pelo governo em outubro. A formulação de campanha sobre finais de semana não comprova serviço gratuito nacional já implantado; sua execução exige regras de financiamento e adesão dos sistemas locais.",
+      "title": "Proposta de tarifa zero aos finais de semana",
+      "sources": [
+        "pres-tarifa"
+      ]
+    },
+    {
+      "id": "import-70c10495635be544a6ce",
+      "quoteSha256": "ccd103943fc9dc6cff16ee42365151c6ce887447bb67af034f4c53effaa40246",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Inconclusivo",
+      "explanation": "A transcrição registra a adesão do candidato à proposta. Ser favorável é uma posição política; não há resultado implementado a testar. O pacote governamental consultado trata de proposta de financiamento do transporte, não de gratuidade já universal.",
+      "title": "Posição favorável à tarifa zero",
+      "sources": [
+        "pres-tarifa"
+      ]
+    },
+    {
+      "id": "import-090a9a9ba3e26949edec",
+      "quoteSha256": "0416b1fce0fbae9b281328f5e161bdb4cfb19aa57cc9aab3eb770546c3dc9d75",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Majoritariamente verdadeiro",
+      "explanation": "A estimativa preliminar do Tesouro aponta 32,40% do PIB em 2025, maior valor de sua série iniciada em 2010. “Da história” amplia o período disponível. A medida é do governo geral e não apenas de tributos federais criados pelo presidente.",
+      "title": "Recorde da carga tributária na série do Tesouro",
+      "sources": [
+        "pres-taxa"
+      ]
+    },
+    {
+      "id": "import-9f75f78a6e4a57efced8",
+      "quoteSha256": "4613f38953c599fd31e5e2990b0596bb3e3f6b230f6f51d3f0f06306aae7d720",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "A transição do IVA já tem regras e alíquotas de teste conhecidas: em 2026, CBS de 0,9% e IBS de 0,1%, com compensações. A alíquota de referência definitiva depende da calibragem; dizer que ninguém sabe qualquer valor e que o imposto só começará no ano seguinte mistura etapas distintas.",
+      "title": "Valores conhecidos e transição do IVA",
+      "sources": [
+        "pres-iva"
+      ]
+    },
+    {
+      "id": "import-1ba15ce8100d58d92d55",
+      "quoteSha256": "653e26f46f15c04b80232188090eb7947d3f5fe4071d2109ceafbef71c7cca8b",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Inconclusivo",
+      "explanation": "A alíquota definitiva de referência ainda depende de calibragem. Uma estimativa brasileira não basta para assegurar o primeiro lugar mundial: é preciso comparar alíquotas gerais equivalentes, exceções e a data de vigência. A fonte da transição não confirma esse ranking definitivo.",
+      "title": "Previsão de que o IVA será o maior do mundo",
+      "sources": [
+        "pres-iva"
+      ]
+    },
+    {
+      "id": "import-3cac346dc64b75183224",
+      "quoteSha256": "35928a2dd6506e39441878ec7081081df6a6e44c6552c8d0ff1d8339f83c0838",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "Uma projeção de alíquota de IVA não mede todos os impostos pagos pelo brasileiro. A carga agregada brasileira estimada pelo Tesouro para 2024 é inferior à da Dinamarca divulgada pela OCDE para o mesmo ano. A afirmação mistura alíquota de consumo, carga sobre o PIB e tributação individual.",
+      "title": "Brasil terá o maior imposto do mundo",
+      "sources": [
+        "pres-taxa",
+        "pres-iva",
+        "pres-dinamarca"
+      ]
+    },
+    {
+      "id": "import-6f9bcb16d124ea5c1fc4",
+      "quoteSha256": "1ab2109c08ad428f8f098eb5868b2cd7ddc6c669c8e9793085c7784073ee3f3a",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Inconclusivo",
+      "explanation": "O custo de um carrinho depende da lista de produtos, quantidades, cidade e data. A comparação não oferece cesta fixa nem comprovantes. Não se transforma essa experiência de compra em medida nacional de perda de poder aquisitivo; seria necessário confrontar preços da mesma cesta e a renda correspondente.",
+      "title": "O que R$ 600 compram no supermercado",
+      "sources": [
+        "pres-reajuste"
+      ]
+    },
+    {
+      "id": "import-f871c93a913347d3c45a",
+      "quoteSha256": "29051b3778b47743ccda76dfd850d2759634a516b88b2a5eabed5baffed8e718",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "O relatório fiscal registra déficit, mas saldo primário, juros e dívida são conceitos diferentes. Aumentos tributários dependem de decisões legais; não se demonstra que toda redução de embalagem ou alta de preço decorra desse déficit. A fala apresenta causalidade mais ampla que a evidência.",
+      "title": "Déficit e explicação dos aumentos de preços",
+      "sources": [
+        "pres-fiscal"
+      ]
+    },
+    {
+      "id": "import-cef258566fc63fd667d9",
+      "quoteSha256": "82359f52cfdafd417dcaec92126f59d13cfb24e0cba7a09922a4bd7f9c2210d6",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Falso",
+      "explanation": "A Selic influencia o custo do crédito, mas não é o indexador automático de toda dívida bancária. Há contratos prefixados e financiamentos com outros indexadores. A decisão do Copom estabelece a taxa básica, não substitui as cláusulas de cada empréstimo.",
+      "title": "Toda dívida bancária é reajustada pela Selic",
+      "sources": [
+        "pres-copom"
+      ]
+    },
+    {
+      "id": "import-d1e7e665af40fb13435b",
+      "quoteSha256": "6306b2854bb49845fb0ab913f380eaa2d7bf49e1dbfc6df3cebb6db7775b0a57",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "Uma dúzia continua sendo doze. A Portaria 392/2021 exige informar redução de quantidade na embalagem. Sem marca e rótulos comparáveis, não se prova fraude na venda de dez ovos nem que a mudança seja consequência direta de tributos.",
+      "title": "Embalagens com dez ovos e a expressão dúzia",
+      "sources": [
+        "pres-embalagem"
+      ]
+    },
+    {
+      "id": "import-b05196c40272c05575b0",
+      "quoteSha256": "208fc9257a73d1199f21f8e22edeaaa79956d2d3ffa56bb9f21037af19685e76",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Inconclusivo",
+      "explanation": "A Portaria 392/2021 exige informar mudança de quantidade. Verificar o caso de 1 kg para 800 g requer marca e rótulos do mesmo produto em datas comparáveis; esses identificadores não foram fornecidos. A regra geral documenta a obrigação, não comprova essa embalagem específica.",
+      "title": "Redução de embalagem de sabão em pó",
+      "sources": [
+        "pres-embalagem"
+      ]
+    },
+    {
+      "id": "import-00fbcac087dfe00f35af",
+      "quoteSha256": "3476002e4771c541a081810305079b0ba77d39a80d8bda90d416f274807afab7",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Inconclusivo",
+      "explanation": "O Inmetro prevê quantidades padronizadas para papel higiênico. Isso permite rolos de metragens diferentes, sem demonstrar redução de um produto de 40 m para 20 m. A pesquisa não encontrou marca, rótulos anterior e atual ou datas que identifiquem o caso alegado.",
+      "title": "Redução da metragem do papel higiênico",
+      "sources": [
+        "pres-papel"
+      ]
+    },
+    {
+      "id": "import-ec9efa7dda9160f3aaa0",
+      "quoteSha256": "0cee463897cbf17211442570cb6ad115926a5d0288ea2acef39f96aa10ea39e4",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "A entrevista de 2022 contém crítica de Lula a setores do agronegócio, mas a formulação sobre humilhar todos os produtores amplia seu alcance. Dificuldade de acesso ao crédito precisa de indicadores e recorte; o Plano Safra mantém linhas subsidiadas, o que não significa que todos consigam contratá-las.",
+      "title": "Crítica ao agro e acesso ao crédito",
+      "sources": [
+        "pres-safra"
+      ]
+    },
+    {
+      "id": "import-de7989e9418f095263db",
+      "quoteSha256": "d0085c216adff5b915fc1f66a33956fcbdcd4f1f869955842d176436f051770f",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "Lula usou a expressão em entrevista de 2022 referindo-se à parcela do agronegócio que se opunha à sua agenda ambiental e depois distinguiu posições dentro do setor. Atribuir o qualificativo indistintamente a todo produtor elimina essa delimitação.",
+      "title": "A fala de Lula sobre setores do agronegócio",
+      "sources": [
+        "pres-agro"
+      ]
+    },
+    {
+      "id": "import-73d8ad96720d2707e3c9",
+      "quoteSha256": "e0a2c70304b19c9710ee25afac9b437ad253d0ff17ba8d03f9fa2547485f99e0",
+      "speaker": "Lula",
+      "verdict": "Verdadeiro",
+      "explanation": "O Ministério da Agricultura anunciou setecentas aberturas em 13/10/2026, abrangendo 99 destinos. São autorizações por produto e destino, não setecentos países nem garantia de vendas no mesmo volume em cada mercado.",
+      "title": "Setecentas aberturas de mercado para produtos agropecuários",
+      "sources": [
+        "pres-mercados"
+      ]
+    },
+    {
+      "id": "import-888c73334f70a660c323",
+      "quoteSha256": "3cba313ed6dcef4c244538bab8a0cb08a56bb4a3455d2e36f11e74635dc45671",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Inconclusivo",
+      "explanation": "A citação começa com nome corrompido e reúne ocupações e títulos acadêmicos. Sem diplomas ou cadastro curricular que documente as duas especializações com instituição e conclusão, não se confirma integralmente a lista. A identificação do locutor segue o contexto do debate, não esse nome da legenda.",
+      "title": "Formação e atividades profissionais de Flávio Bolsonaro",
+      "sources": []
+    },
+    {
+      "id": "import-d727f682ba0a205eb0ed",
+      "quoteSha256": "cd0532f8af4d14fef1eeb6ad1e240302102093a80b24ece72f55ab981527e43b",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Inconclusivo",
+      "explanation": "A existência de linhas do Plano Safra está documentada, mas não prova que o produtor mencionado obtenha ou não financiamento. Faltam modalidade, porte, garantias e taxas do caso; uma descrição genérica de dificuldade não é indicador nacional de acesso.",
+      "title": "Dificuldade dos produtores para obter financiamento",
+      "sources": [
+        "pres-safra",
+        "pres-safra-pronaf"
+      ]
+    },
+    {
+      "id": "import-c8ec12bb9101c27c96b5",
+      "quoteSha256": "54fbda5f5a24c21823719070f27ab5168f6b58ccc129187b9ad9dc56575727b4",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "As linhas anunciadas pelo BNDES na safra 2026/2027 têm juros nominais distintos, de 8% a 12,5% para médios e grandes produtores e menores no Pronaf. Crédito livre pode custar mais, mas não se pode chamar genericamente de “juro real de 20%” sem contrato, inflação e modalidade.",
+      "title": "Juros reais de 20% no crédito rural",
+      "sources": [
+        "pres-safra",
+        "pres-safra-pronaf"
+      ]
+    },
+    {
+      "id": "import-401fbfccfe30903e5d39",
+      "quoteSha256": "6136aee62e8d38b58446d38927f06171a174ccce303846792a1375b8c70bf05c",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Inconclusivo",
+      "explanation": "A promessa de impedir contingenciamentos futuros não é resultado verificável. Para a alegação de corte atual, faltam exercício, dotação e valor bloqueado do Programa de Subvenção ao Prêmio do Seguro Rural. Anúncios do Plano Safra não substituem sua execução orçamentária.",
+      "title": "Seguro rural e promessa de impedir contingenciamento",
+      "sources": [
+        "pres-safra"
+      ]
+    },
+    {
+      "id": "import-4d4612f274dd453b9b69",
+      "quoteSha256": "05d4470bea29d104ad1522a02c4cc2f85886e6b19026830474cee0c1da3d16e7",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "O Anuário registra atuação persistente do crime organizado, mas não demonstra liberação geral das fronteiras nem aumento uniforme de toda criminalidade. É preciso separar homicídios, roubos e outros indicadores e estabelecer nexo com uma medida identificada.",
+      "title": "Fronteiras e evolução da criminalidade",
+      "sources": [
+        "pres-fbsp"
+      ]
+    },
+    {
+      "id": "import-e407608c507b4b0bdec0",
+      "quoteSha256": "929ed69466d1b810a5ba9d598221d4becbe8c2749d49a8970c3ec3250187f740",
+      "speaker": "Lula",
+      "verdict": "Majoritariamente verdadeiro",
+      "explanation": "Há crédito rural subsidiado com taxas diferentes da Selic. As condições publicadas do BNDES e do Pronaf confirmam esse ponto. Isso não elimina restrições de acesso, limites de recursos ou a existência de crédito rural a taxas livres.",
+      "title": "Crédito rural subsidiado tem juros próprios",
+      "sources": [
+        "pres-safra",
+        "pres-safra-pronaf"
+      ]
+    },
+    {
+      "id": "import-d00a0f86572685306a69",
+      "quoteSha256": "4e4b18a2883e3f3d60df8bd9e45717a1e9204cbf2fc4128d57793602c7e18be4",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Inconclusivo",
+      "explanation": "O título herdado fala em palácio, mas o trecho é uma promessa de não privatizar empresas e uma avaliação política. O título foi corrigido para representar o SRT. Não há decisão futura executada que possa receber conclusão factual nesta data.",
+      "title": "Promessa sobre privatizações de empresas públicas",
+      "sources": []
+    },
+    {
+      "id": "import-bf61b81fafbdcc3d5743",
+      "quoteSha256": "74e9015f7a2dea7e63f4cd18df1d4eaf4cbeff44e338251f9104ae3f50da3754",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Falso",
+      "explanation": "O período anterior a Milei não foi uma sequência de vinte anos de governos de esquerda: Mauricio Macri governou de 2015 a 2019, como documenta a Presidência argentina. A generalização apaga essa alternância e não explica por si a evolução da inflação ou da pobreza.",
+      "title": "Vinte anos consecutivos de esquerda na Argentina",
+      "sources": [
+        "pres-macri"
+      ]
+    },
+    {
+      "id": "import-b04aebf1f36911b4ac52",
+      "quoteSha256": "64414e3c8bf177c0f5d548d24773981968d5db2a4bef8bd185a4f8a6ed40e42a",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "O IPC argentino acumulou 211,4% em 2023, ano em que Milei tomou posse em 10 de dezembro. O indicador inclui os últimos dias de dezembro sob sua gestão; não é a inflação acumulada disponível no dia da posse. O valor é correto para o fechamento do ano.",
+      "title": "Inflação argentina no início do governo Milei",
+      "sources": [
+        "pres-inflacao-ar"
+      ]
+    },
+    {
+      "id": "import-1b3c2c5bc80c34070f88",
+      "quoteSha256": "e6dd82ab541233894c07d178afe1897a63d7c56e9e245dccc5cfe9342299a783",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Inconclusivo",
+      "explanation": "O registro reúne visita a Sarandi e alegação de execução inferior a 30%. O balanço federal comprova ações de reconstrução, mas não estabelece o denominador dessa porcentagem: anúncios, dotações, pagamentos, crédito e obras são grandezas distintas. Sem esse recorte, não se confirma a taxa.",
+      "title": "Visita a Sarandi e percentual de recursos executados",
+      "sources": [
+        "pres-rs"
+      ]
+    },
+    {
+      "id": "import-6e16901c45cf8f2b8c57",
+      "quoteSha256": "e6dd82ab541233894c07d178afe1897a63d7c56e9e245dccc5cfe9342299a783",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "Há ações e recursos federais documentados para a reconstrução do Rio Grande do Sul. Isso contradiz ausência total de apoio. A crítica sobre insuficiência ou atraso requer separar os programas e sua execução; não se verifica uma taxa geral de entrega sem definir o orçamento considerado.",
+      "title": "Apoio federal após as enchentes do Rio Grande do Sul",
+      "sources": [
+        "pres-rs"
+      ]
+    },
+    {
+      "id": "import-d872b917512176d73c2b",
+      "quoteSha256": "e22191e78d934b0dab3010893f2e58e5115eba95d8ac83519d9b540836fab1ff",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Inconclusivo",
+      "explanation": "É promessa de emprego da Marinha, não uma operação já realizada pelo candidato. A Constituição admite atuação federal e operações específicas, mas não permite concluir antecipadamente que a medida eliminará rotas de tráfico ou que será executada nas condições descritas.",
+      "title": "Proposta de atuação da Marinha no porto de Paranaguá",
+      "sources": [
+        "nov-cf"
+      ]
+    },
+    {
+      "id": "import-2e9ced9199091f176ec3",
+      "quoteSha256": "72aa5d0897b1ea2eafe58284584b5f7cb56f0c943ac34ccae4f08079c66bd88f",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Majoritariamente verdadeiro",
+      "explanation": "O marco de 2020 prevê 99% de atendimento com água potável e 90% com coleta e tratamento de esgoto até 2033. A fala aproxima metas diferentes ao dizer “mais de 90%” para ambos. A atribuição do voto ao PT exige distinguir orientação partidária e votos individuais.",
+      "title": "Metas de água e esgoto do marco do saneamento",
+      "sources": [
+        "pres-saneamento"
+      ]
+    },
+    {
+      "id": "import-d8590bda3f2b1a2fa219",
+      "quoteSha256": "bd69f9e01ae030406f43e088fb23bf36e0561770019d63879cbae870689182a3",
+      "speaker": "Lula",
+      "verdict": "Inconclusivo",
+      "explanation": "A cena de Bolsonaro simulando falta de ar não demonstra, por si, que o alvo fossem vítimas mortas por falta de oxigênio. É necessário o contexto completo da gravação para distinguir crítica ao atendimento e deboche dos pacientes. O trecho do debate não oferece essa comprovação.",
+      "title": "Contexto da imitação de falta de ar por Bolsonaro",
+      "sources": []
+    },
+    {
+      "id": "import-2fbb574212717ed00ef6",
+      "quoteSha256": "35faec91b35489dc5e614f82a543a213416148e3bd7ad50bbc91f9399da7c10b",
+      "speaker": "Lula",
+      "verdict": "Inconclusivo",
+      "explanation": "O superlativo compara 24 anos de investimentos sem série, valores corrigidos ou definição territorial. O balanço de 2026 lista projetos, mas não compara todas as administrações anteriores. Obras identificáveis podem ser verificadas separadamente; a superioridade histórica agregada não ficou demonstrada.",
+      "title": "Comparação histórica dos investimentos na Amazônia",
+      "sources": [
+        "pres-mensagem"
+      ]
+    },
+    {
+      "id": "import-abeb7ff0a52e50b1bcb9",
+      "quoteSha256": "598be9ce05efaa124c1fd6574daaf2c09ed23321a0c9df7cea263cdf6ed4aaa2",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Falso",
+      "explanation": "A norma da ANA de 2024 e a orientação institucional publicada em 2026 mantêm 2033 como meta geral, com 99% para água e 90% para esgoto. Não houve substituição geral por 2050. Projeções de atraso não alteram o prazo legal.",
+      "title": "A meta do saneamento teria sido adiada para 2050",
+      "sources": [
+        "pres-saneamento",
+        "pres-saneamento26"
+      ]
+    },
+    {
+      "id": "import-cc77be623a9e1934fe2a",
+      "quoteSha256": "21b2fc435493b8a2606ab29091770e600feb10e68def0d2045671fd6cd83e78c",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Inconclusivo",
+      "explanation": "Não foi indicada licença negada, decisão ou segmento da BR-230. Licenciamento pode condicionar obras, mas a existência de trechos não asfaltados não prova que todos decorram exclusivamente de órgãos ambientais. Faltam os processos de cada lote para testar a causalidade afirmada.",
+      "title": "Causa da falta de pavimentação na Transamazônica",
+      "sources": []
+    },
+    {
+      "id": "import-c36a52b4346183465c55",
+      "quoteSha256": "fe738809e0f578647030b90a864fbeb24c4d66e153fac95c953421248aea02f4",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Inconclusivo",
+      "explanation": "É compromisso de ampliar ou preservar a Zona Franca, não uma entrega já realizada. Não se indicam mudança legal, área, benefício ou investimento específico para verificar a execução da ampliação prometida.",
+      "title": "Promessa de ampliar a Zona Franca de Manaus",
+      "sources": []
+    },
+    {
+      "id": "import-eadcfd65be95a5779acb",
+      "quoteSha256": "9367c735c432d1501de764a04078c3f90d545080c38201fece0a0aab56e8cd05",
+      "speaker": "Lula",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "A referência é à proposta de Ricardo Salles de aproveitar a atenção à pandemia para promover mudanças infralegais, conhecida como “passar a boiada”. A legenda parafraseia a frase. O contexto é flexibilização regulatória, não comprovação de que toda norma ambiental tenha sido revogada.",
+      "title": "Declaração de Ricardo Salles sobre mudanças ambientais",
+      "sources": [
+        "pres-salles"
+      ]
+    },
+    {
+      "id": "import-a6e3f938ab399b38ae05",
+      "quoteSha256": "5f54ac169492afd0ec0824a510b595f35f5c0d2987e0f4e1a9158fa58f587a71",
+      "speaker": "Lula",
+      "verdict": "Inconclusivo",
+      "explanation": "Rentabilidade de atividades florestais depende de produto, escala, localização, custos e preço. O balanço de investimentos não demonstra uma taxa de retorno universal superior à pecuária ou ao café. Trata-se de possibilidade econômica, não de resultado assegurado para qualquer empreendimento.",
+      "title": "Potencial de renda da economia verde",
+      "sources": [
+        "pres-mensagem"
+      ]
+    },
+    {
+      "id": "import-3af73fbd72dd56da5c63",
+      "quoteSha256": "c34c459b422f4c075c298cee5db24be9e6a3777e33f619c994a58f6d3b2bfa53",
+      "speaker": "Lula",
+      "verdict": "Majoritariamente verdadeiro",
+      "explanation": "O BNDES registra paralisação do apoio a novos projetos do Fundo Amazônia de 2019 a 2022 e retomada em 2023. O fundo não deixou de existir juridicamente, e desembolsos de contratos anteriores continuaram; “anulou” é impreciso para esse bloqueio de governança.",
+      "title": "Paralisação e retomada do Fundo Amazônia",
+      "sources": [
+        "pres-fundo"
+      ]
+    },
+    {
+      "id": "import-8621011066dbd0210c05",
+      "quoteSha256": "922d434972e2c7de0e096d9451d70e690bc62e1de26bb9f28221cf56b0cf8d6d",
+      "speaker": "Lula",
+      "verdict": "Falso",
+      "explanation": "O ministério brasileiro identifica o São Francisco como maior obra hídrica do país, com 477 km, não do mundo. A transposição Sul–Norte chinesa é descrita como maior de sua categoria pelo governo chinês. O superlativo mundial não corresponde ao porte comparado dos sistemas.",
+      "title": "Maior obra hídrica do mundo",
+      "sources": [
+        "pres-projeto-sf",
+        "pres-china-agua"
+      ]
+    },
+    {
+      "id": "import-1ccd49151f89a983a728",
+      "quoteSha256": "b1136c236e4dbbeeb9cffa3c2d05f8c16cb79c19fd9852b3eb115444a5786ca4",
+      "speaker": "Lula",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "A indústria automobilística no Nordeste antecede a posse de Lula em 2003: a Troller registra produção em linha no Ceará desde 1997. Novas plantas posteriores não tornam correta a atribuição exclusiva de levar a indústria à região. Cada fábrica e período precisam ser identificados.",
+      "title": "Atribuição da indústria automobilística no Nordeste",
+      "sources": [
+        "pres-troller"
+      ]
+    },
+    {
+      "id": "import-e27bbfa552902fd552f5",
+      "quoteSha256": "02fd2d55b3c5ad006aa939153cc918c989b2b78ba2e34cef7c11e36860d65167",
+      "speaker": "Lula",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "Existe projeto de centro quântico na Paraíba, com aquisição e implantação previstas em parceria federal. O documento consultado não comprova operação ou entrega concluída no dia do debate. Anúncio de equipamento não deve ser apresentado como instalação já finalizada.",
+      "title": "Computação quântica na Paraíba: projeto e entrega",
+      "sources": [
+        "pres-quantico"
+      ]
+    },
+    {
+      "id": "import-e2871f6e294ab7eaa331",
+      "quoteSha256": "02fd2d55b3c5ad006aa939153cc918c989b2b78ba2e34cef7c11e36860d65167",
+      "speaker": "Lula",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "O LNCC documenta anúncio em agosto de 2026 e implantação de infraestrutura de IA em Macaíba, na região metropolitana de Natal. A publicação descreve instalação futura, não entrega comprovada de equipamento já operando no dia do debate.",
+      "title": "Supercomputador anunciado para o Rio Grande do Norte",
+      "sources": [
+        "pres-supercomputador"
+      ]
+    },
+    {
+      "id": "import-29e5ab71595c3d8e50da",
+      "quoteSha256": "524c4766f982ce851ccf87e5dbb82f3bc29fb1f08e69eccd503120a8eded312e",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "O crime organizado atua no Nordeste, mas o mapa de violência não demonstra que a expansão tenha sido causada por apoio de governadores a Lula. Há estados de outras regiões com indicadores elevados; associação partidária não é evidência de colaboração com facções.",
+      "title": "Facções no Nordeste e responsabilidade dos governadores",
+      "sources": [
+        "pres-fbsp"
+      ]
+    },
+    {
+      "id": "import-882471f42ca17d406532",
+      "quoteSha256": "886af66b43be9b196f4d67259f54f690de5e8129b272cf04348f20f2828f4060",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "Indicadores de mortes violentas colocam vários estados nordestinos entre os mais afetados, mas isso varia por estado e ano. A região não é administrada integralmente pelo PT, e integrar uma coalizão não demonstra causa da violência. A fala generaliza dados e atribuição política.",
+      "title": "Violência e composição política dos governos nordestinos",
+      "sources": [
+        "pres-fbsp"
+      ]
+    },
+    {
+      "id": "import-74332b6319671525aacc",
+      "quoteSha256": "cdefe5e71340c691544062bce584b8687448282343062a935e58423fa28908ea",
+      "speaker": "Lula",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "O balanço federal de 2026 distingue campi em implantação, obras e instituições. Anuncia 106 novos campi, dos quais 51 em obras naquele momento. “Quarenta novos institutos” não pode ser tratado como quarenta instituições autônomas já entregues; falta delimitar o conjunto mencionado.",
+      "title": "Institutos federais, campi e universidades em expansão",
+      "sources": [
+        "pres-mensagem"
+      ]
+    },
+    {
+      "id": "import-2338c3ec158aa7e5e089",
+      "quoteSha256": "4f2f871a0591be15e966272f78a3481c28bf22741611891f95da5de0fe3e20ad",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Falso",
+      "explanation": "O Ministério Público da Paraíba documenta chegada das águas da transposição a Monteiro em março de 2017, antes de Bolsonaro. Houve etapas posteriores em seu governo, mas não foi ele quem fez a água chegar pela primeira vez ao Nordeste.",
+      "title": "Chegada da água da transposição antes de Bolsonaro",
+      "sources": [
+        "pres-transposicao"
+      ]
+    },
+    {
+      "id": "import-e8bdceab434a6dece1ac",
+      "quoteSha256": "ecec5831670ff02a91e385a3615e736cfcc19785f7224cb426533716206f7b10",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "O benefício antigo variava com a composição familiar. R$ 75, R$ 120 ou R$ 190 não descrevem um piso único de todo o Bolsa Família. A comparação omite a etapa de R$ 400 do Auxílio Brasil antes dos R$ 600 temporários de agosto de 2022.",
+      "title": "Valores antigos do Bolsa Família e do Auxílio Brasil",
+      "sources": [
+        "pres-auxilio"
+      ]
+    },
+    {
+      "id": "import-c9eda7ac93a3b556c5a3",
+      "quoteSha256": "cbba8b3a09980bc6348e770471f7d67ee187e7e02abe9c9759efa6b6056b6f84",
+      "speaker": "Lula",
+      "verdict": "Majoritariamente verdadeiro",
+      "explanation": "Reportagem biográfica reconstrói o cargo de quarenta horas semanais de Flávio na Câmara em Brasília entre 2000 e 2002, enquanto estudava e estagiava no Rio. Isso documenta o vínculo parlamentar inicial e a controvérsia geográfica; não é, sozinho, decisão judicial sobre ausência ao trabalho.",
+      "title": "Primeiro emprego e local de trabalho de Flávio Bolsonaro",
+      "sources": [
+        "pres-carreira26"
+      ]
+    },
+    {
+      "id": "import-c0d9dea58b0cc4c9cf68",
+      "quoteSha256": "35b314c4ca41c6c31e7c27f33b7d46bdb7d6c6a0fe564e7f802b5631e9d85ec0",
+      "speaker": "Lula",
+      "verdict": "Inconclusivo",
+      "explanation": "É relato autobiográfico sem empregador, ano ou documento trabalhista identificado no trecho. Não há base documental suficiente para confirmar a jornada noturna na menoridade. A regra geral de proteção ao trabalho do menor não prova nem refuta esse episódio pessoal.",
+      "title": "Relato de Lula sobre trabalho noturno na juventude",
+      "sources": [
+        "nov-cf"
+      ]
+    },
+    {
+      "id": "import-4b66bd2fa8563a2173ad",
+      "quoteSha256": "14be41b7b95ccae51a10f9b448978a3daaf70b22263d9031667374b174cb6b6e",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Inconclusivo",
+      "explanation": "O dado disponível do CadÚnico é um registro administrativo, sujeito à ampliação de cadastramento; não é um censo da população de rua. A Câmara cita 327.925 registrados em dezembro de 2024. A duplicação exige comparar datas e a mesma base; a fala não especifica essa metodologia.",
+      "title": "População em situação de rua teria dobrado",
+      "sources": [
+        "pres-rua"
+      ]
+    },
+    {
+      "id": "import-ab8496e579819f70c901",
+      "quoteSha256": "70ff39ab536be30987a945cef3cba73a9ae3d2970a7e2cead6128bf52acdd6e5",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "O CadÚnico é um cadastro utilizado para acesso e gestão de programas sociais, não um benefício pago. O trecho trata de pessoas registradas; cadastro não equivale a recebimento automático nem a contagem completa de moradores de rua.",
+      "title": "CadÚnico é cadastro, não benefício social",
+      "sources": [
+        "pres-rua"
+      ]
+    },
+    {
+      "id": "import-cadfef92ae5fcd03bd0d",
+      "quoteSha256": "54b86adc2c4a019ea0a28fbc07f655ed23a8733fb9ab29aafa047880e115a9b7",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Majoritariamente verdadeiro",
+      "explanation": "O piso do Bolsa Família passou de R$ 600 para R$ 691 para os pagamentos de outubro de 2026: diferença de R$ 91 mensais, próxima de R$ 3 por dia. É reajuste recente do piso, mas os adicionais por composição familiar já tinham sido criados em 2023.",
+      "title": "Reajuste mensal de R$ 91 no Bolsa Família",
+      "sources": [
+        "pres-bolsa26"
+      ]
+    },
+    {
+      "id": "import-80e17d913c03fc120192",
+      "quoteSha256": "f4ea503e8d5d1602449f0ee14855069b804c9b681484a421857f9331e8fe05fc",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "A referência é ao reajuste recente do Bolsa Família, não ao salário mínimo. O piso familiar anterior de R$ 600 foi mantido com adicionais por composição familiar; isso não significa ausência de qualquer alteração por quatro anos. A motivação eleitoral é inferência, não fato demonstrado pela data do anúncio.",
+      "title": "Reajuste recente e trajetória do Bolsa Família",
+      "sources": [
+        "pres-bolsa26",
+        "pres-auxilio"
+      ]
+    },
+    {
+      "id": "import-d88edcaab9f4f0a58083",
+      "quoteSha256": "23def42cec01cb2609763fecf76a7e1963b7e86fef6cf6a38218bc1d993a318c",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Majoritariamente verdadeiro",
+      "explanation": "Os registros de violência doméstica e feminicídio mantêm patamar elevado e crescimento em indicadores do Anuário 2026. “Espancadas” não é categoria estatística única; notificações, lesões e homicídios não são intercambiáveis. O dado descreve registros, sem atribuir causalidade exclusiva à Presidência.",
+      "title": "Evolução dos registros de violência contra mulheres",
+      "sources": [
+        "pres-fbsp"
+      ]
+    },
+    {
+      "id": "import-f5deba89bfc49dee61b0",
+      "quoteSha256": "b23080b2b826e516e7d115a8b56c41a342752f1d3b96ffe59757de041167692a",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "Inflação acumulada eleva o nível geral de preços, mas não significa que cada produto suba em todo período. “Tudo mais caro” e perda de poder de compra exigem cesta e renda comparáveis; preços e renda podem crescer ao mesmo tempo.",
+      "title": "Aumento de preços e poder de compra",
+      "sources": [
+        "pres-copom",
+        "pres-reajuste"
+      ]
+    },
+    {
+      "id": "import-859188b09984601fabdd",
+      "quoteSha256": "e22a75134fee5a0aa5b905615d11b89a4d2d853cfd253365ab834ee364da6893",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "O grande fluxo foi esvaziado em maio de 2025; o governo paulista declara fim da Cracolândia. A cobertura de maio de 2026 registra contestação de organizações que acompanham usuários dispersos. Esvaziamento de um local não demonstra tratamento e recuperação de todas as pessoas.",
+      "title": "Alegação de fim da Cracolândia e tratamento de todos",
+      "sources": [
+        "pres-cracolandia"
+      ]
+    },
+    {
+      "id": "import-bdd3056bceedcd0ff0a7",
+      "quoteSha256": "d90f90efba182f216c988d85c7937ae39e80f267e5eb595a64ab27ba9817af65",
+      "speaker": "Lula",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "1920 marca a criação federal da Universidade do Rio de Janeiro, 420 anos após 1500. Há experiências universitárias anteriores, como Manaus em 1909 e Paraná em 1912. A conta é correta para a UFRJ, mas não para afirmar inexistência de qualquer universidade antes dela.",
+      "title": "Data da primeira universidade brasileira",
+      "sources": [
+        "pres-ufrj",
+        "pres-ufam"
+      ]
+    },
+    {
+      "id": "import-67701d06ec7df05f1241",
+      "quoteSha256": "e8b40457f1eeb874b20f43a308c13b63b4c725751561cc1b53aa1ffa40d3a4fa",
+      "speaker": "Lula",
+      "verdict": "Inconclusivo",
+      "explanation": "“Mais inclusão que todos os outros juntos” não define indicador, período ou contrafactual. O balanço federal contém ações sociais, mas não oferece comparação homogênea de todos os presidentes. Sem métrica de inclusão, o superlativo permanece avaliação política.",
+      "title": "Comparação de políticas de inclusão social",
+      "sources": [
+        "pres-mensagem"
+      ]
+    },
+    {
+      "id": "import-440344f1585855b88219",
+      "quoteSha256": "c94439f9fa244be273545a3cf9d7adae7a20acb5c651d5b21fb7cc8600540c53",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Verdadeiro",
+      "explanation": "A Lei 14.064/2020 foi sancionada no governo Bolsonaro e aumentou para dois a cinco anos a pena de maus-tratos contra cães e gatos, com multa e proibição da guarda. A promessa de ampliá-la não é uma alteração legal já aprovada.",
+      "title": "Sanção e alcance da Lei Sansão",
+      "sources": [
+        "pres-sansao"
+      ]
+    },
+    {
+      "id": "import-86ea23da990c090f32e0",
+      "quoteSha256": "280fb347846d940cc8068e09c9d536d694fc0b09b814258595e028ca37258f35",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Inconclusivo",
+      "explanation": "É proposta futura de ampliar a proteção penal. A Lei Sansão aumentou a pena especificamente para cães e gatos; outros animais já têm proteção na Lei 9.605/1998. Não há aprovação de nova ampliação demonstrada nesse trecho.",
+      "title": "Proposta de ampliar a proteção aos animais",
+      "sources": [
+        "pres-sansao",
+        "nov-lei9605"
+      ]
+    },
+    {
+      "id": "import-6673ac296a0ef426f0a7",
+      "quoteSha256": "4663f29dc5faef1d93a80fea0dae546db4b7540bbe6be50c03af3b560903771c",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Majoritariamente verdadeiro",
+      "explanation": "O FBI descreve associação estudada entre crueldade animal e violência contra pessoas. Isso não permite prever que todo autor será violento nem concluir que uma região inteira terá mais violência sem pesquisa local. A associação existe; a generalização territorial exige cautela.",
+      "title": "Relação entre maus-tratos a animais e violência humana",
+      "sources": [
+        "pres-sanfbi"
+      ]
+    },
+    {
+      "id": "import-34677dbcc00c8195a290",
+      "quoteSha256": "cc94005ccc9c2f8dceeb79f6156792949ec3de6d5c38ff5e78aa66d851455f4b",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Verdadeiro",
+      "explanation": "O Copom fixou a Selic em 13,75% em setembro de 2026. “Em torno de 14%” é arredondamento adequado da taxa básica, sem significar que toda operação de crédito tenha esse custo.",
+      "title": "Selic próxima de 14%",
+      "sources": [
+        "pres-copom"
+      ]
+    },
+    {
+      "id": "import-1f343d230ec488405b0b",
+      "quoteSha256": "74a95cd4b96c3f122dd1067b475d21ae6df1ff67ace9d1e637363c85b8dcee39",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "Juros elevados podem encarecer o crédito, mas dívida pública e dívida familiar são estoques distintos. O crescimento de um não aumenta automaticamente o outro; inadimplência depende de renda, crédito e contratos. O Copom não estabelece essa relação mecânica alegada na pergunta.",
+      "title": "Relação entre dívida pública e endividamento familiar",
+      "sources": [
+        "pres-copom"
+      ]
+    },
+    {
+      "id": "import-fc497c591de3ce2f12e9",
+      "quoteSha256": "cf30d38a90231cd236c861c2081cd5d8150e598416a4ca15deddb6aeeccfcfa2",
+      "speaker": "Lula",
+      "verdict": "Inconclusivo",
+      "explanation": "A acusação de cópia exige identificar o projeto, sua data e comparação dos dispositivos. O Novo Desenrola já tem condições públicas, mas a precedência exclusiva da ideia não fica comprovada sem o número da proposição e o texto anterior alegado.",
+      "title": "Autoria de proposta para compra de dívidas",
+      "sources": [
+        "pres-desenrola"
+      ]
+    },
+    {
+      "id": "import-69992afbe00c32dbfdf4",
+      "quoteSha256": "4d3b5e046f032af34d29c5d14b7275014c3290d4cbd034c52e1f58a2bfb90692",
+      "speaker": "Lula",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "O Novo Desenrola prevê renegociação e descontos que podem chegar a 90%, conforme condições do programa. O pacote posterior prevê compra por leilão de carteiras com valor de face estimado; isso não equivale a conceder automaticamente 95% de abatimento a toda pessoa endividada.",
+      "title": "Compra e renegociação de dívidas com desconto",
+      "sources": [
+        "pres-desenrola",
+        "pres-desenrola3"
+      ]
+    },
+    {
+      "id": "import-986d5574f26a1d588531",
+      "quoteSha256": "4d3b5e046f032af34d29c5d14b7275014c3290d4cbd034c52e1f58a2bfb90692",
+      "speaker": "Lula",
+      "verdict": "Inconclusivo",
+      "explanation": "O trecho é compromisso de executar compra e renegociação de dívidas. Há programa e anúncio governamental, mas a efetiva compra depende de leilão, elegibilidade e adesão. Não se trata de dívida de todos os brasileiros já quitada.",
+      "title": "Plano de comprar carteiras de dívidas de pessoas físicas",
+      "sources": [
+        "pres-desenrola3"
+      ]
+    },
+    {
+      "id": "import-79157773ed3d268b6728",
+      "quoteSha256": "43ef11b7776992aec6b356e738d65012b3121dd8d25c773a35319eadc63afbb4",
+      "speaker": "Lula",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "O texto aprovado prevê teto de R$ 110 mil em 2027 e R$ 140 mil em 2028, dois empregados e remissão de débitos federais em condições específicas. Os valores de dívida mudam conforme o recorte; não é perdão irrestrito de qualquer débito nem aumento imediato de todos os limites.",
+      "title": "Pacote do MEI: dívidas, empregados e limites de receita",
+      "sources": [
+        "pres-mei",
+        "pres-tarifa"
+      ]
+    },
+    {
+      "id": "import-cef6c5f5ade00aff69f0",
+      "quoteSha256": "6c62d181192eaf29800d48c2a6818f9d51f83f34c6c98a7b418583070270d726",
+      "speaker": "Lula",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "A Selic foi fixada em 13,75% em setembro de 2026. Ela já estava em 13,75% no fim de 2022, não em 13% exatos. Juros influenciam a dívida pública, mas resultado primário, crescimento e outros fatores também alteram sua trajetória.",
+      "title": "Selic herdada e juros atuais",
+      "sources": [
+        "pres-copom",
+        "pres-copom22"
+      ]
+    },
+    {
+      "id": "import-f4a8cbb8b16d39c8fe4b",
+      "quoteSha256": "3a268f96f21732a9102c6407b00fe1fb2809c717f9a4c37789fe83863f2f2c34",
+      "speaker": "Lula",
+      "verdict": "Majoritariamente verdadeiro",
+      "explanation": "A política de valorização do mínimo combina inflação e crescimento real do PIB, sujeita aos limites legais. Em 2026 o piso passou de R$ 1.518 para R$ 1.621. Isso confirma aumento, sem tornar qualquer crescimento do PIB um reajuste ilimitado ou imediato.",
+      "title": "Valorização do salário mínimo e PIB",
+      "sources": [
+        "pres-reajuste"
+      ]
+    },
+    {
+      "id": "import-adf11ec56c781c683d78",
+      "quoteSha256": "a3e5d6ee8226cacbd404ce0abb1ff20090f7daaf6d7500a381093befcc228859",
+      "speaker": "Lula",
+      "verdict": "Inconclusivo",
+      "explanation": "O superlativo não define crédito contratado, saldo, número de clientes, valor real ou proporção do PIB. Os dados de contratos habitacionais não demonstram superioridade sobre toda a história e todas as modalidades de crédito. É preciso uma série homogênea para confirmar.",
+      "title": "Comparação histórica da oferta de crédito",
+      "sources": [
+        "pres-caixa"
+      ]
+    },
+    {
+      "id": "import-7632759e26b2cb3782f9",
+      "quoteSha256": "ae7c2754e2695d9d23763e3f6310ea35978c51c85221f77fbd03c45b53c65026",
+      "speaker": "Lula",
+      "verdict": "Falso",
+      "explanation": "A série histórica registra crescimento superior a 3% em 2011 e em 2021, entre outros resultados anteriores a 2023. A frase de que isso só voltou a ocorrer depois do retorno de Lula em 2023 é contrariada pela série.",
+      "title": "Crescimento acima de 3% entre 2011 e 2022",
+      "sources": [
+        "pres-gdp"
+      ]
+    },
+    {
+      "id": "import-0800b4031f931e8a9e90",
+      "quoteSha256": "b7da1e5652eabbf939933f0b1f93d7c29ccb26d98b992650de647cf8cf196f5b",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Inconclusivo",
+      "explanation": "A contagem de “mais de trinta” exige lista e critério: novo tributo, recomposição de alíquota, fim de benefício e obrigação acessória não são equivalentes. A carga agregada aumentou, mas isso não comprova esse número de medidas distintas.",
+      "title": "Quantidade de impostos criados ou aumentados",
+      "sources": [
+        "pres-taxa"
+      ]
+    },
+    {
+      "id": "import-36dda4bbd9d616d7eb0c",
+      "quoteSha256": "349201ae6d90e5af0da68282d03629431704d2e6b92fa90045e6948b94b61d24",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Inconclusivo",
+      "explanation": "Falta de dipirona é verificável por unidade e data, mas a fala não identifica município, estabelecimento ou levantamento de estoques. Não foi localizado um inventário que sustente falta generalizada em todas as unidades. Casos locais não autorizam uma conclusão nacional.",
+      "title": "Disponibilidade de dipirona nas unidades básicas",
+      "sources": []
+    },
+    {
+      "id": "import-4d036adaa66e983eabe1",
+      "quoteSha256": "7116361e697ab91d5c8407b52ca38f5b76d8ab5c55560cc28ee43c9c05cdff7c",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "Lula encaminhou o voto contrário do PT ao texto final da Constituição em 1988, e a bancada assinou a Carta após a aprovação. Isso não equivale a voto isolado contra o SUS: a objeção era ao conjunto do texto; o direito à saúde consta dos arts. 196 a 200.",
+      "title": "Voto de Lula na Constituição de 1988 e criação do SUS",
+      "sources": [
+        "pres-constituinte",
+        "nov-cf"
+      ]
+    },
+    {
+      "id": "import-80a6c9e2f2a610743f39",
+      "quoteSha256": "3eddb188a85352269ae741c535bc76df529da3c4b13e6ac6b9e9165b18a9ec6b",
+      "speaker": "Lula",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "Bolsonaro defendeu a cloroquina, mas não a inventou. A atribuição literal de que a vacina faria alguém “virar gay” precisa da gravação e de contexto; não é intercambiável com outras falas sobre efeitos de vacinas. A citação agrupa alegações diferentes sem comprovar essa frase específica.",
+      "title": "Cloroquina e atribuição de frase sobre vacinação",
+      "sources": [
+        "pres-cloroquina"
+      ]
+    },
+    {
+      "id": "import-d918ef0ec28b728159de",
+      "quoteSha256": "1ce2d33538d7afc6c318ffe11a42179491e4b86bb09c3fabfd7b7680e5a41c17",
+      "speaker": "Lula",
+      "verdict": "Inconclusivo",
+      "explanation": "Estimar metade das mortes evitáveis exige modelo, período, vacinação e hipóteses de comparação. A evidência sobre tratamentos e prevenção não basta para atribuir esse número exato ou intenção pessoal. A segunda parte ainda depende do contexto integral do vídeo de falta de ar.",
+      "title": "Mortes por Covid que poderiam ter sido evitadas",
+      "sources": [
+        "pres-cloroquina"
+      ]
+    },
+    {
+      "id": "import-6390442eadbc5c7fc869",
+      "quoteSha256": "bcf0a46432ee4c565557e7ec0fce197463b6c18009ba67c2c2dd563867e69503",
+      "speaker": "Lula",
+      "verdict": "Inconclusivo",
+      "explanation": "Não se identifica declaração integral ou proposta formal de privatização do SUS. Contratar serviços privados dentro do sistema não equivale a extinguir seu caráter público. Sem texto e contexto da suposta declaração do adversário, a acusação específica não foi comprovada.",
+      "title": "Atribuição de proposta de privatizar o SUS",
+      "sources": [
+        "nov-cf"
+      ]
+    },
+    {
+      "id": "import-c23274f286b484efcd98",
+      "quoteSha256": "4931da24727ee48be7d8583e18d4b99ac73d3faa8588bfee40c9e72b12c99988",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Majoritariamente verdadeiro",
+      "explanation": "Bolsonaro recebeu o primeiro atendimento após a facada na Santa Casa de Juiz de Fora pelo SUS, antes da transferência ao Albert Einstein. É correto reconhecer o atendimento inicial; a recuperação também envolveu hospital privado e não prova, sozinha, uma tese sobre todo o sistema.",
+      "title": "Atendimento de Bolsonaro após a facada",
+      "sources": [
+        "pres-facada"
+      ]
+    },
+    {
+      "id": "import-37f1708e8463e3d31136",
+      "quoteSha256": "57046d4f3a19b687c2a3ca68016b5ae165b053bd762539ce6383b41e9b0bf43b",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Majoritariamente verdadeiro",
+      "explanation": "A cobertura da auditoria do TCU informa 719 dias de espera pela tireoidectomia em 2025, acima dos setecentos citados. É um indicador de procedimento e período determinados, não prazo universal de toda cirurgia de tireoide. A auditoria também aponta falhas na organização das filas.",
+      "title": "Espera de mais de 700 dias por cirurgia de tireoide",
+      "sources": [
+        "pres-cirurgia",
+        "pres-cirurgia719"
+      ]
+    },
+    {
+      "id": "import-538932bd0665ccbfc822",
+      "quoteSha256": "9bd7e7b49e5bbc3a5b4835c83e9fb243b2272836d8a958c139de78912d3359c7",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Inconclusivo",
+      "explanation": "Há filas e regras de prazo para início de tratamento oncológico, mas o trecho não apresenta número de mortes, período ou nexo entre espera e óbito. Sem vincular bases de regulação e mortalidade, não se quantifica nem se atribui cada morte à fila.",
+      "title": "Mortes e espera por tratamento de câncer",
+      "sources": [
+        "pres-cancer-lei"
+      ]
+    },
+    {
+      "id": "import-116ba35e0cd81730584d",
+      "quoteSha256": "63dc9aa107d9b9ca130e4d5942664392e1c98413173ded31a8a00a1645b55588",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Inconclusivo",
+      "explanation": "A promessa de ampliar o INCA é futura. Para verificar a emenda mencionada seriam necessários número, exercício, valor pago e aplicação na obra ou serviço referido. A transcrição não fornece esses identificadores, e a pesquisa não permitiu reconstruir a execução específica.",
+      "title": "Emenda e promessa de ampliar atendimento do INCA",
+      "sources": []
+    },
+    {
+      "id": "import-b5c9ba0fd7cf6dd1612c",
+      "quoteSha256": "9af3fcb90783463c44047e59e91e5e09b2ff0924ca313caf42c4eeabbace1675",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Falso",
+      "explanation": "A MP 1.336/2026 e sua exposição de motivos tratam de reestruturação de dívidas hospitalares, inclusive acesso a condições mais favoráveis. Isso contradiz a afirmação absoluta de que o governo nada fez. Existência da medida não significa que toda Santa Casa já tenha aderido ou quitado dívidas.",
+      "title": "Ações federais para dívidas de Santas Casas",
+      "sources": [
+        "pres-santas"
+      ]
+    },
+    {
+      "id": "import-a7dd5549c2ff3242aef7",
+      "quoteSha256": "d8d1472f434c0562ee08d5bb64019215ba928bcc9808343b1a69836e58c99e26",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "Valor de procedimento na tabela SUS é transferência ou referência de financiamento do serviço, não salário individual do médico. A conclusão correta depende do código e da competência da tabela; equiparar R$ 10 por consulta ao rendimento pessoal ignora vínculo, jornada e outras fontes de custeio.",
+      "title": "Tabela de procedimentos e remuneração do médico",
+      "sources": [
+        "pres-parto"
+      ]
+    },
+    {
+      "id": "import-67b6803ff82f3fc0d5f9",
+      "quoteSha256": "e50f0b2046eab93061205624ded017f0856c2429e71b2f91becba9463b946ece",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "R$ 443,40 é valor de referência do procedimento de parto normal na tabela consultada, dividido em R$ 267,60 hospitalares e R$ 175,80 profissionais. Não é pagamento líquido de R$ 443 a uma obstetra nem total de todo financiamento possível do atendimento.",
+      "title": "R$ 443,40 por parto não equivalem ao salário da obstetra",
+      "sources": [
+        "pres-parto"
+      ]
+    },
+    {
+      "id": "import-b3be1e4aac1538c3c813",
+      "quoteSha256": "c53525dbc12297a5a9e3bc649794b6f05c8f67bd6115e98e4cb893531e60f43e",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Inconclusivo",
+      "explanation": "É necessário definir a participação federal no gasto público total em saúde e comparar anos com a mesma metodologia. “Cada vez menor” exige queda contínua, não apenas diferença entre dois anos. A fala não fornece série nem denominador que permitam confirmar essa trajetória.",
+      "title": "Participação da União no financiamento da saúde",
+      "sources": []
+    },
+    {
+      "id": "import-f26d0deeccb67276cc33",
+      "quoteSha256": "3224a3bc6190ac6f1ac6e8194e47ff3901153e7da4eb68c9b3d8659c1b890181",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "São Paulo criou tabela complementar do SUS, mas sua existência não demonstra quanto da eventual queda de filas foi causado exclusivamente por ela. Faltam períodos, especialidades e dados comparáveis da fila; o efeito causal e a magnitude apresentados não ficaram estabelecidos.",
+      "title": "Tabela SUS Paulista e redução de filas",
+      "sources": [
+        "pres-tabela-sp"
+      ]
+    },
+    {
+      "id": "import-7d3adc59265d3147562d",
+      "quoteSha256": "a226515c795dd33ea1b4bab480b0e533cedde0a56bef88b8475e15ae417da93c",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "A fala de Lula tratava de substituir ou deixar temporariamente de comprar produtos com aumentos considerados abusivos para pressionar preços. Reduzi-la a recomendação para deixar de se alimentar elimina esse contexto. Isso não demonstra, por si, eficácia da sugestão como política anti-inflacionária.",
+      "title": "Contexto da sugestão de não comprar produtos caros",
+      "sources": [
+        "pres-comida"
+      ]
+    },
+    {
+      "id": "import-3e6275bccbeb94ccf603",
+      "quoteSha256": "e02df8199264e5d7b5005956c47a717889a9e806db021ecb4d1c66baed00d21c",
+      "speaker": "Lula",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "O primeiro Desenrola começou em julho de 2023, não no primeiro mês do mandato. Houve programas e fases posteriores, inclusive medidas em 2026, mas anúncio, renegociação e quitação não são a mesma coisa. A cronologia inicial da fala está errada.",
+      "title": "Cronologia dos programas Desenrola",
+      "sources": [
+        "pres-desenrola23",
+        "pres-desenrola3"
+      ]
+    },
+    {
+      "id": "import-046835bc5620de4d101d",
+      "quoteSha256": "df589bf312313fbb70a172cb4ad6898a3229c46f22a84c903ed559e09fb7a9f9",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Majoritariamente verdadeiro",
+      "explanation": "Os termos do iFood admitem parcelamento quando disponível, e a modalidade anunciada para restaurantes permite até seis parcelas, com custos. Isso confirma a possibilidade de parcelar uma refeição, não que todos os consumidores o façam nem que o uso prove incapacidade de comprar comida à vista.",
+      "title": "Parcelamento de pizza em seis vezes no iFood",
+      "sources": [
+        "pres-ifood",
+        "pres-ifood6"
+      ]
+    },
+    {
+      "id": "import-41ea7b8d7328e57bbc02",
+      "quoteSha256": "51d16539ffe46739b18f077fedcef7ecfe52cdbdad1a570af48d09021bd577a9",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Inconclusivo",
+      "explanation": "Dados de novos contratos não confirmam estoque de onze milhões, número de pessoas atingidas ou ranking de reclamações. Seria preciso relatório da Ouvidoria da Caixa no mesmo período e critério de classificação. Pagamentos com saldo estável podem decorrer de juros e indexação, mas isso não comprova a reclamação mais frequente.",
+      "title": "Contratos e principal reclamação na Ouvidoria da Caixa",
+      "sources": [
+        "pres-caixa"
+      ]
+    },
+    {
+      "id": "import-b67f138aabbc8278765d",
+      "quoteSha256": "26106245b786c3032303285ac1f1af0437aa2c435d09395b5a29f9257d6b302a",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Inconclusivo",
+      "explanation": "A fonte oficial informa 2,84 milhões de contratos assinados entre 2023 e o primeiro trimestre de 2026, grandeza diferente do estoque ativo. Não foi encontrada base que confirme simultaneamente onze milhões de contratos e trinta milhões de pessoas no recorte alegado.",
+      "title": "Onze milhões de contratos habitacionais da Caixa",
+      "sources": [
+        "pres-caixa"
+      ]
+    },
+    {
+      "id": "import-8408f08ce4ecc9332663",
+      "quoteSha256": "28692298ef2f31c58976044646cc80027ffd2edcef0961b95b3b49ec3f7fa8c7",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "Perda de poder de compra exige confrontar renda e preços no mesmo período, não apenas verificar que alimentos encareceram. O mínimo aumentou e teve reajuste real; isso não descreve a experiência de toda família. A promessa de picanha tampouco define uma meta estatística mensurável.",
+      "title": "Promessa de picanha e poder de compra",
+      "sources": [
+        "pres-reajuste"
+      ]
+    },
+    {
+      "id": "import-651f5955ccd6236d710d",
+      "quoteSha256": "2b0e2f6fa37c44c82718e43bdc85cca65537cbf726ccecc702e80c5a3799b2ed",
+      "speaker": "Lula",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "O anúncio de setembro de 2026 previu leilão para novembro, não necessariamente para o mês do debate. Os R$ 150 bilhões são valor de face estimado das dívidas elegíveis, não gasto público equivalente nem dívida já comprada. A formulação mistura cronograma e grandezas.",
+      "title": "Leilão de carteiras de dívida e valor de face de R$ 150 bilhões",
+      "sources": [
+        "pres-desenrola3"
+      ]
+    },
+    {
+      "id": "import-379e69da5cc4395b280b",
+      "quoteSha256": "2e0eb43af6f1d0c1ca352ea7542170ba2855db40d5b68309845fc2086c5086d5",
+      "speaker": "Lula",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "O governo anunciou em setembro a proibição de bets no pacote de proteção a endividados. Anúncio e norma não demonstram desaparecimento de todas as plataformas, especialmente ilegais. O alcance deve ser lido com o texto legal e sua implementação, sem generalizar eliminação total do mercado.",
+      "title": "Proibição anunciada das bets e implementação",
+      "sources": [
+        "pres-desenrola3",
+        "pres-bets-lei"
+      ]
+    },
+    {
+      "id": "import-f7a6a1fc9ff2f5391353",
+      "quoteSha256": "94d042290f59235be058714447ada8870794ccadaea5fd05edbce1a45603be21",
+      "speaker": "Lula",
+      "verdict": "Inconclusivo",
+      "explanation": "O trecho reúne posição atribuída ao adversário e promessa futura. A pesquisa não localizou declaração integral ou votação identificada que comprove oposição específica de Flávio ao instrumento anunciado. Não se presume sua posição apenas pelo confronto eleitoral.",
+      "title": "Posição atribuída a Flávio sobre o fim das bets",
+      "sources": [
+        "pres-desenrola3"
+      ]
+    },
+    {
+      "id": "import-d6e7502e46c9d25b8f58",
+      "quoteSha256": "9dcaf898d61da7c3eb451bd70078d71d94ce3c39dcff6567af911eacf09b9ea4",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "O orçamento da ação específica e todo financiamento do ensino integral são coisas distintas. A proposta de 2027 não destina verba à rubrica exclusiva, mas as diretrizes de 2026 obrigam aplicação mínima de 4% dos recursos do Fundeb em matrículas integrais. A alegação absoluta de zeragem omite essa fonte.",
+      "title": "Orçamento específico e financiamento total do ensino integral",
+      "sources": [
+        "pres-fundeb",
+        "pres-integral-orcamento"
+      ]
+    },
+    {
+      "id": "import-fb9b6332dba6bff45cbe",
+      "quoteSha256": "05192800e7ea6e89063ddd1780196bdfca6904692556f08148e550602ade449e",
+      "speaker": "Lula",
+      "verdict": "Majoritariamente verdadeiro",
+      "explanation": "Em junho de 2026 o TCU registrou 5.600 obras educacionais paralisadas no início da gestão, com retomadas e conclusões posteriores. A ordem de grandeza está documentada; esse estoque reúne tipos de empreendimento e não significa 5.600 creches ou atribuição de toda paralisação exclusivamente ao último presidente.",
+      "title": "Obras educacionais paralisadas no início de 2023",
+      "sources": [
+        "pres-tcu-escolas"
+      ]
+    },
+    {
+      "id": "import-2cd8cc98745ca53964bd",
+      "quoteSha256": "2b7ae19d7561485210658a2fd7c4a4dd6ad7c1c581300479eac8546a240779e9",
+      "speaker": "Lula",
+      "verdict": "Falso",
+      "explanation": "A divulgação do MEC informa queda relativa nacional de 43% no abandono, de 6,4% para 3,6%, não 66% de crianças impedidas de desistir. Redução de uma taxa e porcentagem de todos os estudantes são denominadores diferentes; associação temporal também não prova efeito causal integral do programa.",
+      "title": "Pé-de-Meia e a alegação de redução de abandono em 66%",
+      "sources": [
+        "pres-pede"
+      ]
+    },
+    {
+      "id": "import-d69b2f37ffc3e7586130",
+      "quoteSha256": "9063e9cb7ff85eeb3224e62420f12268c5e80bb9541d7b3d0718449047653891",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Majoritariamente verdadeiro",
+      "explanation": "Em 2022 foi formalizado aumento de 33,24% no piso nacional do magistério, o maior percentual nominal anual desde a implantação do piso. Isso não significa aumento linear de 33% para todos os professores nem pagamento direto da União a todas as redes; o reajuste seguia a política legal do piso.",
+      "title": "Reajuste do piso docente em 2022",
+      "sources": [
+        "pres-piso",
+        "nov-lei-piso"
+      ]
+    },
+    {
+      "id": "import-2b8d0e6c35d933f131b0",
+      "quoteSha256": "565e7041a94a142574fe4c168bae7f75924719eabf17191fb76da058db6fa6c3",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Majoritariamente verdadeiro",
+      "explanation": "A Enap registra, a partir da Pnad 2023, 2,3 milhões de crianças de até três anos sem creche por dificuldade de acesso. Isso sustenta ordem de grandeza acima de um milhão. Não equivale a contagem atualizada de pedidos em fila nem prova a situação de trabalho de cada mãe.",
+      "title": "Demanda não atendida por vagas em creches",
+      "sources": [
+        "pres-creche"
+      ]
+    },
+    {
+      "id": "import-472edb5e8fa4fd805c25",
+      "quoteSha256": "d01639f76a0cf20419d2d3341318291f1e39bdf2014d02bf096936f844a3ba7b",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "Os JEBs ocorreram em setembro de 2026, com 5.417 estudantes das 27 unidades da Federação. Logo, não foram extintos pela gestão atual. Para afirmar redução de porte, seria necessária comparação homogênea de modalidades, idades, vagas e orçamento com as edições anteriores.",
+      "title": "Existência e porte dos Jogos Escolares Brasileiros",
+      "sources": [
+        "pres-jebs"
+      ]
+    },
+    {
+      "id": "import-955a2d7a8c57793db812",
+      "quoteSha256": "9e1f2487111330bbefd624774dfdbf777b01cdccf1b9c2632b68104a68aea7dd",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Inconclusivo",
+      "explanation": "Há atividade remunerada no esporte eletrônico, mas inserir modalidades específicas nos JEBs é proposta futura. Sem regulamento aprovado para a edição prometida, não se verifica a entrega. A realização dos jogos de 2026 está documentada separadamente.",
+      "title": "Proposta de incluir esportes eletrônicos nos JEBs",
+      "sources": [
+        "pres-jebs"
+      ]
+    },
+    {
+      "id": "import-e951f50bcca3970d5f7b",
+      "quoteSha256": "fa19d00454eb01b1a3a96c18bcd730b3c6aea840e078a06b23d8a220056384d3",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Falso",
+      "explanation": "O Pisa 2022 foi aplicado antes da posse de Lula em 2023 e o Inep descreveu estabilidade em relação a 2018. Não corresponde ao pior resultado de toda a série em todas as áreas. Atribuir o exame ao governo seguinte erra a cronologia.",
+      "title": "Pisa 2022 e atribuição ao governo Lula",
+      "sources": [
+        "pres-pisa"
+      ]
+    },
+    {
+      "id": "import-00159cd5494f0b7d7bea",
+      "quoteSha256": "9bb8c29dceba7e39b2adbfc18adb2ea3043120c40b577f06c5f137ca86b91fc0",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Majoritariamente verdadeiro",
+      "explanation": "Lula declarou oposição à redução da maioridade penal em seus mandatos anteriores. Há registro dessa posição, mas a fala não especifica proposta ou declaração recente de 2026; posição histórica não comprova cada instrumento legislativo atual.",
+      "title": "Posição atribuída a Lula sobre maioridade penal",
+      "sources": [
+        "pres-maioridade"
+      ]
+    },
+    {
+      "id": "import-b666882dbf98fff169b2",
+      "quoteSha256": "4cae71e6c1f03079e3c64ea5090a8346f2040ca25e37f0a67d0723b01523f673",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "O governo se opôs ao enquadramento norte-americano de facções como terrorismo, argumentando sobre soberania e instrumentos penais. Isso não significa oposição ao combate a essas organizações: há legislação antifacção e ações de segurança. A distinção entre enquadramento jurídico e repressão é essencial.",
+      "title": "Oposição ao enquadramento de facções como terroristas",
+      "sources": [
+        "pres-terrorismo",
+        "pres-antifaccao"
+      ]
+    },
+    {
+      "id": "import-45d225a78ac8307a5652",
+      "quoteSha256": "2bf9c53809bf07e1acd4caa640a93c60caceef1dceaa0528d8cf1b4d99590d2f",
+      "speaker": "Lula",
+      "verdict": "Majoritariamente verdadeiro",
+      "explanation": "A reportagem identifica Flávio entre os advogados em acórdão do STJ de 2024; a própria defesa confirmou o apoio do senador. A atuação está documentada, mas defender um acusado é exercício regular da advocacia e não prova que o cliente seja culpado ou inocente.",
+      "title": "Atuação de Flávio no processo da morte de Ana Clara",
+      "sources": [
+        "pres-ana"
+      ]
+    },
+    {
+      "id": "import-af6d643f2fde06cad7be",
+      "quoteSha256": "dbd74d3d751aa5e0b24667c0f1d410ae741b326976097b98ecf1bdf51bbf1738",
+      "speaker": "Lula",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "O júri previsto para 21 de outubro foi adiado para maio de 2027, segundo a cobertura do processo. A data foi alterada, mas isso não torna o senador responsável por todo adiamento nem permite chamar a condenação de definitiva antes do julgamento.",
+      "title": "Motivo do adiamento do julgamento do policial",
+      "sources": [
+        "pres-ana-prazo",
+        "pres-ana"
+      ]
+    },
+    {
+      "id": "import-d8fd5fc6e89064082015",
+      "quoteSha256": "6035212912e53916ac466d45526cb0a87f6fd83ddb749c7d584cf0fc5e3e3d64",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Inconclusivo",
+      "explanation": "A presença de facções em um território não demonstra que Lula as defenda. A fala não apresenta conduta, processo ou documento que estabeleça colaboração; oposição a um enquadramento jurídico específico também não prova apoio ao crime.",
+      "title": "Alegação de que Lula defende facções",
+      "sources": [
+        "pres-terrorismo"
+      ]
+    },
+    {
+      "id": "import-ca2527b466b92a066dd3",
+      "quoteSha256": "15e57548aa0e754cfb50cc595690be09134b008a7b3163d8578e04f3e7c49129",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Inconclusivo",
+      "explanation": "O trecho contém manifestação de solidariedade e relato sobre o episódio. Solidariedade não recebe veredito factual, e a versão de confronto exige laudos e autos. O título foi corrigido para evitar apresentar sentimento como uma comprovação sobre a dinâmica dos tiros.",
+      "title": "Solidariedade e versão do episódio da morte de Ana Clara",
+      "sources": [
+        "pres-ana"
+      ]
+    },
+    {
+      "id": "import-52c3893096280faf2d75",
+      "quoteSha256": "8ea12d52389f926913699dd233a0ad0276fa990642011b84a4f623f56adb6bb7",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Inconclusivo",
+      "explanation": "A versão de troca de tiros deve ser confrontada com perícia, depoimentos e decisão judicial. A cobertura do debate não é laudo balístico nem prova de confronto no instante do disparo que atingiu a criança. Sem esses autos, essa dinâmica não ficou confirmada.",
+      "title": "Versão de troca de tiros na morte de Ana Clara",
+      "sources": [
+        "pres-ana"
+      ]
+    },
+    {
+      "id": "import-9dd0fe95598635b2ed88",
+      "quoteSha256": "68c2f240ce982cce147d9aa59d31d1feb652e43e055a992a0dc446d1f26f3d10",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Falso",
+      "explanation": "Falta de vaga não determina soltar todos. A Súmula Vinculante 56 impede cumprimento em regime mais grave por falta de estabelecimento adequado e exige análise judicial das alternativas. Não é ordem geral do Executivo de libertar qualquer pessoa presa.",
+      "title": "Falta de vagas não significa soltura de todos",
+      "sources": [
+        "pres-sv56"
+      ]
+    },
+    {
+      "id": "import-c8399f862a2100259dc4",
+      "quoteSha256": "eddcbfdf20c94b5a0f4473908866ccdcb4b0de13a6282c26de37182b295bb367",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Falso",
+      "explanation": "A audiência de custódia examina legalidade, necessidade da prisão e medidas cautelares; pode manter a pessoa presa. Não concede imunidade a autores de roubo de celular. O projeto foi lançado pelo CNJ em 2015, mas a consequência automática alegada não existe.",
+      "title": "Audiência de custódia e prisão por roubo de celular",
+      "sources": [
+        "pres-custodia"
+      ]
+    },
+    {
+      "id": "import-3ae8a73ab22f8ba5d623",
+      "quoteSha256": "3d15bac843f588f434619372879cf6355e7ae661466184374af4c50ee73f8851",
+      "speaker": "Lula",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "Há registros de contratação da mãe e da mulher de Adriano da Nóbrega no gabinete e de homenagens parlamentares. A legenda troca parentescos e nomes; isso não autoriza identificar a pessoa como mandante da morte de Marielle nem transferir culpa penal por associação.",
+      "title": "Contratações e homenagens ligadas a Adriano da Nóbrega",
+      "sources": [
+        "pres-adriano"
+      ]
+    },
+    {
+      "id": "import-ced76e1896ce2f09c407",
+      "quoteSha256": "3d15bac843f588f434619372879cf6355e7ae661466184374af4c50ee73f8851",
+      "speaker": "Lula",
+      "verdict": "Majoritariamente verdadeiro",
+      "explanation": "Discursos públicos de Flávio na Alerj defenderam a atuação de milícias em determinadas comunidades. Esse registro permite verificar a posição expressa à época, mas não demonstra participação pessoal em organização criminosa ou todo vínculo alegado pelos adversários.",
+      "title": "Discursos de Flávio sobre milícias na Alerj",
+      "sources": [
+        "pres-milicia"
+      ]
+    },
+    {
+      "id": "import-09887668ce635939742d",
+      "quoteSha256": "803088cc5bb992182875547292055db9adf66e3b409cd24f3e429681f604e509",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "É promessa de apoio financeiro e criação de unidades. A Casa da Mulher Brasileira já integra política lançada em 2013; não seria um serviço inventado pela candidatura. Prometer expandir unidades é diferente de comprovar resultado futuro.",
+      "title": "Promessa de apoio à mulher e unidades de atendimento",
+      "sources": [
+        "pres-casa"
+      ]
+    },
+    {
+      "id": "import-dd3425907fcbcd04f909",
+      "quoteSha256": "166a7a796097c56ec811803d4f8843dfab69b3e493ec099ff77fb954338a3ca6",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "A Casa da Mulher Brasileira foi lançada em 2013, no programa Mulher: Viver sem Violência. Se a promessa significa construir novas unidades, é expansão de política existente. A formulação sem esse contexto sugere criação inédita.",
+      "title": "Casa da Mulher Brasileira já existe desde 2013",
+      "sources": [
+        "pres-casa"
+      ]
+    },
+    {
+      "id": "import-aab8f34169be16aec1c9",
+      "quoteSha256": "1a32131d429796810eb4721086a5bb47ffb02841cb64f6a84b9af038362aa2ce",
+      "speaker": "Lula",
+      "verdict": "Inconclusivo",
+      "explanation": "Há disputa documental de posse e ocupação da Ilha Comprida. A reportagem examinada descreve versões conflitantes e um intervalo sem documentação; isso não prova roubo por Flávio ou seu amigo. Não foi localizada decisão criminal que estabeleça a acusação.",
+      "title": "Disputa pela posse de ilha reivindicada por Richarlison",
+      "sources": [
+        "pres-ilha"
+      ]
+    },
+    {
+      "id": "import-5b0f7b7fbb3fa0efb103",
+      "quoteSha256": "0626781a188fbf5970f0a3a26c2acdcd3e1e6252bbc8c4c5001d91c48cf4946f",
+      "speaker": "Lula",
+      "verdict": "Inconclusivo",
+      "explanation": "A alegação de regularização em uma semana exige processo completo da SPU e datas de todos os atos. A documentação jornalística registra controvérsia anterior de décadas, não conclusão segura sobre esse prazo isolado ou favorecimento. O prazo não ficou demonstrado.",
+      "title": "Prazo de regularização da ilha na SPU",
+      "sources": [
+        "pres-ilha"
+      ]
+    },
+    {
+      "id": "import-2ed8382350aeea92605e",
+      "quoteSha256": "b7a69b0093af56421c0779f4070c79a32a069b954504a4856861c4a82ffdc5c1",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Inconclusivo",
+      "explanation": "Não foi apresentada certidão de trânsito em julgado com objeto e partes que encerre todos os direitos disputados. A documentação consultada registra controvérsia sobre posse e regularização. Uma decisão sobre determinado pedido não permite afirmar automaticamente que a ilha nunca pertenceu ao jogador.",
+      "title": "Alegação de decisão definitiva sobre a Ilha Comprida",
+      "sources": [
+        "pres-ilha"
+      ]
+    },
+    {
+      "id": "import-5d90f594b213e21980b7",
+      "quoteSha256": "16b952d2646ac3a2ec56d0db3407047ff7a4e20c7e1bf59e53c22b110be895fe",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Inconclusivo",
+      "explanation": "Amizade, contratação de advogado e participação societária são relações diferentes. Para confirmar os sócios seriam necessárias fichas societárias identificadas por empresa e data. A disputa da ilha não demonstra por si a sociedade atribuída a Eugênio Aragão nem ausência de qualquer relação com Flávio.",
+      "title": "Relações societárias atribuídas a Willer Tomaz",
+      "sources": [
+        "pres-ilha"
+      ]
+    },
+    {
+      "id": "import-a3699903c93993ac5602",
+      "quoteSha256": "fcd6881f5badd0fc1032c9dd4707c4da28e73be25f7a600d68a371dc59d1bf2e",
+      "speaker": "Lula",
+      "verdict": "Inconclusivo",
+      "explanation": "“Pelo que parece” expressa suspeita. Não foi localizada ficha societária ou contrato que comprove sociedade de Flávio com Willer no negócio mencionado. A associação pessoal na disputa da ilha não basta para estabelecer sociedade empresarial.",
+      "title": "Suposta sociedade entre Willer Tomaz e Flávio Bolsonaro",
+      "sources": [
+        "pres-ilha"
+      ]
+    },
+    {
+      "id": "import-bf048f929fd4fb7970d7",
+      "quoteSha256": "6286165eb8f9c4dad1ae0fe89c2d8001454706510840ff3e4435d8a6f727c9eb",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Falso",
+      "explanation": "A PEC de segurança trata de organização, coordenação e competências de órgãos; não propõe extinguir todas as polícias. A leitura do objeto e da tramitação não sustenta a atribuição de que Lula anunciou acabar com a polícia.",
+      "title": "PEC de segurança não extingue as polícias",
+      "sources": [
+        "nov-pec18",
+        "nov-cf"
+      ]
+    },
+    {
+      "id": "import-2331f1a1db2a82937337",
+      "quoteSha256": "50baba2c5a7ce5805fa22b2a3891c7d8862c59bd7c14fb7143f57df460434714",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "A PEC reorganiza competências e coordenação da segurança. Chamar a proposta de instrumento para “controlar as polícias” e a versão parlamentar de “controlar bandidos” é avaliação política; não demonstra finalidade ilícita nem substitui a comparação dos dispositivos aprovados.",
+      "title": "Conteúdo da PEC de segurança e avaliação política",
+      "sources": [
+        "nov-pec18"
+      ]
+    },
+    {
+      "id": "import-d68518416888df47ca67",
+      "quoteSha256": "47202d64c07930746b149a9bc9d02be14f7cba1e3c9180612ba17e129bfe6ff7",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Inconclusivo",
+      "explanation": "Mensagens atribuídas a Vorcaro mencionam intenção de oferecer uma garrafa. Isso não comprova recebimento por Lula, valor efetivamente pago ou contrapartida. A notícia relata negativa do governo; sem recibo, entrega ou decisão comprobatória, a acusação de recebimento não foi confirmada.",
+      "title": "Alegado recebimento de uísque de R$ 500 mil",
+      "sources": [
+        "pres-uisque"
+      ]
+    },
+    {
+      "id": "import-fc5ab6afa97fe7a94438",
+      "quoteSha256": "7e4d3087c2ef955f816e7165bb48e832b47a19531a867a2769026e64800ea60b",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Inconclusivo",
+      "explanation": "Não foi localizado o relatório integral da PF alegado pelo candidato. O relato de uma conclusão sobre origem de um aporte não comprova que toda a produção esteja livre de dinheiro público ou que a investigação tenha sido encerrada. É necessário identificar documento, escopo e data.",
+      "title": "Suposto relatório da PF sobre recursos do filme Dark Horse",
+      "sources": [
+        "pres-filme"
+      ]
+    },
+    {
+      "id": "import-14de104128c0f5bb7aa8",
+      "quoteSha256": "b7648bb3557b1bc2ae38cc4e911708e7d72f694abec89943c40a7dd192589c81",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Inconclusivo",
+      "explanation": "Ausência de contrapartida é conclusão sobre elementos da investigação, não algo comprovado apenas pela declaração do investigado. Sem acesso ao relatório integral atribuído à PF e seu escopo, não se confirma absolvição, arquivamento ou inexistência de qualquer ilícito.",
+      "title": "Suposta conclusão da PF sobre contrapartida pelo filme",
+      "sources": [
+        "pres-filme"
+      ]
+    },
+    {
+      "id": "import-f0b6167c482462b9d95e",
+      "quoteSha256": "bd06a361fdb5c43d2137d593c03cba4345e1b6368e058bc40fb58fa5d8e315f6",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Inconclusivo",
+      "explanation": "Há gravação divulgada e atribuída a Vorcaro, cuja origem e integridade são contestadas. Relatar que a acusação existe é diferente de comprovar entrega de R$ 30 milhões, caixa dois ou recebimento pelo Instituto Lula. O fato financeiro não ficou demonstrado.",
+      "title": "Alegação de R$ 30 milhões ao Instituto Lula",
+      "sources": [
+        "pres-audio"
+      ]
+    },
+    {
+      "id": "import-22ef4846a9527bbce139",
+      "quoteSha256": "2e2a0cb54c19c31c2cc633c77b91f7fd96a4cc0e710bce3f91c88dcfe2cd8504",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Inconclusivo",
+      "explanation": "A acusação soma investimento projetado de fundos e propina alegada de 10%. Não foram localizados, nesta revisão, contratos, desembolsos ou conclusão judicial que comprovem simultaneamente operação, valor e pagamento ilícito. Não se converte uma alegação ou gravação contestada em transação demonstrada.",
+      "title": "Suposta propina em investimentos de fundos no Banco Master",
+      "sources": [
+        "pres-audio"
+      ]
+    },
+    {
+      "id": "import-65e95488880a46643b22",
+      "quoteSha256": "da2c2ba8a1b49bfd460b563d1d90f9c191d8d53381e14f9649715d80fcadc0af",
+      "speaker": "Lula",
+      "verdict": "Inconclusivo",
+      "explanation": "O SRT mistura 1.100 mortes no dia com 600 mil mortes acumuladas e menção à Covaxin. A pesquisa do relato sobre o passeio não permitiu estabelecer, com agenda e documentos da reunião, todas essas conexões e datas. A inconsistência numérica impede conclusão literal segura.",
+      "title": "Passeio de barco, reunião e datas de mortes por Covid",
+      "sources": []
+    },
+    {
+      "id": "import-2655857ac6d83cda94c4",
+      "quoteSha256": "9b31e3cd2191573b9cf9e59fd8ad16a4504628320c3cf8c0825e079eb3ef13c9",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Inconclusivo",
+      "explanation": "O trecho não apresenta a procuração nem matrícula do imóvel. Endereço declarado, valor de mercado, propriedade e vínculo com terceiros são fatos diferentes. Sem esses documentos, não se confirma o valor de R$ 15 milhões nem que o endereço prove patrimônio oculto.",
+      "title": "Endereço em procuração e valor de imóvel atribuído a Lulinha",
+      "sources": []
+    },
+    {
+      "id": "import-a57f266ba2741397adb0",
+      "quoteSha256": "e17195e24bf5cf30f29a6a4467321cd148d499d6fc1de080e0de56b7d75b49c5",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Inconclusivo",
+      "explanation": "Usar um endereço não demonstra propriedade ou sociedade. Para confirmar os vínculos alegados seriam necessárias matrícula, contrato e ficha societária atualizados. A anulação das condenações da Lava Jato também impede tratá-las como prova judicial vigente de patrimônio oculto.",
+      "title": "Imóvel e relação empresarial atribuídos a Lulinha e Jonas Suassuna",
+      "sources": [
+        "pres-lula-stf"
+      ]
+    },
+    {
+      "id": "import-42290fa141edc31a0c48",
+      "quoteSha256": "2f269eecc2375e4f3696e56ae1a53552110bd583b97be3dab6d97eb9efa34d42",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Inconclusivo",
+      "explanation": "A frase remete a documentação não identificada por arquivo, órgão ou processo. Não é possível verificar completude ou conteúdo de um conjunto sem acesso a ele. A declaração foi preservada como fragmento, sem convertê-la em prova de regularidade patrimonial.",
+      "title": "Referência genérica à documentação pessoal",
+      "sources": []
+    },
+    {
+      "id": "import-0a7c5e7be37a77e63095",
+      "quoteSha256": "0392ad8a0a0edbe444489ae6bfa8633f8832bb3b613cd2f0ef3c52c32f2ac121",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "Houve condenações por corrupção e lavagem de dinheiro nos processos do triplex e do sítio; as decisões da Justiça de Curitiba foram anuladas pelo STF. “Condenado por ocultação de patrimônio” sem explicar tipificação, processo e anulação apresenta como vigente uma situação jurídica que mudou.",
+      "title": "Condenações anuladas e alegação de ocultação patrimonial",
+      "sources": [
+        "pres-lula-stf"
+      ]
+    },
+    {
+      "id": "import-e3b21ff92daa6bfc48c3",
+      "quoteSha256": "ad2a514f3845dc3011fb58b537dbe15825bbc3b54b1b3bb9464ea98d55328ce3",
+      "speaker": "Lula",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "A documentação da compra de 2021 aponta cerca de R$ 6 milhões e R$ 3,1 milhões financiados pelo BRB. R$ 10 milhões não é o preço documentado naquela operação; uma avaliação atual exigiria laudo próprio. O financiamento não comprova automaticamente irregularidade na origem dos recursos.",
+      "title": "Valor da casa comprada por Flávio Bolsonaro",
+      "sources": [
+        "pres-casa-flavio"
+      ]
+    },
+    {
+      "id": "import-c0acecbaead8ef684985",
+      "quoteSha256": "0bc69a9f60ea1fcdb9ac82f9d99785e072aa128c3ccd02f2eaaad3e03376452d",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Majoritariamente verdadeiro",
+      "explanation": "Flávio foi eleito deputado estadual em 2002 e senador em 2018, trajetória compatível com aproximadamente 24 anos de atuação política até 2026. Isso não comprova que todo patrimônio decorra dessas rendas ou que tenha exercido atividade empresarial pelo mesmo período.",
+      "title": "Tempo de atuação política e origem de recursos de Flávio",
+      "sources": [
+        "pres-carreira"
+      ]
+    },
+    {
+      "id": "import-f3e1d94aced233f417d2",
+      "quoteSha256": "0efc61b8cafccab5906aa54ccd18a3acade80b68360ccdc2b440e23dc251e55a",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Inconclusivo",
+      "explanation": "A afirmação sobre residência requer endereço e período verificáveis; vizinhança de jogador não demonstra preço do imóvel, propriedade ou irregularidade. A pesquisa não encontrou documentação suficiente para confirmar o endereço específico e as inferências patrimoniais apresentadas.",
+      "title": "Residência de Lulinha na Espanha e comparação com jogadores",
+      "sources": []
+    },
+    {
+      "id": "import-f5cde4181d5a0b3694c8",
+      "quoteSha256": "394995da8a3ee830b1af5d52d4a58e6d8361063a3ca253d2978b4c128b0cce00",
+      "speaker": "Lula",
+      "verdict": "Verdadeiro",
+      "explanation": "A biografia publicada pela Câmara em 2006 registra o primeiro emprego de Lula numa tinturaria aos doze anos. Primeiro trabalho e primeiro vínculo com carteira assinada podem ocorrer em idades diferentes; a fonte sustenta a idade citada, sem certificar todos os relatos profissionais posteriores.",
+      "title": "Idade em que Lula começou a trabalhar",
+      "sources": [
+        "pres-biografia"
+      ]
+    }
+  ]
+}

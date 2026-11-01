@@ -1,0 +1,440 @@
+{
+  "videoId": "RugVB17uRVM",
+  "referenceDate": "2026-10-18",
+  "reviewedAt": "2026-11-01T04:51:00.000Z",
+  "transcriptSha256": "06886cc788a8f883cdf581bd2f54639577c1bf88f94f864fc79200eb3dfe18db",
+  "baselineClaimCount": 74,
+  "reviewMethod": "web-and-document-review",
+  "claims": [
+    {
+      "id": "import-0c74fa8215aa8a7850df",
+      "quoteSha256": "0e2bd002ff4ad721ba59e5870446622999a88fdcaffbf4fad6947ba3c2271cff",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "A Lei Antifacção agravou penas e contém hipóteses de aumento, mas somar ou dobrar penas abstratas não equivale a oitenta anos efetivos de prisão. O art. 75 do Código Penal limita o tempo de cumprimento a quarenta anos, ressalvadas regras de unificação legalmente aplicáveis.",
+      "sources": [
+        "pres-antifaccao",
+        "nov-cp"
+      ]
+    },
+    {
+      "id": "import-514e3accd2be6d51d0b4",
+      "quoteSha256": "9c7da3ed1c4b7b6c3f955cbe0d4cd8046d7dd679159ce456e5f67252f794f478",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "A Súmula Vinculante 56 proíbe regime mais gravoso por falta de estabelecimento adequado e exige alternativas avaliadas judicialmente. Ela não manda libertar indiscriminadamente todos os presos nem constitui política pessoal do presidente.",
+      "sources": [
+        "pres-sv56"
+      ]
+    },
+    {
+      "id": "import-c5e246b12100e938c36c",
+      "quoteSha256": "4978ac55148b7f146898ea18742af3734e79cf396c1dd849abdcce6a63745a98",
+      "speaker": "Lula",
+      "verdict": "Verdadeiro",
+      "explanation": "O art. 144 atribui aos estados polícias civis e militares; a segurança também envolve União e municípios. A fala diz “uma das responsabilidades” dos estados, sem excluir essas competências complementares.",
+      "sources": [
+        "nov-cf"
+      ]
+    },
+    {
+      "id": "import-b5adf6016f5206f1ce80",
+      "quoteSha256": "617e66d7868572036c587fb896766ccc960609e3fb5f6e9f202882fefef40429",
+      "speaker": "Lula",
+      "verdict": "Verdadeiro",
+      "explanation": "O PL 5.582/2025 resultou na Lei 15.358, sancionada em março de 2026, com agravamento de penas para atuação em organizações criminosas. A aprovação é anterior ao debate; sua existência não demonstra, por si, redução já causada na criminalidade.",
+      "sources": [
+        "pres-antifaccao"
+      ]
+    },
+    {
+      "id": "import-304fd5e67c2d4ef0b471",
+      "quoteSha256": "f104550517cbb3fea8abae9442b3b1852a0b1c28253ce68b40ec93f6f0cf45be",
+      "speaker": "Lula",
+      "verdict": "Majoritariamente verdadeiro",
+      "explanation": "S&P e Fitch concederam grau de investimento em 2008; Moody’s, em 2009, durante o segundo governo Lula. O marco ocorreu no intervalo indicado. São avaliações de agências distintas, e não dois degraus necessariamente obtidos numa única escala.",
+      "sources": [
+        "pres-investimento"
+      ]
+    },
+    {
+      "id": "import-e312cecc3a10900b1f41",
+      "quoteSha256": "9c8d16af9f841b6b6c8545bccffb7d371e1f0ff6ad01d692b81147968ae8b0c4",
+      "speaker": "Lula",
+      "verdict": "Inconclusivo",
+      "explanation": "A série oficial registra PIB de 7,5% em 2010, mas o SRT diz “10% e 1/2%”. A discrepância impede atribuir um número literal com segurança sem ouvir o áudio. O dado histórico está verificado; a legenda não foi silenciosamente corrigida.",
+      "sources": [
+        "pres-gdp"
+      ]
+    },
+    {
+      "id": "import-232c927b76f5e1eb0530",
+      "quoteSha256": "067abb2c3713d49d45e4c4709b1650e652c5bf0cb32fb2c43b110d962822f22d",
+      "speaker": "Lula",
+      "verdict": "Falso",
+      "explanation": "O PIB cresceu acima de 3% em anos entre a saída de Lula em 2010 e o retorno em 2023, incluindo 2011 e 2021. A afirmação de exclusividade é refutada pela série histórica, independentemente de revisões pontuais de valores.",
+      "sources": [
+        "pres-gdp"
+      ]
+    },
+    {
+      "id": "import-658f778ca5f3f490b5a5",
+      "quoteSha256": "11d6aeada4e8311d62f4224314f705c31edd0c67ec2abc8a607511d72ded1e31",
+      "speaker": "Lula",
+      "verdict": "Majoritariamente verdadeiro",
+      "explanation": "O Ministério do Empreendedorismo informou em julho de 2026 que medidas alcançam mais de dezessete milhões de MEIs. Isso sustenta a ordem de grandeza, mas não reproduz uma extração cadastral na data exata que certifique 17,5 milhões de registros ativos.",
+      "sources": [
+        "pres-meis17"
+      ]
+    },
+    {
+      "id": "import-279a9ca4388025d99edf",
+      "quoteSha256": "efd15a787f515a4490ab2969a8123ac90594e0ca8738404b99a74cc0823987eb",
+      "speaker": "Lula",
+      "verdict": "Inconclusivo",
+      "explanation": "O Banco Central documenta passivos e pagamentos ao FMI, inclusive quitação antecipada em 2005. Para conferir US$ 30 bilhões na posse é preciso saldo, moeda de conversão e data de referência; pagamentos de um ano não confirmam automaticamente o estoque alegado.",
+      "sources": [
+        "pres-fmi"
+      ]
+    },
+    {
+      "id": "import-fde2219e41c2d0b47ba2",
+      "quoteSha256": "c489752083f17668a51d236a321ea80d5f8014a9b2c29f5c72c39bb0f699803c",
+      "speaker": "Lula",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "O pagamento antecipado ao FMI ocorreu em 2005; as reservas fecharam 2010 em US$ 288,6 bilhões, segundo o Banco Central. US$ 270 bilhões não é o saldo de encerramento nem todo o acréscimo no mandato: trata-se de grandezas e datas diferentes.",
+      "sources": [
+        "pres-fmi",
+        "pres-reserva"
+      ]
+    },
+    {
+      "id": "import-f4ec250cc5582e6bd169",
+      "quoteSha256": "638f3dd4e9180905507e6c2d5c2a5d96a357ebd416d43419100c9eb7a87be1ff",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Inconclusivo",
+      "explanation": "Uma queda nos contratos futuros precisa de vencimento, cotação inicial e final e distinguir porcentagem de ponto percentual. A pesquisa não encontrou série identificada que reproduza os 2% e isole a eleição como causa. Juros futuros não são a própria Selic.",
+      "sources": [
+        "pres-copom",
+        "pres-focus"
+      ]
+    },
+    {
+      "id": "import-968cab054237b042f081",
+      "quoteSha256": "12bd6be42b90b500bed6d94317f37d75d1a270a06db852c7266838a81530e07b",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Falso",
+      "explanation": "Em fevereiro de 2026, a PF pediu quebra de sigilos de Lulinha; em agosto houve nova investigação autorizada pelo STF. Portanto, não é correto afirmar que a PF jamais foi atrás dele. Investigar não significa comprovar culpa.",
+      "sources": [
+        "pres-filho-sigilo",
+        "pres-filho-pf"
+      ]
+    },
+    {
+      "id": "import-adc9dc2ba243ec911fbd",
+      "quoteSha256": "b77916a54b30867ebdd56a10a82228428fe76c6694b086919c671708dcbdec2a",
+      "speaker": "Lula",
+      "verdict": "Inconclusivo",
+      "explanation": "A legenda diz R$ 100 bilhões, enquanto o título herdado dizia R$ 6 bilhões. A AGU documenta pedido de bloqueio de R$ 3,79 bilhões, que também não é dinheiro recuperado. Sem áudio e discriminação dos valores, não se confirma a arrecadação alegada.",
+      "sources": [
+        "pres-agu"
+      ]
+    },
+    {
+      "id": "import-0cf36ad7e7dc45b7c6a5",
+      "quoteSha256": "41e91e21aaa5f96a933c9d672ca0ef59d5d8b636dd7f7bd800905b959477e786",
+      "speaker": "Lula",
+      "verdict": "Inconclusivo",
+      "explanation": "A Previdência informou R$ 3,2 bilhões ressarcidos até junho de 2026. O dado comprova devoluções, mas não permite confirmar exatamente R$ 3,5 bilhões na data do debate sem balanço posterior comparável. Pedido de ressarcimento e valor pago são diferentes.",
+      "sources": [
+        "pres-inss"
+      ]
+    },
+    {
+      "id": "import-98938abd904437c06fb2",
+      "quoteSha256": "38737ebe679a4f95621296bb974ccc90869e44130a1f5e95a5ddf157f000bb97",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Inconclusivo",
+      "explanation": "A reportagem confirma circulação de gravação atribuída a Vorcaro, contestada quanto à origem e integridade. Isso documenta a acusação; não comprova pagamento ilícito de R$ 30 milhões nem recebimento por Lula ou seu instituto.",
+      "sources": [
+        "pres-audio"
+      ]
+    },
+    {
+      "id": "import-0b3b83f44d2d8518d23b",
+      "quoteSha256": "5f2ffc9df7d1d5243571f6a923e98ca314992589dee5820d279af236a219676f",
+      "speaker": "Lula",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "A compra de 2021 foi registrada por cerca de R$ 6 milhões, com financiamento de R$ 3,1 milhões pelo BRB. Esse empréstimo não é pagamento inteiramente à vista, e R$ 10 milhões não é o preço da escritura. Vínculo entre bancos não prova crime na operação particular.",
+      "sources": [
+        "pres-casa-flavio"
+      ]
+    },
+    {
+      "id": "import-45f4c75c2a73ae75d4e8",
+      "quoteSha256": "896d770d7f27aaae943d92c11517d28436746bb2aeb8d6ef2796fa12050ef2c3",
+      "speaker": "Lula",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "O pacote aprovado remite débitos federais de MEIs conforme critérios, com valores divulgados que variam segundo estágio e cesta de dívidas. A redação do SRT não preserva a cifra com clareza; não se trata de perdão irrestrito de todas as obrigações de todo MEI.",
+      "sources": [
+        "pres-mei",
+        "pres-tarifa"
+      ]
+    },
+    {
+      "id": "import-f612f7d405088fbaacc7",
+      "quoteSha256": "0177f8c5a0d95a8014d36daad924326fa4a620a82630488d3e622a266ef09ca3",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Majoritariamente verdadeiro",
+      "explanation": "No governo Bolsonaro, o Auxílio Brasil chegou a R$ 600 em agosto de 2022. O adicional estava previsto até dezembro daquele ano; não era ainda uma garantia permanente no formato posterior do Bolsa Família.",
+      "sources": [
+        "pres-auxilio"
+      ]
+    },
+    {
+      "id": "import-c929085ebc129cfe85df",
+      "quoteSha256": "b280fd24e9fd0a13b75d4080d92090f2e04d052a3483c5c0965978fe5d74b97b",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "R$ 190 era média do Bolsa Família em determinado período, não valor universal. O Auxílio Brasil passou por etapa de R$ 400 antes dos R$ 600 de agosto de 2022. Comparar extremos oculta essa sequência e a natureza temporária do adicional original.",
+      "sources": [
+        "pres-auxilio"
+      ]
+    },
+    {
+      "id": "import-f06a321e5f6709e6c10c",
+      "quoteSha256": "10788d7999b3c9ecc0d7e4f0270d73e34e4e411128409ee4fb356b7374068ce8",
+      "speaker": "Lula",
+      "verdict": "Majoritariamente verdadeiro",
+      "explanation": "A atuação de Flávio na defesa do policial é identificada em acórdão do STJ e foi reconhecida pela defesa. O cliente era acusado da morte de Ana Clara. Atuar em recurso não equivale a decisão de soltura do senador nem substitui julgamento da culpa.",
+      "sources": [
+        "pres-ana"
+      ]
+    },
+    {
+      "id": "import-9d4b3f8ea9500d86fef6",
+      "quoteSha256": "abcde8e03337c90f99c93af106e9502187abcc29ab24def255f60103144af4ec",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "O Anuário 2026 não sustenta aumento uniforme de toda criminalidade: homicídios, roubos, furtos e violência contra mulheres têm trajetórias diferentes. A generalização “explodiu” exige indicar crime, taxa, período e base; não se atribui toda variação ao presidente.",
+      "sources": [
+        "pres-fbsp"
+      ]
+    },
+    {
+      "id": "import-db9bfaf44010e727cdbe",
+      "quoteSha256": "e4c850b2e186a538d8ac579462359cbc8e8d81291a8f4e37c387c4df76618406",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "O percentual deriva de votos válidos em seções de unidades prisionais e socioeducativas, que também podem receber servidores. Não representa toda população presa; condenados definitivamente têm direitos políticos suspensos. O arredondamento não resolve a troca do universo medido.",
+      "sources": [
+        "pres-presos-voto",
+        "nov-cf"
+      ]
+    },
+    {
+      "id": "import-0de3f8552c16c774c54d",
+      "quoteSha256": "da4dc69548cb3edea49b22921bcba1ae4e21118c60a8bbc0b420b034f1e7fd54",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Falso",
+      "explanation": "Lula teve condenações em primeira e segunda instâncias, com recursos no STJ; o STF não o condenou nesses processos e anulou as decisões da vara incompetente. Anulação processual não é absolvição de mérito, mas tampouco permite afirmar condenação em todas as instâncias.",
+      "sources": [
+        "pres-lula-stf"
+      ]
+    },
+    {
+      "id": "import-8ec622c7f1e7f96f9f98",
+      "quoteSha256": "3fc572ca9bc1ded8826bedd0098817937b49b7cceec85979fc3d0188e8c3fe5d",
+      "speaker": "Lula",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "Foram contratadas a mãe e a mulher de Adriano, não a irmã. A confirmação desses vínculos não prova que ele fosse mandante do assassinato de Marielle nem participação de Flávio no crime. A citação mistura parentesco e acusação criminal não demonstrada.",
+      "sources": [
+        "pres-adriano"
+      ]
+    },
+    {
+      "id": "import-a4f2fa663e32950e5950",
+      "quoteSha256": "cf4b99cb02fc251c6e1416ac8353165bacc31c7a1825cf06bcde024b7ac8f725",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "Feminicídio, homicídio de mulher e total de mulheres assassinadas não são indicadores idênticos. O recorde de feminicídios não demonstra recorde histórico de todas as mortes violentas femininas. A afirmação precisa definir o indicador e o período.",
+      "sources": [
+        "pres-fbsp"
+      ]
+    },
+    {
+      "id": "import-46d0c2b0de5950179244",
+      "quoteSha256": "7baa16319cf9f492818c4d97f03cda7f31670249fd4f14aca2f0692151cce9e6",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Majoritariamente verdadeiro",
+      "explanation": "O Anuário 2026 documenta crescimento de registros de violência doméstica e lesão contra mulheres. “Espancamento” não é indicador único e pode misturar notificações distintas. A alta de registros também não mede, isoladamente, responsabilidade causal exclusiva do governo federal.",
+      "sources": [
+        "pres-fbsp"
+      ]
+    },
+    {
+      "id": "import-5c0a2eba3304a144c710",
+      "quoteSha256": "dc0340b89cfc826dda4138022ab9aa796552a58e56eebce83c2b50c684b592ed",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Falso",
+      "explanation": "Os cerca de R$ 7 bilhões correspondem a viagens de toda a estrutura federal no período comparado, não exclusivamente a Lula e Janja. A consulta discriminada por órgão feita pela Lupa mostra a troca de universo. Atribuir a soma à primeira-dama está errado.",
+      "sources": [
+        "pres-janja"
+      ]
+    },
+    {
+      "id": "import-67a404127fa0bb965c0e",
+      "quoteSha256": "61e82d4d7ae4ae2e38f50c41b0fb6b51e3c5d843a065f4591bf6f2950f91ce5c",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "É promessa de integrar dados, mas a Rede Nacional de Dados em Saúde já está regulamentada e permite interoperabilidade. Propor ampliar a integração é diferente de criar do zero esse tipo de prontuário; cobertura efetiva nacional não decorre só de existir a norma.",
+      "sources": [
+        "pres-susdigital"
+      ]
+    },
+    {
+      "id": "import-33f292ac5efed05723f6",
+      "quoteSha256": "f3f85dc9903c6476dd3d446a09ce3089b497fc11ceabe442b76383c9aff81b2c",
+      "speaker": "Lula",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "A legislação restringe saídas temporárias, mas direitos de execução penal dependem da data do delito, regime e aplicação da lei no tempo. Não se pode concluir proibição retroativa e universal para qualquer condenado pelas categorias citadas.",
+      "sources": [
+        "pres-saidinha"
+      ]
+    },
+    {
+      "id": "import-b1222542c69d03119a47",
+      "quoteSha256": "a948a70bf2a7365b14ae05d24dfceb58b83f0b50ad9311f092aa6c04cf6b5823",
+      "speaker": "Lula",
+      "verdict": "Inconclusivo",
+      "explanation": "A comparação requer reproduzir o mesmo subgrupo do IPCA e as mesmas janelas temporais. Alimentação no domicílio e alimentação e bebidas não são equivalentes; 2026 ainda não estava encerrado. A pesquisa não reproduziu 56,17% e 13% em bases idênticas.",
+      "sources": [
+        "pres-inflacao-br"
+      ]
+    },
+    {
+      "id": "import-702af0cfadd2498cc181",
+      "quoteSha256": "43dd4271eff1f7d236454f5cf2ba037bb00c30997ff8d68246f0a21788594c05",
+      "speaker": "Lula",
+      "verdict": "Inconclusivo",
+      "explanation": "Cestas do Dieese variam por capital e mês; é necessário definir salário bruto ou líquido, cesta e datas. Sem essa base, 1,8 e 2,2 não representam uma medida nacional única. A valorização do mínimo não certifica esses dois quocientes.",
+      "sources": [
+        "pres-cesta"
+      ]
+    },
+    {
+      "id": "import-7c9aae14a4d8ffcac109",
+      "quoteSha256": "08517e4bfb93b1e83039b8b4763d1e3ad0a6ad760ac5266e2653c0939508d67b",
+      "speaker": "Lula",
+      "verdict": "Majoritariamente verdadeiro",
+      "explanation": "O Ministério da Saúde registrou cerca de 27 mil profissionais em junho de 2026 e recuperação do programa após o menor contingente de 2022. O SRT diz 2003, mas o Mais Médicos foi criado em 2013: a data literal está corrompida e não foi tratada como fato.",
+      "sources": [
+        "pres-medicos"
+      ]
+    },
+    {
+      "id": "import-2f0bf355095fda09411a",
+      "quoteSha256": "41a498ab60e2dd0eac98a1146880aa872c418f36f474bea7b3ea2fa90afeb021",
+      "speaker": "Lula",
+      "verdict": "Inconclusivo",
+      "explanation": "A série registra crescimento de 3,4% para o PIB total de 2024, não permite atribuir automaticamente o mesmo número ao PIB industrial. O trecho não fixa ano e pode conter erro de legenda. A conclusão exige identificar a série setorial e o período.",
+      "sources": [
+        "pres-gdp"
+      ]
+    },
+    {
+      "id": "import-8d1053f7d7cd6574c905",
+      "quoteSha256": "e6a9c700d27b1db03f2310bb5e89dc793689e2bbb1d2c3e334bf1d4f52581400",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "O governo brasileiro se opôs ao enquadramento de facções como terrorismo pelos EUA por argumentos jurídicos e de soberania. Essa posição não comprova defesa das atividades criminosas do PCC ou do Comando Vermelho. A afirmação converte disputa de instrumento penal em apoio ao crime.",
+      "sources": [
+        "pres-terrorismo",
+        "pres-antifaccao"
+      ]
+    },
+    {
+      "id": "import-41d3ea42deb876adc62e",
+      "quoteSha256": "228a5e6d8ec3fea9d39d97dd1201c796646bccdfd5d141da1a0926dabb44d81d",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Falso",
+      "explanation": "Abuso sexual de criança continua crime no Código Penal e no ECA; reconhecer transtorno clínico em determinado caso não extingue responsabilidade penal. A PF também realizou operações contra exploração sexual infantil em 2026. Não há norma governamental que transforme abuso em conduta não criminosa.",
+      "sources": [
+        "nov-cp",
+        "pres-abuso"
+      ]
+    },
+    {
+      "id": "import-b07a4395211f3d8e32ea",
+      "quoteSha256": "54e33fe883239e81c6ede774d29811c431896c9f870e87a6ab318a03cd9c031a",
+      "speaker": "Flávio Bolsonaro",
+      "verdict": "Falso",
+      "explanation": "O Celular Seguro tem ações documentadas de bloqueio, identificação e recuperação. Elas não demonstram eliminação do mercado ilegal, mas contradizem a ideia de inexistência de qualquer combate à circulação de aparelhos subtraídos.",
+      "sources": [
+        "pres-celular"
+      ]
+    },
+    {
+      "id": "import-c2d55ee7bb31ef30a2fa",
+      "quoteSha256": "c2f24703a5b11dec40371a75070d6bdd77a52a9a1fd9c51d6e768b8568dbcf08",
+      "speaker": "Lula",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "O Simples Nacional foi instituído pela LC 123/2006 sob Lula; a Lei de Liberdade Econômica é de 2019, sob Bolsonaro. A citação completa reúne medidas de governos diferentes e não deve atribuir todas a uma única administração.",
+      "sources": [
+        "pres-simples",
+        "pres-liberdade"
+      ]
+    },
+    {
+      "id": "import-859d59e94cfaef22592f",
+      "quoteSha256": "efce3184af662889e139f902acc0b0d8a88986406b0b7d04d3b467781e1f8c24",
+      "speaker": "Lula",
+      "verdict": "Verdadeiro",
+      "explanation": "A LC 128/2008 criou o regime do microempreendedor individual, com vigência em 2009, durante o segundo governo Lula. A autoria institucional envolve Executivo e Congresso; o marco legal sustenta a cronologia citada.",
+      "sources": [
+        "pres-mei-lei"
+      ]
+    },
+    {
+      "id": "import-1c6bfd335b595b5bf35d",
+      "quoteSha256": "6224a9e477f3c93ea91a7a3c0da5287432e4a618fab1d30ecdea7e9a379f03a1",
+      "speaker": "Lula",
+      "verdict": "Falso",
+      "explanation": "Em 2022, o governo central registrou superávit primário de R$ 59,7 bilhões, não déficit primário de 2,8% do PIB. Resultado nominal inclui juros e é outra medida. Sem fixar conceito e ano, a fala troca indicadores fiscais.",
+      "sources": [
+        "pres-fiscal22"
+      ]
+    },
+    {
+      "id": "import-a07ab7dc2fdf57499ea5",
+      "quoteSha256": "f85e512cd06d91597fcbdf4eaca262f4c158b2d34fa08d0d70435ebf983d20d5",
+      "speaker": "Lula",
+      "verdict": "Majoritariamente verdadeiro",
+      "explanation": "O PLOA 2027 prevê R$ 18,6 bilhões de superávit primário antes dos ajustes para a meta, perto da ordem de 0,1% do PIB. É projeção orçamentária, não resultado já realizado; o indicador ajustado para a meta é diferente.",
+      "sources": [
+        "pres-ploa"
+      ]
+    },
+    {
+      "id": "import-42dd435dcaf69ca548dc",
+      "quoteSha256": "03721aa93d9205cd6a60a57c8ce73178b7dd7fc19eb4480b5a12b1893e232030",
+      "speaker": "Lula",
+      "verdict": "Falso",
+      "explanation": "Já houve orçamentos e resultados primários superavitários, inclusive em 2022. Apresentar projeção positiva em 2026 não é a primeira ocorrência histórica. O fragmento foi interpretado no contexto da frase anterior sobre superávit.",
+      "sources": [
+        "pres-fiscal22",
+        "pres-ploa"
+      ]
+    },
+    {
+      "id": "import-f23ad14b80a4350c83eb",
+      "quoteSha256": "0a6e818025a3af400272c14781caafcafdc8fd3f41f1628316abbd0564e9accc",
+      "speaker": "Lula",
+      "verdict": "Impreciso ou fora de contexto",
+      "explanation": "Os governos Lula de 2003 a 2010 registraram superávits primários, mas a exclusividade depende de conceito e série: outros presidentes também tiveram períodos integralmente superavitários no mesmo indicador. Superávit primário não significa saldo nominal positivo depois dos juros.",
+      "sources": [
+        "pres-historico-fiscal"
+      ]
+    }
+  ]
+}

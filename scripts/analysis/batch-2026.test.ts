@@ -6,7 +6,7 @@ import { parseTranscript } from '../../src/lib/subtitles.ts'
 import { buildEditorialDebate } from './editorial.ts'
 
 const readJson = (path: string) => JSON.parse(readFileSync(path, 'utf8'))
-const manifest = ['batch-2026-10-30', 'batch-2026-10-30-extra'].flatMap((batch) =>
+const manifest = ['batch-2026-10-30', 'batch-2026-10-30-extra', 'batch-2026-11-01'].flatMap((batch) =>
   readJson(`reviews/${batch}/manifest.json`).map((entry: { videoId: string }) => ({ ...entry, batch })),
 ) as Array<{
   videoId: string
@@ -18,13 +18,14 @@ const sources = {
   ...readJson('reviews/sources-2025.json'),
   ...readJson('reviews/sources-2026-10-30.json'),
   ...readJson('reviews/sources-2026-10-30-extra.json'),
+  ...readJson('reviews/sources-2026-11-01.json'),
 }
 const load = (id: string) => {
   const review = readJson(`reviews/${id}.json`)
   return buildEditorialDebate(review, readFileSync(`requests/${id}.srt`, 'utf8'), sources)
 }
 
-describe('acervo dos lotes fornecidos em outubro de 2026', () => {
+describe('acervo dos lotes fornecidos em outubro e novembro de 2026', () => {
   it.each(manifest)('publica a íntegra fornecida e decisões reproduzíveis de $videoId', ({ videoId, sha256, cueCount, batch }) => {
     const srt = readFileSync(`requests/${videoId}.srt`, 'utf8')
     const cues = parseTranscript(srt)
@@ -35,7 +36,7 @@ describe('acervo dos lotes fornecidos em outubro de 2026', () => {
     expect(cues).toHaveLength(cueCount)
     expect(review.scannedThrough).toBe(cueCount)
     expect(review.referenceDate).toBe(metadata.microformat.playerMicroformatRenderer.publishDate.slice(0, 10))
-    if (batch === 'batch-2026-10-30-extra') {
+    if (batch === 'batch-2026-10-30-extra' || batch === 'batch-2026-11-01') {
       expect(Math.abs(Number(metadata.videoDetails.lengthSeconds) - cues.at(-1)!.end)).toBeLessThan(21)
     }
     expect(result.report.coverage).toMatchObject({
@@ -125,5 +126,29 @@ describe('acervo dos lotes fornecidos em outubro de 2026', () => {
     expect(police.explanation).toContain('anulado a absolvição')
     expect(report.claims.find((claim) => claim.cueStart === 3535)?.explanation).toContain('não comprova automaticamente denunciação caluniosa')
     expect(report.claims.find((claim) => claim.cueStart === 2029)?.verdict).toBe('Falso')
+  })
+
+  it('alinha a descoberta do SRY à citação e preserva a exceção do CFM para tratamentos iniciados', () => {
+    const { report } = load('B3wbe4ctywE')
+    const gene = report.claims.find((claim) => claim.title === 'O gene SRY foi identificado em 1990')!
+    expect(gene.quote).toContain('descobriu nos anos 90')
+    const previousRule = report.claims.find((claim) => claim.cueStart === 1265)!
+    expect(previousRule.explanation).toContain('preservando situações já em tratamento')
+  })
+
+  it('não confunde política educacional com corrente pedagógica e cita o piso no trecho correto', () => {
+    const { report } = load('KMlx9hK1EH4')
+    const friedman = report.claims.find((claim) => claim.cueStart === 1003)!
+    expect(friedman.verdict).toBe('Inconclusivo')
+    expect(friedman.explanation).toContain('não equivale a uma teoria pedagógica')
+    expect(report.claims.find((claim) => claim.cueStart === 1085)?.quote).toContain('1/3 dessa jornada')
+    expect(report.claims.find((claim) => claim.cueStart === 943)?.explanation).toContain('4.867,77')
+  })
+
+  it('preserva a ironia e não converte anulação em absolvição de mérito', () => {
+    const { report } = load('5rseCwwnuYQ')
+    const courts = report.claims.find((claim) => claim.cueStart === 1794)!
+    expect(courts.explanation).toContain('irônica')
+    expect(courts.explanation).toContain('Anulação e absolvição de mérito')
   })
 })

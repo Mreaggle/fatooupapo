@@ -85,7 +85,7 @@ npm run build
 npm run test:e2e
 ```
 
-Execute os comandos na raiz do repositório. O primeiro reproduz decisões já revisadas, confere o hash do SRT e gera os três relatórios e transcrições; não consulta a IA nem pesquisa fatos novos. Consulte o [registro das revisões](../reviews/README.md) para datas, exclusões, limitações e integridade dos arquivos.
+Execute os comandos na raiz do repositório. O primeiro reproduz os inventários já revisados, confere o hash de cada SRT e gera os relatórios e transcrições correspondentes; não consulta a IA nem pesquisa fatos novos. Consulte o [registro das revisões](../reviews/README.md) para datas, exclusões, limitações e integridade dos arquivos.
 
 ## Publicação
 
@@ -95,7 +95,7 @@ O workflow `analyze-video.yml` inicia ao abrir/reabrir um pedido e verifica a fi
 
 ## Acervos importados e gráficos
 
-Os debates da Band (`RugVB17uRVM`) e Globo (`6BBZWwq2juE`) foram importados do projeto [Quem Mentiu](https://mreaggle.github.io/quemmentiu/), com 74 e 175 afirmações, respectivamente, após alinhar os SRTs e reunir duplicatas. As legendas integrais estão em `requests/` e `transcripts/`. O registro editorial em `imports/quemmentiu/` conserva os intervalos, as exclusões e os agrupamentos; a importação não gera novas apurações independentes. Para reproduzir decisões já conferidas: `node scripts/import-quemmentiu.mjs --reviewed`.
+Os debates da Band (`RugVB17uRVM`) e Globo (`6BBZWwq2juE`) foram importados do projeto [Quem Mentiu](https://mreaggle.github.io/quemmentiu/), com 74 e 175 afirmações, respectivamente, após alinhar os SRTs e reunir duplicatas. As legendas integrais estão em `requests/` e `transcripts/`. O registro em `imports/quemmentiu/` conserva intervalos, exclusões e agrupamentos. Em 1º/11/2026, a [reapuração documental](../reviews/presidential-2026-11-01/README.md) substituiu as 133 pendências genéricas e revisou outros 52 pontos com pesquisa própria na web. Para reproduzir: `node scripts/import-quemmentiu.mjs --reviewed`. O comando aplica as decisões explícitas de `reviews/presidential-2026-11-01/`, verificando hashes do SRT e das citações; não pesquisa fatos durante a geração. Os 64 itens sem decisão nova mantêm a conclusão editorial atribuída ao veículo.
 
 Cada relatório apresenta barras por classificação e um medidor por debatedor. O medidor usa Fatos ÷ (Fatos + Papos), incluindo “majoritariamente” nos grupos; imprecisos e inconclusivos ficam fora do denominador. Uma afirmação conta uma vez. Toda afirmação com locutor detectado, indicado pelas fontes ou revisado localmente entra nos gráficos do respectivo debatedor. A precisão média estimada de identificação é a média aritmética de todos os índices textuais disponíveis para as falas contabilizadas desse locutor, incluindo imprecisas e inconclusivas. A média não pondera as classificações factuais. Fontes/revisões sem índice não recebem um valor artificial; ao trocar uma autoria, o índice original não é transferido à outra pessoa. O recorte parcial e as limitações permanecem visíveis.
 

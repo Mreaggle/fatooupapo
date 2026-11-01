@@ -1,0 +1,38 @@
+[
+  {
+    "videoId": "KMlx9hK1EH4",
+    "srtPath": "requests/KMlx9hK1EH4.srt",
+    "sha256": "79d5459d8494a6db923ea98f3fe2d8b599a397fbe52b8ea3d7d54c85e0aa1ebc",
+    "cueCount": 2074,
+    "firstTiming": "00:00:00,293 --> 00:00:06,573",
+    "lastTiming": "03:18:20,573 --> 03:18:55,253",
+    "status": "reviewed",
+    "inventoryCount": 68,
+    "publishedClaimCount": 60,
+    "reviewedAt": "2026-11-01T04:50:57.489Z"
+  },
+  {
+    "videoId": "5rseCwwnuYQ",
+    "srtPath": "requests/5rseCwwnuYQ.srt",
+    "sha256": "1a2787403200a5d822ce244485709d1842d79eb98842b1174ecb7b64298ab58c",
+    "cueCount": 3123,
+    "firstTiming": "00:00:00,000 --> 00:00:02,040",
+    "lastTiming": "01:56:41,960 --> 01:56:44,240",
+    "status": "reviewed",
+    "inventoryCount": 57,
+    "publishedClaimCount": 57,
+    "reviewedAt": "2026-11-01T04:50:57.494Z"
+  },
+  {
+    "videoId": "B3wbe4ctywE",
+    "srtPath": "requests/B3wbe4ctywE.srt",
+    "sha256": "1b5810a6b8c5514e5e55e2e56693ad57567e7747fdd02f0700c0517149151b80",
+    "cueCount": 3785,
+    "firstTiming": "00:00:00,080 --> 00:00:02,240",
+    "lastTiming": "02:31:08,279 --> 02:31:10,600",
+    "status": "reviewed",
+    "inventoryCount": 66,
+    "publishedClaimCount": 59,
+    "reviewedAt": "2026-11-01T04:50:57.498Z"
+  }
+]
