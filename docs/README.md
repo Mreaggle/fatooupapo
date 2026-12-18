@@ -1,6 +1,6 @@
 # Documentação
 
-Para conhecer a plataforma e consultar debates, comece pelo [README principal](../README.md) ou [abra o Fato ou Papo](https://mreaggle.github.io/fatooupapo/).
+Para conhecer a plataforma e consultar debates, comece pelo [README principal](../README.md) ou [abra o Fato ou Papo](https://mreaggle.com/fatooupapo/).
 
 ## Para entender o projeto
 

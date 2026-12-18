@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://mreaggle.github.io/fatooupapo/"><img src="docs/images/readme-cover.svg" alt="Fato ou Papo — Entre a fala e os fatos" width="960" /></a>
+  <a href="https://mreaggle.com/fatooupapo/"><img src="docs/images/readme-cover.svg" alt="Fato ou Papo — Entre a fala e os fatos" width="960" /></a>
 </p>
 
 <p align="center">
@@ -8,8 +8,8 @@
 </p>
 
 <p align="center">
-  <a href="https://mreaggle.github.io/fatooupapo/"><strong>Acessar a plataforma ↗</strong></a>
-  &nbsp; · &nbsp; <a href="https://mreaggle.github.io/fatooupapo/#acervo">Pesquisar no acervo</a>
+  <a href="https://mreaggle.com/fatooupapo/"><strong>Acessar a plataforma ↗</strong></a>
+  &nbsp; · &nbsp; <a href="https://mreaggle.com/fatooupapo/#acervo">Pesquisar no acervo</a>
   &nbsp; · &nbsp; <a href="#como-ler-os-resultados">Entender os resultados</a>
 </p>
 
@@ -39,7 +39,7 @@ Uma frase pode soar convincente e ainda misturar números, omitir um recorte ou 
 
 ## Encontre uma checagem
 
-1. **[Pesquise no acervo](https://mreaggle.github.io/fatooupapo/#acervo)** pelo título do vídeo ou pelo canal.
+1. **[Pesquise no acervo](https://mreaggle.com/fatooupapo/#acervo)** pelo título do vídeo ou pelo canal.
 2. **Abra uma checagem publicada.** A consulta é gratuita e não consome créditos.
 3. **Explore as falas e fontes.** Use a busca, confira os gráficos e ouça os trechos que quiser. Cada relatório informa sua cobertura em **Cobertura e origem**.
 
@@ -74,6 +74,6 @@ Encontrou um erro? [Abra um relato](https://github.com/Mreaggle/fatooupapo/issue
 
 <p align="center">
   <strong>Confira a fala. Leia o contexto. Abra a fonte.</strong><br />
-  <a href="https://mreaggle.github.io/fatooupapo/">Fato ou Papo ↗</a>
+  <a href="https://mreaggle.com/fatooupapo/">Fato ou Papo ↗</a>
   &nbsp; · &nbsp; <a href="docs/README.md">Documentação do projeto</a>
 </p>

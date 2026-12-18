@@ -6,7 +6,7 @@ Plataforma de checagem de afirmações em vídeos do YouTube. React, TypeScript,
 
 A parte inferior da página inicial mostra todos os debates publicados, consultados no índice do acervo e ordenados por data de análise. O carrossel de destaque mantém os seis mais recentes. A opção “Pesquisar no acervo” leva à galeria, cuja busca filtra títulos e canais sem distinguir maiúsculas ou acentos; palavras podem ser combinadas em qualquer ordem. Cada cartão abre o relatório e informa sua cobertura, sem consumir créditos ou fazer chamadas à IA.
 
-Plataforma publicada: https://mreaggle.github.io/fatooupapo/
+Plataforma publicada: https://mreaggle.com/fatooupapo/
 
 Tipografia: AnthropicSerif variável em títulos, citações e destaques, com versões Roman e Italic hospedadas localmente. Pesos, contextos e origem dos arquivos em [tipografia](TYPOGRAPHY.md).
 
@@ -23,7 +23,7 @@ Locutores são sugeridos por regras determinísticas de autoapresentação e pas
 - `mvp/*.srt` — arquivo original fornecido, preservado.
 - `mvp/q4T7plSBdJE.review.mjs` — decisões editoriais e referências usadas na primeira revisão.
 
-Link compartilhável: https://mreaggle.github.io/fatooupapo/?v=q4T7plSBdJE
+Link compartilhável: https://mreaggle.com/fatooupapo/?v=q4T7plSBdJE
 
 ## Desenvolvimento
 
@@ -95,7 +95,7 @@ O workflow `analyze-video.yml` inicia ao abrir/reabrir um pedido e verifica a fi
 
 ## Acervos importados e gráficos
 
-Os debates da Band (`RugVB17uRVM`) e Globo (`6BBZWwq2juE`) foram importados do projeto [Quem Mentiu](https://mreaggle.github.io/quemmentiu/), com 74 e 175 afirmações, respectivamente, após alinhar os SRTs e reunir duplicatas. As legendas integrais estão em `requests/` e `transcripts/`. O registro em `imports/quemmentiu/` conserva intervalos, exclusões e agrupamentos. Em 1º/11/2026, a [reapuração documental](../reviews/presidential-2026-11-01/README.md) substituiu as 133 pendências genéricas e revisou outros 52 pontos com pesquisa própria na web. Para reproduzir: `node scripts/import-quemmentiu.mjs --reviewed`. O comando aplica as decisões explícitas de `reviews/presidential-2026-11-01/`, verificando hashes do SRT e das citações; não pesquisa fatos durante a geração. Os 64 itens sem decisão nova mantêm a conclusão editorial atribuída ao veículo.
+Os debates da Band (`RugVB17uRVM`) e Globo (`6BBZWwq2juE`) foram importados do projeto [Quem Mentiu](https://mreaggle.com/quemmentiu/), com 74 e 175 afirmações, respectivamente, após alinhar os SRTs e reunir duplicatas. As legendas integrais estão em `requests/` e `transcripts/`. O registro em `imports/quemmentiu/` conserva intervalos, exclusões e agrupamentos. Em 1º/11/2026, a [reapuração documental](../reviews/presidential-2026-11-01/README.md) substituiu as 133 pendências genéricas e revisou outros 52 pontos com pesquisa própria na web. Para reproduzir: `node scripts/import-quemmentiu.mjs --reviewed`. O comando aplica as decisões explícitas de `reviews/presidential-2026-11-01/`, verificando hashes do SRT e das citações; não pesquisa fatos durante a geração. Os 64 itens sem decisão nova mantêm a conclusão editorial atribuída ao veículo.
 
 Cada relatório apresenta barras por classificação e um medidor por debatedor. O medidor usa Fatos ÷ (Fatos + Papos), incluindo “majoritariamente” nos grupos; imprecisos e inconclusivos ficam fora do denominador. Uma afirmação conta uma vez. Toda afirmação com locutor detectado, indicado pelas fontes ou revisado localmente entra nos gráficos do respectivo debatedor. A precisão média estimada de identificação é a média aritmética de todos os índices textuais disponíveis para as falas contabilizadas desse locutor, incluindo imprecisas e inconclusivas. A média não pondera as classificações factuais. Fontes/revisões sem índice não recebem um valor artificial; ao trocar uma autoria, o índice original não é transferido à outra pessoa. O recorte parcial e as limitações permanecem visíveis.
 
